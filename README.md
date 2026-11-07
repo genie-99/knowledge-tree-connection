@@ -4,7 +4,7 @@
 
 ## 첫 실습
 
-공부 메모 한 건을 읽고 분류 경로를 제안하는 스킬부터 작성한다. 첫 스킬 파일의 위치는 `plugins/knowledge-tree-connection/skills/classify-study-note/SKILL.md`다. 화면에 표시할 플러그인 이름은 **Knowledge Tree connection**, 패키지 식별자는 `knowledge-tree-connection`이다.
+공부 메모 한 건을 읽고 분류 경로를 제안하는 스킬부터 작성한다. [첫 SKILL.md](plugins/knowledge-tree-connection/skills/classify-study-note/SKILL.md)를 열고 두 번째 `---` 아래에 첫 분류 규칙을 한 문장으로 적는다. 화면에 표시할 플러그인 이름은 **Knowledge Tree connection**, 패키지 식별자는 `knowledge-tree-connection`이다.
 
 스킬 파일 맨 위의 YAML에 `name`과 `description`을 적는다. 이름은 `classify-study-note`이고, 설명에는 **어떤 요청에서 사용할지**를 쓴다. 그 아래 본문에는 **메모에서 무엇을 보고 분야를 선택하는지**를 자기 말로 적는다. [프로젝트 분류 기준](<전공 분류 근거.md>) · [OpenAI 스킬 작성 가이드](https://developers.openai.com/plugins/build/skills)
 
