@@ -4,10 +4,19 @@
 
 ## 첫 실습
 
-공부 메모 한 건을 읽고 분류 경로를 제안하는 스킬부터 작성한다. [첫 SKILL.md](plugins/knowledge-tree-connection/skills/classify-study-note/SKILL.md)를 열고 두 번째 `---` 아래에 첫 분류 규칙을 한 문장으로 적는다. 화면에 표시할 플러그인 이름은 **Knowledge Tree connection**, 패키지 식별자는 `knowledge-tree-connection`이다.
+공부 메모 한 건을 읽고 개념의 위치와 서로 결합된 내용을 제안하는 [분류 스킬](plugins/knowledge-tree-connection/skills/classify-study-note/SKILL.md)을 실습한다. 화면에 표시할 플러그인 이름은 **Knowledge Tree connection**, 패키지 식별자는 `knowledge-tree-connection`이다.
 
-스킬 파일 맨 위의 YAML에 `name`과 `description`을 적는다. 이름은 `classify-study-note`이고, 설명에는 **어떤 요청에서 사용할지**를 쓴다. 그 아래 본문에는 **메모에서 무엇을 보고 분야를 선택하는지**를 자기 말로 적는다. [프로젝트 분류 기준](<전공 분류 근거.md>) · [OpenAI 스킬 작성 가이드](https://developers.openai.com/plugins/build/skills)
+스킬 파일 맨 위의 YAML에는 `name`과 `description`이 들어간다. 이름은 `classify-study-note`이고, 설명은 **어떤 요청에서 사용할지**를 정한다. 그 아래 본문이 **메모에서 무엇을 보고 어떤 결과를 줄지** 정하는 규칙이다. [프로젝트 분류 기준](<전공 분류 근거.md>) · [OpenAI 스킬 작성 가이드](https://developers.openai.com/plugins/build/skills)
 
-첫 입력으로 “TCP는 세그먼트 손실을 복구하기 위해 재전송한다”를 사용한다. 응답에서 어떤 분야를 골랐는지, 왜 그렇게 골랐는지 확인한다. 두 번째 입력에는 “재전송 로직을 바꾼 뒤 회귀 테스트를 작성했다”를 덧붙여 통신 원리와 소프트웨어 검증을 구분하는지 살펴본다.
+설치한 뒤 새 Codex 채팅에서 `$`를 입력하고 `classify-study-note`를 선택한다. 첫 입력으로 “TCP는 세그먼트 손실을 복구하기 위해 재전송한다”를 사용한다. 두 번째 입력에는 “재전송 로직을 바꾼 뒤 회귀 테스트를 작성했다”를 덧붙인다. 통신과 소프트웨어 검증이 각각 어디에 놓이고 어떤 관계로 설명되는지 비교한다.
 
-이 실습에서 동작을 확인한 스킬을 플러그인으로 패키징한다. 다음 단계에서는 genieDraw 그림을 읽고 수정하는 MCP 도구를 연결한다. [OpenAI 플러그인 패키징 가이드](https://developers.openai.com/plugins/build/plugins)
+## 로컬 플러그인 설치
+
+이 저장소를 내려받은 뒤, 저장소 루트에서 다음 명령을 실행하고 새 채팅을 연다.
+
+```sh
+codex plugin marketplace add .
+codex plugin add knowledge-tree-connection@knowledge-tree-local
+```
+
+[plugin.json](plugins/knowledge-tree-connection/plugin.json)이 스킬을 패키징하고 [마켓플레이스 목록](.agents/plugins/marketplace.json)이 Codex에 패키지 위치를 알려 준다. 0.1.0은 분류와 관계 설명을 연습하는 버전이다. 다음 손코딩 단계는 지정한 genieDraw 그림을 읽고 수정하는 MCP 도구다. [OpenAI 플러그인 패키징 가이드](https://developers.openai.com/plugins/build/plugins)
