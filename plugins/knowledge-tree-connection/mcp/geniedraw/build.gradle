@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+    id 'com.gradleup.shadow' version '9.2.2'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'io.modelcontextprotocol.sdk:mcp:1.1.5'
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['.']
+            include '*.java'
+        }
+    }
+}
+
+tasks.named('shadowJar') {
+    archiveFileName.set('geniedraw-mcp.jar')
+    destinationDirectory.set(layout.projectDirectory)
+
+    manifest {
+        attributes 'Main-Class': 'GenieDrawMcpServer'
+    }
+
+    filesMatching('META-INF/services/**') {
+        duplicatesStrategy = DuplicatesStrategy.INCLUDE
+    }
+    mergeServiceFiles()
+}

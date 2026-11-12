@@ -1,0 +1,13 @@
+{
+    "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+    "mcpServers" : {
+        "geniedraw": {
+            "type": "stdio",
+            "env": {
+              "GENIEDRAW_BASE_URL": "http://localhost:5174"
+            },
+            "command": "java",
+            "args": ["-jar","${PLUGIN_ROOT}/mcp/geniedraw/geniedraw-mcp.jar"]
+        }
+    }
+}

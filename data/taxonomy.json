@@ -1,0 +1,2844 @@
+{
+  "nodes": [
+    {
+      "id": "s1",
+      "type": "과목",
+      "name": "네트워크와 통신",
+      "parentId": null
+    },
+    {
+      "id": "u1",
+      "type": "대단원",
+      "name": "신뢰성 있는 전달",
+      "parentId": "s1"
+    },
+    {
+      "id": "c1",
+      "type": "개념",
+      "name": "TCP 재전송",
+      "parentId": "u1"
+    },
+    {
+      "id": "c2",
+      "type": "개념",
+      "name": "TCP의 손실 복구",
+      "parentId": "u1"
+    },
+    {
+      "id": "c3",
+      "type": "개념",
+      "name": "TCP 흐름 제어",
+      "parentId": "u1"
+    },
+    {
+      "id": "c4",
+      "type": "개념",
+      "name": "왕복 시간(RTT)",
+      "parentId": "u1"
+    },
+    {
+      "id": "c5",
+      "type": "개념",
+      "name": "재전송 타임아웃(RTO)",
+      "parentId": "u1"
+    },
+    {
+      "id": "c6",
+      "type": "개념",
+      "name": "중복 ACK",
+      "parentId": "u1"
+    },
+    {
+      "id": "u2",
+      "type": "대단원",
+      "name": "HTTP와 API",
+      "parentId": "s1"
+    },
+    {
+      "id": "c7",
+      "type": "개념",
+      "name": "Accept-Language",
+      "parentId": "u2"
+    },
+    {
+      "id": "c8",
+      "type": "개념",
+      "name": "Content-Disposition",
+      "parentId": "u2"
+    },
+    {
+      "id": "c9",
+      "type": "개념",
+      "name": "ETag",
+      "parentId": "u2"
+    },
+    {
+      "id": "c10",
+      "type": "개념",
+      "name": "HTTP 메서드",
+      "parentId": "u2"
+    },
+    {
+      "id": "c11",
+      "type": "개념",
+      "name": "HTTP 상태 코드",
+      "parentId": "u2"
+    },
+    {
+      "id": "c12",
+      "type": "개념",
+      "name": "HTTP 세션",
+      "parentId": "u2"
+    },
+    {
+      "id": "c13",
+      "type": "개념",
+      "name": "HTTP 요청·응답",
+      "parentId": "u2"
+    },
+    {
+      "id": "c14",
+      "type": "개념",
+      "name": "HTTP 캐시",
+      "parentId": "u2"
+    },
+    {
+      "id": "c15",
+      "type": "개념",
+      "name": "HTTP 쿠키",
+      "parentId": "u2"
+    },
+    {
+      "id": "c16",
+      "type": "개념",
+      "name": "HTTP 헤더",
+      "parentId": "u2"
+    },
+    {
+      "id": "c17",
+      "type": "개념",
+      "name": "PRG",
+      "parentId": "u2"
+    },
+    {
+      "id": "c18",
+      "type": "개념",
+      "name": "REST API",
+      "parentId": "u2"
+    },
+    {
+      "id": "c19",
+      "type": "개념",
+      "name": "URI",
+      "parentId": "u2"
+    },
+    {
+      "id": "c20",
+      "type": "개념",
+      "name": "multipart/form-data",
+      "parentId": "u2"
+    },
+    {
+      "id": "c21",
+      "type": "개념",
+      "name": "리다이렉션",
+      "parentId": "u2"
+    },
+    {
+      "id": "c22",
+      "type": "개념",
+      "name": "미디어 타입",
+      "parentId": "u2"
+    },
+    {
+      "id": "c23",
+      "type": "개념",
+      "name": "요청 본문",
+      "parentId": "u2"
+    },
+    {
+      "id": "c24",
+      "type": "개념",
+      "name": "조건부 요청",
+      "parentId": "u2"
+    },
+    {
+      "id": "c25",
+      "type": "개념",
+      "name": "콘텐츠 협상",
+      "parentId": "u2"
+    },
+    {
+      "id": "c26",
+      "type": "개념",
+      "name": "쿼리 파라미터",
+      "parentId": "u2"
+    },
+    {
+      "id": "u3",
+      "type": "대단원",
+      "name": "계층과 주소",
+      "parentId": "s1"
+    },
+    {
+      "id": "c27",
+      "type": "개념",
+      "name": "DHCP",
+      "parentId": "u3"
+    },
+    {
+      "id": "c28",
+      "type": "개념",
+      "name": "IP 주소",
+      "parentId": "u3"
+    },
+    {
+      "id": "c29",
+      "type": "개념",
+      "name": "OSI 7계층",
+      "parentId": "u3"
+    },
+    {
+      "id": "c30",
+      "type": "개념",
+      "name": "PDU",
+      "parentId": "u3"
+    },
+    {
+      "id": "c31",
+      "type": "개념",
+      "name": "TCP/IP 계층 모델",
+      "parentId": "u3"
+    },
+    {
+      "id": "c32",
+      "type": "개념",
+      "name": "VLAN",
+      "parentId": "u3"
+    },
+    {
+      "id": "c33",
+      "type": "개념",
+      "name": "네트워크 인터페이스 카드(NIC)",
+      "parentId": "u3"
+    },
+    {
+      "id": "c34",
+      "type": "개념",
+      "name": "라우팅",
+      "parentId": "u3"
+    },
+    {
+      "id": "c35",
+      "type": "개념",
+      "name": "소켓",
+      "parentId": "u3"
+    },
+    {
+      "id": "c36",
+      "type": "개념",
+      "name": "스위치",
+      "parentId": "u3"
+    },
+    {
+      "id": "c37",
+      "type": "개념",
+      "name": "이더넷",
+      "parentId": "u3"
+    },
+    {
+      "id": "c38",
+      "type": "개념",
+      "name": "캡슐화",
+      "parentId": "u3"
+    },
+    {
+      "id": "c39",
+      "type": "개념",
+      "name": "컴퓨터 네트워크",
+      "parentId": "u3"
+    },
+    {
+      "id": "u4",
+      "type": "대단원",
+      "name": "서버와 트래픽",
+      "parentId": "s1"
+    },
+    {
+      "id": "c40",
+      "type": "개념",
+      "name": "고가용성",
+      "parentId": "u4"
+    },
+    {
+      "id": "c41",
+      "type": "개념",
+      "name": "로드 밸런싱",
+      "parentId": "u4"
+    },
+    {
+      "id": "c42",
+      "type": "개념",
+      "name": "리버스 프록시",
+      "parentId": "u4"
+    },
+    {
+      "id": "c43",
+      "type": "개념",
+      "name": "미들웨어",
+      "parentId": "u4"
+    },
+    {
+      "id": "c44",
+      "type": "개념",
+      "name": "웹 서버",
+      "parentId": "u4"
+    },
+    {
+      "id": "c45",
+      "type": "개념",
+      "name": "웹 애플리케이션 서버",
+      "parentId": "u4"
+    },
+    {
+      "id": "c46",
+      "type": "개념",
+      "name": "포워드 프록시",
+      "parentId": "u4"
+    },
+    {
+      "id": "s2",
+      "type": "과목",
+      "name": "데이터 분석",
+      "parentId": null
+    },
+    {
+      "id": "u5",
+      "type": "대단원",
+      "name": "분석 기획과 관리",
+      "parentId": "s2"
+    },
+    {
+      "id": "c47",
+      "type": "개념",
+      "name": "DIKW",
+      "parentId": "u5"
+    },
+    {
+      "id": "c48",
+      "type": "개념",
+      "name": "데이터 거버넌스",
+      "parentId": "u5"
+    },
+    {
+      "id": "c49",
+      "type": "개념",
+      "name": "분석 기획",
+      "parentId": "u5"
+    },
+    {
+      "id": "c50",
+      "type": "개념",
+      "name": "분석 마스터 플랜",
+      "parentId": "u5"
+    },
+    {
+      "id": "c51",
+      "type": "개념",
+      "name": "분석 방법론",
+      "parentId": "u5"
+    },
+    {
+      "id": "u6",
+      "type": "대단원",
+      "name": "분석 도구",
+      "parentId": "s2"
+    },
+    {
+      "id": "c52",
+      "type": "개념",
+      "name": "DataFrame",
+      "parentId": "u6"
+    },
+    {
+      "id": "c53",
+      "type": "개념",
+      "name": "Matplotlib",
+      "parentId": "u6"
+    },
+    {
+      "id": "c54",
+      "type": "개념",
+      "name": "NumPy",
+      "parentId": "u6"
+    },
+    {
+      "id": "c55",
+      "type": "개념",
+      "name": "Seaborn",
+      "parentId": "u6"
+    },
+    {
+      "id": "c56",
+      "type": "개념",
+      "name": "노트북 셀",
+      "parentId": "u6"
+    },
+    {
+      "id": "c57",
+      "type": "개념",
+      "name": "노트북 커널",
+      "parentId": "u6"
+    },
+    {
+      "id": "c58",
+      "type": "개념",
+      "name": "주피터 노트북",
+      "parentId": "u6"
+    },
+    {
+      "id": "u7",
+      "type": "대단원",
+      "name": "분석 모형",
+      "parentId": "s2"
+    },
+    {
+      "id": "c59",
+      "type": "개념",
+      "name": "K-means",
+      "parentId": "u7"
+    },
+    {
+      "id": "c60",
+      "type": "개념",
+      "name": "계층적 군집화",
+      "parentId": "u7"
+    },
+    {
+      "id": "c61",
+      "type": "개념",
+      "name": "교차 검증",
+      "parentId": "u7"
+    },
+    {
+      "id": "c62",
+      "type": "개념",
+      "name": "군집 분석",
+      "parentId": "u7"
+    },
+    {
+      "id": "c63",
+      "type": "개념",
+      "name": "분류",
+      "parentId": "u7"
+    },
+    {
+      "id": "c64",
+      "type": "개념",
+      "name": "연관 분석",
+      "parentId": "u7"
+    },
+    {
+      "id": "c65",
+      "type": "개념",
+      "name": "회귀 분석",
+      "parentId": "u7"
+    },
+    {
+      "id": "u8",
+      "type": "대단원",
+      "name": "수집·정제와 탐색",
+      "parentId": "s2"
+    },
+    {
+      "id": "c66",
+      "type": "개념",
+      "name": "IQR",
+      "parentId": "u8"
+    },
+    {
+      "id": "c67",
+      "type": "개념",
+      "name": "pandas",
+      "parentId": "u8"
+    },
+    {
+      "id": "c68",
+      "type": "개념",
+      "name": "결측값 처리",
+      "parentId": "u8"
+    },
+    {
+      "id": "c69",
+      "type": "개념",
+      "name": "그룹별 집계",
+      "parentId": "u8"
+    },
+    {
+      "id": "c70",
+      "type": "개념",
+      "name": "데이터 비식별화",
+      "parentId": "u8"
+    },
+    {
+      "id": "c71",
+      "type": "개념",
+      "name": "데이터 전처리",
+      "parentId": "u8"
+    },
+    {
+      "id": "c72",
+      "type": "개념",
+      "name": "데이터 정제",
+      "parentId": "u8"
+    },
+    {
+      "id": "c73",
+      "type": "개념",
+      "name": "변수 선택",
+      "parentId": "u8"
+    },
+    {
+      "id": "c74",
+      "type": "개념",
+      "name": "상관 분석",
+      "parentId": "u8"
+    },
+    {
+      "id": "c75",
+      "type": "개념",
+      "name": "차원 축소",
+      "parentId": "u8"
+    },
+    {
+      "id": "c76",
+      "type": "개념",
+      "name": "측정 척도",
+      "parentId": "u8"
+    },
+    {
+      "id": "c77",
+      "type": "개념",
+      "name": "클래스 불균형",
+      "parentId": "u8"
+    },
+    {
+      "id": "c78",
+      "type": "개념",
+      "name": "탐색적 데이터 분석(EDA)",
+      "parentId": "u8"
+    },
+    {
+      "id": "s3",
+      "type": "과목",
+      "name": "데이터베이스",
+      "parentId": null
+    },
+    {
+      "id": "u9",
+      "type": "대단원",
+      "name": "SQL 질의",
+      "parentId": "s3"
+    },
+    {
+      "id": "c79",
+      "type": "개념",
+      "name": "CASE 표현식",
+      "parentId": "u9"
+    },
+    {
+      "id": "c80",
+      "type": "개념",
+      "name": "CRUD",
+      "parentId": "u9"
+    },
+    {
+      "id": "c81",
+      "type": "개념",
+      "name": "GROUP BY",
+      "parentId": "u9"
+    },
+    {
+      "id": "c82",
+      "type": "개념",
+      "name": "HAVING",
+      "parentId": "u9"
+    },
+    {
+      "id": "c83",
+      "type": "개념",
+      "name": "LIMIT",
+      "parentId": "u9"
+    },
+    {
+      "id": "c84",
+      "type": "개념",
+      "name": "NULL 처리",
+      "parentId": "u9"
+    },
+    {
+      "id": "c85",
+      "type": "개념",
+      "name": "ORDER BY",
+      "parentId": "u9"
+    },
+    {
+      "id": "c86",
+      "type": "개념",
+      "name": "SELECT",
+      "parentId": "u9"
+    },
+    {
+      "id": "c87",
+      "type": "개념",
+      "name": "SQL",
+      "parentId": "u9"
+    },
+    {
+      "id": "c88",
+      "type": "개념",
+      "name": "SQL JOIN",
+      "parentId": "u9"
+    },
+    {
+      "id": "c89",
+      "type": "개념",
+      "name": "UNION",
+      "parentId": "u9"
+    },
+    {
+      "id": "c90",
+      "type": "개념",
+      "name": "UNION ALL",
+      "parentId": "u9"
+    },
+    {
+      "id": "c91",
+      "type": "개념",
+      "name": "WHERE",
+      "parentId": "u9"
+    },
+    {
+      "id": "c92",
+      "type": "개념",
+      "name": "내부 조인",
+      "parentId": "u9"
+    },
+    {
+      "id": "c93",
+      "type": "개념",
+      "name": "다중 행 서브쿼리",
+      "parentId": "u9"
+    },
+    {
+      "id": "c94",
+      "type": "개념",
+      "name": "뷰",
+      "parentId": "u9"
+    },
+    {
+      "id": "c95",
+      "type": "개념",
+      "name": "서브쿼리",
+      "parentId": "u9"
+    },
+    {
+      "id": "c96",
+      "type": "개념",
+      "name": "셀프 조인",
+      "parentId": "u9"
+    },
+    {
+      "id": "c97",
+      "type": "개념",
+      "name": "스칼라 서브쿼리",
+      "parentId": "u9"
+    },
+    {
+      "id": "c98",
+      "type": "개념",
+      "name": "외부 조인",
+      "parentId": "u9"
+    },
+    {
+      "id": "c99",
+      "type": "개념",
+      "name": "저장 프로시저",
+      "parentId": "u9"
+    },
+    {
+      "id": "c100",
+      "type": "개념",
+      "name": "저장 함수",
+      "parentId": "u9"
+    },
+    {
+      "id": "c101",
+      "type": "개념",
+      "name": "집계 함수",
+      "parentId": "u9"
+    },
+    {
+      "id": "c102",
+      "type": "개념",
+      "name": "트리거",
+      "parentId": "u9"
+    },
+    {
+      "id": "u10",
+      "type": "대단원",
+      "name": "모델링과 무결성",
+      "parentId": "s3"
+    },
+    {
+      "id": "c103",
+      "type": "개념",
+      "name": "ERD",
+      "parentId": "u10"
+    },
+    {
+      "id": "c104",
+      "type": "개념",
+      "name": "UNIQUE 제약 조건",
+      "parentId": "u10"
+    },
+    {
+      "id": "c105",
+      "type": "개념",
+      "name": "관계형 데이터베이스",
+      "parentId": "u10"
+    },
+    {
+      "id": "c106",
+      "type": "개념",
+      "name": "기본 키",
+      "parentId": "u10"
+    },
+    {
+      "id": "c107",
+      "type": "개념",
+      "name": "데이터 무결성",
+      "parentId": "u10"
+    },
+    {
+      "id": "c108",
+      "type": "개념",
+      "name": "데이터베이스",
+      "parentId": "u10"
+    },
+    {
+      "id": "c109",
+      "type": "개념",
+      "name": "데이터베이스 관리 시스템(DBMS)",
+      "parentId": "u10"
+    },
+    {
+      "id": "c110",
+      "type": "개념",
+      "name": "데이터베이스 모델링",
+      "parentId": "u10"
+    },
+    {
+      "id": "c111",
+      "type": "개념",
+      "name": "무결성 제약조건",
+      "parentId": "u10"
+    },
+    {
+      "id": "c112",
+      "type": "개념",
+      "name": "외래 키",
+      "parentId": "u10"
+    },
+    {
+      "id": "c113",
+      "type": "개념",
+      "name": "정규화",
+      "parentId": "u10"
+    },
+    {
+      "id": "c114",
+      "type": "개념",
+      "name": "중간 테이블",
+      "parentId": "u10"
+    },
+    {
+      "id": "u11",
+      "type": "대단원",
+      "name": "저장과 성능",
+      "parentId": "s3"
+    },
+    {
+      "id": "c115",
+      "type": "개념",
+      "name": "HDFS",
+      "parentId": "u11"
+    },
+    {
+      "id": "c116",
+      "type": "개념",
+      "name": "JSONB",
+      "parentId": "u11"
+    },
+    {
+      "id": "c117",
+      "type": "개념",
+      "name": "MySQL",
+      "parentId": "u11"
+    },
+    {
+      "id": "c118",
+      "type": "개념",
+      "name": "NoSQL",
+      "parentId": "u11"
+    },
+    {
+      "id": "c119",
+      "type": "개념",
+      "name": "PostgreSQL",
+      "parentId": "u11"
+    },
+    {
+      "id": "c120",
+      "type": "개념",
+      "name": "pgvector",
+      "parentId": "u11"
+    },
+    {
+      "id": "c121",
+      "type": "개념",
+      "name": "데이터 웨어하우스",
+      "parentId": "u11"
+    },
+    {
+      "id": "c122",
+      "type": "개념",
+      "name": "보조 인덱스",
+      "parentId": "u11"
+    },
+    {
+      "id": "c123",
+      "type": "개념",
+      "name": "인덱스",
+      "parentId": "u11"
+    },
+    {
+      "id": "c124",
+      "type": "개념",
+      "name": "클러스터형 인덱스",
+      "parentId": "u11"
+    },
+    {
+      "id": "c125",
+      "type": "개념",
+      "name": "풀 테이블 스캔",
+      "parentId": "u11"
+    },
+    {
+      "id": "u12",
+      "type": "대단원",
+      "name": "트랜잭션과 동시성",
+      "parentId": "s3"
+    },
+    {
+      "id": "c126",
+      "type": "개념",
+      "name": "ACID",
+      "parentId": "u12"
+    },
+    {
+      "id": "c127",
+      "type": "개념",
+      "name": "MVCC",
+      "parentId": "u12"
+    },
+    {
+      "id": "c128",
+      "type": "개념",
+      "name": "롤백",
+      "parentId": "u12"
+    },
+    {
+      "id": "c129",
+      "type": "개념",
+      "name": "커밋",
+      "parentId": "u12"
+    },
+    {
+      "id": "c130",
+      "type": "개념",
+      "name": "트랜잭션",
+      "parentId": "u12"
+    },
+    {
+      "id": "c131",
+      "type": "개념",
+      "name": "트랜잭션 격리 수준",
+      "parentId": "u12"
+    },
+    {
+      "id": "s4",
+      "type": "과목",
+      "name": "소프트웨어 설계와 개발",
+      "parentId": null
+    },
+    {
+      "id": "u13",
+      "type": "대단원",
+      "name": "개발 도구와 배포",
+      "parentId": "s4"
+    },
+    {
+      "id": "c132",
+      "type": "개념",
+      "name": "AI 협업 규칙",
+      "parentId": "u13"
+    },
+    {
+      "id": "c133",
+      "type": "개념",
+      "name": "Docker",
+      "parentId": "u13"
+    },
+    {
+      "id": "c134",
+      "type": "개념",
+      "name": "Git 브랜치",
+      "parentId": "u13"
+    },
+    {
+      "id": "c135",
+      "type": "개념",
+      "name": "Git 커밋",
+      "parentId": "u13"
+    },
+    {
+      "id": "c136",
+      "type": "개념",
+      "name": "Gradle JVM",
+      "parentId": "u13"
+    },
+    {
+      "id": "c137",
+      "type": "개념",
+      "name": "JAR·WAR",
+      "parentId": "u13"
+    },
+    {
+      "id": "c138",
+      "type": "개념",
+      "name": "Java Toolchain",
+      "parentId": "u13"
+    },
+    {
+      "id": "c139",
+      "type": "개념",
+      "name": "SKILL.md",
+      "parentId": "u13"
+    },
+    {
+      "id": "c140",
+      "type": "개념",
+      "name": "도커 볼륨",
+      "parentId": "u13"
+    },
+    {
+      "id": "c141",
+      "type": "개념",
+      "name": "컨테이너",
+      "parentId": "u13"
+    },
+    {
+      "id": "c142",
+      "type": "개념",
+      "name": "컨테이너 이미지",
+      "parentId": "u13"
+    },
+    {
+      "id": "c143",
+      "type": "개념",
+      "name": "포트 매핑",
+      "parentId": "u13"
+    },
+    {
+      "id": "u14",
+      "type": "대단원",
+      "name": "객체지향 설계",
+      "parentId": "s4"
+    },
+    {
+      "id": "c144",
+      "type": "개념",
+      "name": "MVC 패턴",
+      "parentId": "u14"
+    },
+    {
+      "id": "c145",
+      "type": "개념",
+      "name": "POJO",
+      "parentId": "u14"
+    },
+    {
+      "id": "c146",
+      "type": "개념",
+      "name": "SOLID 원칙",
+      "parentId": "u14"
+    },
+    {
+      "id": "c147",
+      "type": "개념",
+      "name": "객체 지향 프로그래밍",
+      "parentId": "u14"
+    },
+    {
+      "id": "c148",
+      "type": "개념",
+      "name": "객체 협력",
+      "parentId": "u14"
+    },
+    {
+      "id": "c149",
+      "type": "개념",
+      "name": "구현 의존",
+      "parentId": "u14"
+    },
+    {
+      "id": "c150",
+      "type": "개념",
+      "name": "다형성",
+      "parentId": "u14"
+    },
+    {
+      "id": "c151",
+      "type": "개념",
+      "name": "도메인 특화 언어",
+      "parentId": "u14"
+    },
+    {
+      "id": "c152",
+      "type": "개념",
+      "name": "전략 패턴",
+      "parentId": "u14"
+    },
+    {
+      "id": "u15",
+      "type": "대단원",
+      "name": "보안",
+      "parentId": "s4"
+    },
+    {
+      "id": "c153",
+      "type": "개념",
+      "name": "인증·인가",
+      "parentId": "u15"
+    },
+    {
+      "id": "u16",
+      "type": "대단원",
+      "name": "요구사항과 기획",
+      "parentId": "s4"
+    },
+    {
+      "id": "c154",
+      "type": "개념",
+      "name": "요구사항 분석",
+      "parentId": "u16"
+    },
+    {
+      "id": "c155",
+      "type": "개념",
+      "name": "최소 기능 제품(MVP)",
+      "parentId": "u16"
+    },
+    {
+      "id": "s5",
+      "type": "과목",
+      "name": "스프링과 자바 웹",
+      "parentId": null
+    },
+    {
+      "id": "u17",
+      "type": "대단원",
+      "name": "AOP와 트랜잭션",
+      "parentId": "s5"
+    },
+    {
+      "id": "c156",
+      "type": "개념",
+      "name": "AOP",
+      "parentId": "u17"
+    },
+    {
+      "id": "c157",
+      "type": "개념",
+      "name": "AOP 프록시",
+      "parentId": "u17"
+    },
+    {
+      "id": "c158",
+      "type": "개념",
+      "name": "CGLIB",
+      "parentId": "u17"
+    },
+    {
+      "id": "c159",
+      "type": "개념",
+      "name": "트랜잭션 AOP",
+      "parentId": "u17"
+    },
+    {
+      "id": "c160",
+      "type": "개념",
+      "name": "트랜잭션 동기화",
+      "parentId": "u17"
+    },
+    {
+      "id": "c161",
+      "type": "개념",
+      "name": "트랜잭션 전파",
+      "parentId": "u17"
+    },
+    {
+      "id": "c162",
+      "type": "개념",
+      "name": "트랜잭션 추상화",
+      "parentId": "u17"
+    },
+    {
+      "id": "c163",
+      "type": "개념",
+      "name": "포인트컷",
+      "parentId": "u17"
+    },
+    {
+      "id": "u18",
+      "type": "대단원",
+      "name": "데이터 접근",
+      "parentId": "s5"
+    },
+    {
+      "id": "c164",
+      "type": "개념",
+      "name": "DataSource",
+      "parentId": "u18"
+    },
+    {
+      "id": "c165",
+      "type": "개념",
+      "name": "JDBC",
+      "parentId": "u18"
+    },
+    {
+      "id": "c166",
+      "type": "개념",
+      "name": "JDBC 드라이버",
+      "parentId": "u18"
+    },
+    {
+      "id": "c167",
+      "type": "개념",
+      "name": "JPA",
+      "parentId": "u18"
+    },
+    {
+      "id": "c168",
+      "type": "개념",
+      "name": "JdbcTemplate",
+      "parentId": "u18"
+    },
+    {
+      "id": "c169",
+      "type": "개념",
+      "name": "MyBatis",
+      "parentId": "u18"
+    },
+    {
+      "id": "c170",
+      "type": "개념",
+      "name": "NamedParameterJdbcTemplate",
+      "parentId": "u18"
+    },
+    {
+      "id": "c171",
+      "type": "개념",
+      "name": "ORM",
+      "parentId": "u18"
+    },
+    {
+      "id": "c172",
+      "type": "개념",
+      "name": "PreparedStatement",
+      "parentId": "u18"
+    },
+    {
+      "id": "c173",
+      "type": "개념",
+      "name": "Querydsl",
+      "parentId": "u18"
+    },
+    {
+      "id": "c174",
+      "type": "개념",
+      "name": "ResultSet",
+      "parentId": "u18"
+    },
+    {
+      "id": "c175",
+      "type": "개념",
+      "name": "SQL 매퍼",
+      "parentId": "u18"
+    },
+    {
+      "id": "c176",
+      "type": "개념",
+      "name": "Spring Data JPA",
+      "parentId": "u18"
+    },
+    {
+      "id": "c177",
+      "type": "개념",
+      "name": "SqlSession",
+      "parentId": "u18"
+    },
+    {
+      "id": "c178",
+      "type": "개념",
+      "name": "SqlSessionFactory",
+      "parentId": "u18"
+    },
+    {
+      "id": "c179",
+      "type": "개념",
+      "name": "동적 SQL",
+      "parentId": "u18"
+    },
+    {
+      "id": "c180",
+      "type": "개념",
+      "name": "메서드 이름 기반 쿼리",
+      "parentId": "u18"
+    },
+    {
+      "id": "c181",
+      "type": "개념",
+      "name": "커넥션 풀",
+      "parentId": "u18"
+    },
+    {
+      "id": "u19",
+      "type": "대단원",
+      "name": "뷰와 입력 처리",
+      "parentId": "s5"
+    },
+    {
+      "id": "c182",
+      "type": "개념",
+      "name": "Bean Validation",
+      "parentId": "u19"
+    },
+    {
+      "id": "c183",
+      "type": "개념",
+      "name": "BindingResult",
+      "parentId": "u19"
+    },
+    {
+      "id": "c184",
+      "type": "개념",
+      "name": "EL",
+      "parentId": "u19"
+    },
+    {
+      "id": "c185",
+      "type": "개념",
+      "name": "FieldError",
+      "parentId": "u19"
+    },
+    {
+      "id": "c186",
+      "type": "개념",
+      "name": "JSP",
+      "parentId": "u19"
+    },
+    {
+      "id": "c187",
+      "type": "개념",
+      "name": "JSTL",
+      "parentId": "u19"
+    },
+    {
+      "id": "c188",
+      "type": "개념",
+      "name": "MessageSource",
+      "parentId": "u19"
+    },
+    {
+      "id": "c189",
+      "type": "개념",
+      "name": "RedirectAttributes",
+      "parentId": "u19"
+    },
+    {
+      "id": "c190",
+      "type": "개념",
+      "name": "Thymeleaf",
+      "parentId": "u19"
+    },
+    {
+      "id": "c191",
+      "type": "개념",
+      "name": "Validator",
+      "parentId": "u19"
+    },
+    {
+      "id": "c192",
+      "type": "개념",
+      "name": "국제화",
+      "parentId": "u19"
+    },
+    {
+      "id": "c193",
+      "type": "개념",
+      "name": "내추럴 템플릿",
+      "parentId": "u19"
+    },
+    {
+      "id": "c194",
+      "type": "개념",
+      "name": "서버 사이드 렌더링",
+      "parentId": "u19"
+    },
+    {
+      "id": "c195",
+      "type": "개념",
+      "name": "요청 데이터 바인딩",
+      "parentId": "u19"
+    },
+    {
+      "id": "c196",
+      "type": "개념",
+      "name": "요청 파라미터",
+      "parentId": "u19"
+    },
+    {
+      "id": "c197",
+      "type": "개념",
+      "name": "입력 검증",
+      "parentId": "u19"
+    },
+    {
+      "id": "c198",
+      "type": "개념",
+      "name": "자바빈",
+      "parentId": "u19"
+    },
+    {
+      "id": "c199",
+      "type": "개념",
+      "name": "타입 컨버터",
+      "parentId": "u19"
+    },
+    {
+      "id": "c200",
+      "type": "개념",
+      "name": "템플릿 엔진",
+      "parentId": "u19"
+    },
+    {
+      "id": "c201",
+      "type": "개념",
+      "name": "폼 데이터 바인딩",
+      "parentId": "u19"
+    },
+    {
+      "id": "u20",
+      "type": "대단원",
+      "name": "빈과 의존관계",
+      "parentId": "s5"
+    },
+    {
+      "id": "c202",
+      "type": "개념",
+      "name": "ApplicationContext",
+      "parentId": "u20"
+    },
+    {
+      "id": "c203",
+      "type": "개념",
+      "name": "BeanDefinition",
+      "parentId": "u20"
+    },
+    {
+      "id": "c204",
+      "type": "개념",
+      "name": "Provider",
+      "parentId": "u20"
+    },
+    {
+      "id": "c205",
+      "type": "개념",
+      "name": "Spring Boot",
+      "parentId": "u20"
+    },
+    {
+      "id": "c206",
+      "type": "개념",
+      "name": "Spring Framework",
+      "parentId": "u20"
+    },
+    {
+      "id": "c207",
+      "type": "개념",
+      "name": "빈 스코프",
+      "parentId": "u20"
+    },
+    {
+      "id": "c208",
+      "type": "개념",
+      "name": "생성자 주입",
+      "parentId": "u20"
+    },
+    {
+      "id": "c209",
+      "type": "개념",
+      "name": "소멸 콜백",
+      "parentId": "u20"
+    },
+    {
+      "id": "c210",
+      "type": "개념",
+      "name": "스코프 프록시",
+      "parentId": "u20"
+    },
+    {
+      "id": "c211",
+      "type": "개념",
+      "name": "스프링 빈",
+      "parentId": "u20"
+    },
+    {
+      "id": "c212",
+      "type": "개념",
+      "name": "스프링 빈 생명주기",
+      "parentId": "u20"
+    },
+    {
+      "id": "c213",
+      "type": "개념",
+      "name": "스프링 컨테이너",
+      "parentId": "u20"
+    },
+    {
+      "id": "c214",
+      "type": "개념",
+      "name": "싱글톤 스코프",
+      "parentId": "u20"
+    },
+    {
+      "id": "c215",
+      "type": "개념",
+      "name": "의존성 주입(DI)",
+      "parentId": "u20"
+    },
+    {
+      "id": "c216",
+      "type": "개념",
+      "name": "자동 설정",
+      "parentId": "u20"
+    },
+    {
+      "id": "c217",
+      "type": "개념",
+      "name": "제어의 역전(IoC)",
+      "parentId": "u20"
+    },
+    {
+      "id": "c218",
+      "type": "개념",
+      "name": "초기화 콜백",
+      "parentId": "u20"
+    },
+    {
+      "id": "c219",
+      "type": "개념",
+      "name": "컴포넌트 스캔",
+      "parentId": "u20"
+    },
+    {
+      "id": "u21",
+      "type": "대단원",
+      "name": "서블릿과 요청 처리",
+      "parentId": "s5"
+    },
+    {
+      "id": "c220",
+      "type": "개념",
+      "name": "BasicErrorController",
+      "parentId": "u21"
+    },
+    {
+      "id": "c221",
+      "type": "개념",
+      "name": "DispatcherServlet",
+      "parentId": "u21"
+    },
+    {
+      "id": "c222",
+      "type": "개념",
+      "name": "HTTP 메시지 컨버터",
+      "parentId": "u21"
+    },
+    {
+      "id": "c223",
+      "type": "개념",
+      "name": "HandlerAdapter",
+      "parentId": "u21"
+    },
+    {
+      "id": "c224",
+      "type": "개념",
+      "name": "HandlerMapping",
+      "parentId": "u21"
+    },
+    {
+      "id": "c225",
+      "type": "개념",
+      "name": "Logback",
+      "parentId": "u21"
+    },
+    {
+      "id": "c226",
+      "type": "개념",
+      "name": "ModelView",
+      "parentId": "u21"
+    },
+    {
+      "id": "c227",
+      "type": "개념",
+      "name": "SLF4J",
+      "parentId": "u21"
+    },
+    {
+      "id": "c228",
+      "type": "개념",
+      "name": "Spring MVC",
+      "parentId": "u21"
+    },
+    {
+      "id": "c229",
+      "type": "개념",
+      "name": "ViewResolver",
+      "parentId": "u21"
+    },
+    {
+      "id": "c230",
+      "type": "개념",
+      "name": "WebFlux",
+      "parentId": "u21"
+    },
+    {
+      "id": "c231",
+      "type": "개념",
+      "name": "서블릿",
+      "parentId": "u21"
+    },
+    {
+      "id": "c232",
+      "type": "개념",
+      "name": "서블릿 리스너",
+      "parentId": "u21"
+    },
+    {
+      "id": "c233",
+      "type": "개념",
+      "name": "서블릿 컨테이너",
+      "parentId": "u21"
+    },
+    {
+      "id": "c234",
+      "type": "개념",
+      "name": "서블릿 포워드",
+      "parentId": "u21"
+    },
+    {
+      "id": "c235",
+      "type": "개념",
+      "name": "서블릿 필터",
+      "parentId": "u21"
+    },
+    {
+      "id": "c236",
+      "type": "개념",
+      "name": "스프링 인터셉터",
+      "parentId": "u21"
+    },
+    {
+      "id": "c237",
+      "type": "개념",
+      "name": "요청 매핑",
+      "parentId": "u21"
+    },
+    {
+      "id": "c238",
+      "type": "개념",
+      "name": "톰캣",
+      "parentId": "u21"
+    },
+    {
+      "id": "c239",
+      "type": "개념",
+      "name": "파일 업로드",
+      "parentId": "u21"
+    },
+    {
+      "id": "c240",
+      "type": "개념",
+      "name": "프런트 컨트롤러",
+      "parentId": "u21"
+    },
+    {
+      "id": "s6",
+      "type": "과목",
+      "name": "알고리즘과 자료구조",
+      "parentId": null
+    },
+    {
+      "id": "u22",
+      "type": "대단원",
+      "name": "자료구조",
+      "parentId": "s6"
+    },
+    {
+      "id": "c241",
+      "type": "개념",
+      "name": "덱",
+      "parentId": "u22"
+    },
+    {
+      "id": "c242",
+      "type": "개념",
+      "name": "원형 큐",
+      "parentId": "u22"
+    },
+    {
+      "id": "c243",
+      "type": "개념",
+      "name": "자료구조",
+      "parentId": "u22"
+    },
+    {
+      "id": "c244",
+      "type": "개념",
+      "name": "큐",
+      "parentId": "u22"
+    },
+    {
+      "id": "u23",
+      "type": "대단원",
+      "name": "탐색과 정렬",
+      "parentId": "s6"
+    },
+    {
+      "id": "c245",
+      "type": "개념",
+      "name": "계수 정렬",
+      "parentId": "u23"
+    },
+    {
+      "id": "c246",
+      "type": "개념",
+      "name": "기수 정렬",
+      "parentId": "u23"
+    },
+    {
+      "id": "c247",
+      "type": "개념",
+      "name": "병합 정렬",
+      "parentId": "u23"
+    },
+    {
+      "id": "c248",
+      "type": "개념",
+      "name": "분할 정복",
+      "parentId": "u23"
+    },
+    {
+      "id": "c249",
+      "type": "개념",
+      "name": "삽입 정렬",
+      "parentId": "u23"
+    },
+    {
+      "id": "c250",
+      "type": "개념",
+      "name": "선택 정렬",
+      "parentId": "u23"
+    },
+    {
+      "id": "c251",
+      "type": "개념",
+      "name": "이진 탐색",
+      "parentId": "u23"
+    },
+    {
+      "id": "c252",
+      "type": "개념",
+      "name": "퀵 정렬",
+      "parentId": "u23"
+    },
+    {
+      "id": "s7",
+      "type": "과목",
+      "name": "웹 프런트엔드",
+      "parentId": null
+    },
+    {
+      "id": "u24",
+      "type": "대단원",
+      "name": "브라우저와 문서",
+      "parentId": "s7"
+    },
+    {
+      "id": "c253",
+      "type": "개념",
+      "name": "AJAX",
+      "parentId": "u24"
+    },
+    {
+      "id": "c254",
+      "type": "개념",
+      "name": "CSS",
+      "parentId": "u24"
+    },
+    {
+      "id": "c255",
+      "type": "개념",
+      "name": "CSS 단위",
+      "parentId": "u24"
+    },
+    {
+      "id": "c256",
+      "type": "개념",
+      "name": "CSS 선택자",
+      "parentId": "u24"
+    },
+    {
+      "id": "c257",
+      "type": "개념",
+      "name": "DOM",
+      "parentId": "u24"
+    },
+    {
+      "id": "c258",
+      "type": "개념",
+      "name": "ECMAScript",
+      "parentId": "u24"
+    },
+    {
+      "id": "c259",
+      "type": "개념",
+      "name": "HTML 폼",
+      "parentId": "u24"
+    },
+    {
+      "id": "c260",
+      "type": "개념",
+      "name": "JSON",
+      "parentId": "u24"
+    },
+    {
+      "id": "c261",
+      "type": "개념",
+      "name": "JavaScript",
+      "parentId": "u24"
+    },
+    {
+      "id": "c262",
+      "type": "개념",
+      "name": "localStorage",
+      "parentId": "u24"
+    },
+    {
+      "id": "c263",
+      "type": "개념",
+      "name": "웹 스토리지",
+      "parentId": "u24"
+    },
+    {
+      "id": "c264",
+      "type": "개념",
+      "name": "이벤트",
+      "parentId": "u24"
+    },
+    {
+      "id": "c265",
+      "type": "개념",
+      "name": "호이스팅",
+      "parentId": "u24"
+    },
+    {
+      "id": "s8",
+      "type": "과목",
+      "name": "인공지능",
+      "parentId": null
+    },
+    {
+      "id": "u25",
+      "type": "대단원",
+      "name": "검색과 언어 모델",
+      "parentId": "s8"
+    },
+    {
+      "id": "c266",
+      "type": "개념",
+      "name": "LLM 평가",
+      "parentId": "u25"
+    },
+    {
+      "id": "c267",
+      "type": "개념",
+      "name": "MoE",
+      "parentId": "u25"
+    },
+    {
+      "id": "c268",
+      "type": "개념",
+      "name": "RNN",
+      "parentId": "u25"
+    },
+    {
+      "id": "c269",
+      "type": "개념",
+      "name": "검색 증강 생성(RAG)",
+      "parentId": "u25"
+    },
+    {
+      "id": "c270",
+      "type": "개념",
+      "name": "벡터 검색",
+      "parentId": "u25"
+    },
+    {
+      "id": "c271",
+      "type": "개념",
+      "name": "어텐션",
+      "parentId": "u25"
+    },
+    {
+      "id": "c272",
+      "type": "개념",
+      "name": "워드 임베딩",
+      "parentId": "u25"
+    },
+    {
+      "id": "c273",
+      "type": "개념",
+      "name": "임베딩",
+      "parentId": "u25"
+    },
+    {
+      "id": "c274",
+      "type": "개념",
+      "name": "정보 검색(IR)",
+      "parentId": "u25"
+    },
+    {
+      "id": "c275",
+      "type": "개념",
+      "name": "청킹",
+      "parentId": "u25"
+    },
+    {
+      "id": "c276",
+      "type": "개념",
+      "name": "컨텍스트",
+      "parentId": "u25"
+    },
+    {
+      "id": "c277",
+      "type": "개념",
+      "name": "토큰화",
+      "parentId": "u25"
+    },
+    {
+      "id": "c278",
+      "type": "개념",
+      "name": "트랜스포머",
+      "parentId": "u25"
+    },
+    {
+      "id": "u26",
+      "type": "대단원",
+      "name": "모델 학습과 경량화",
+      "parentId": "s8"
+    },
+    {
+      "id": "c279",
+      "type": "개념",
+      "name": "GGUF",
+      "parentId": "u26"
+    },
+    {
+      "id": "c280",
+      "type": "개념",
+      "name": "LoRA",
+      "parentId": "u26"
+    },
+    {
+      "id": "c281",
+      "type": "개념",
+      "name": "PEFT",
+      "parentId": "u26"
+    },
+    {
+      "id": "c282",
+      "type": "개념",
+      "name": "PyTorch",
+      "parentId": "u26"
+    },
+    {
+      "id": "c283",
+      "type": "개념",
+      "name": "QLoRA",
+      "parentId": "u26"
+    },
+    {
+      "id": "c284",
+      "type": "개념",
+      "name": "llama.cpp",
+      "parentId": "u26"
+    },
+    {
+      "id": "c285",
+      "type": "개념",
+      "name": "경사 하강법",
+      "parentId": "u26"
+    },
+    {
+      "id": "c286",
+      "type": "개념",
+      "name": "다층 퍼셉트론(MLP)",
+      "parentId": "u26"
+    },
+    {
+      "id": "c287",
+      "type": "개념",
+      "name": "데이터 증강",
+      "parentId": "u26"
+    },
+    {
+      "id": "c288",
+      "type": "개념",
+      "name": "비지도학습",
+      "parentId": "u26"
+    },
+    {
+      "id": "c289",
+      "type": "개념",
+      "name": "손실 함수",
+      "parentId": "u26"
+    },
+    {
+      "id": "c290",
+      "type": "개념",
+      "name": "양자화",
+      "parentId": "u26"
+    },
+    {
+      "id": "c291",
+      "type": "개념",
+      "name": "역전파",
+      "parentId": "u26"
+    },
+    {
+      "id": "c292",
+      "type": "개념",
+      "name": "저정밀 연산",
+      "parentId": "u26"
+    },
+    {
+      "id": "c293",
+      "type": "개념",
+      "name": "지도 미세조정(SFT)",
+      "parentId": "u26"
+    },
+    {
+      "id": "c294",
+      "type": "개념",
+      "name": "지도학습",
+      "parentId": "u26"
+    },
+    {
+      "id": "c295",
+      "type": "개념",
+      "name": "지식 증류",
+      "parentId": "u26"
+    },
+    {
+      "id": "c296",
+      "type": "개념",
+      "name": "트리거 워드",
+      "parentId": "u26"
+    },
+    {
+      "id": "c297",
+      "type": "개념",
+      "name": "파인튜닝",
+      "parentId": "u26"
+    },
+    {
+      "id": "c298",
+      "type": "개념",
+      "name": "합성 데이터",
+      "parentId": "u26"
+    },
+    {
+      "id": "u27",
+      "type": "대단원",
+      "name": "비전과 멀티모달",
+      "parentId": "s8"
+    },
+    {
+      "id": "c299",
+      "type": "개념",
+      "name": "CNN",
+      "parentId": "u27"
+    },
+    {
+      "id": "c300",
+      "type": "개념",
+      "name": "ResNet",
+      "parentId": "u27"
+    },
+    {
+      "id": "c301",
+      "type": "개념",
+      "name": "멀티모달 모델",
+      "parentId": "u27"
+    },
+    {
+      "id": "c302",
+      "type": "개념",
+      "name": "비전 언어 모델(VLM)",
+      "parentId": "u27"
+    },
+    {
+      "id": "c303",
+      "type": "개념",
+      "name": "비전 트랜스포머(ViT)",
+      "parentId": "u27"
+    },
+    {
+      "id": "c304",
+      "type": "개념",
+      "name": "시각 질의응답(VQA)",
+      "parentId": "u27"
+    },
+    {
+      "id": "c305",
+      "type": "개념",
+      "name": "확산 모델",
+      "parentId": "u27"
+    },
+    {
+      "id": "u28",
+      "type": "대단원",
+      "name": "에이전트와 도구",
+      "parentId": "s8"
+    },
+    {
+      "id": "c306",
+      "type": "개념",
+      "name": "AI 에이전트",
+      "parentId": "u28"
+    },
+    {
+      "id": "c307",
+      "type": "개념",
+      "name": "AI 커넥터",
+      "parentId": "u28"
+    },
+    {
+      "id": "c308",
+      "type": "개념",
+      "name": "LangChain",
+      "parentId": "u28"
+    },
+    {
+      "id": "c309",
+      "type": "개념",
+      "name": "LangGraph",
+      "parentId": "u28"
+    },
+    {
+      "id": "c310",
+      "type": "개념",
+      "name": "MCP",
+      "parentId": "u28"
+    },
+    {
+      "id": "c311",
+      "type": "개념",
+      "name": "ReAct",
+      "parentId": "u28"
+    },
+    {
+      "id": "c312",
+      "type": "개념",
+      "name": "Responses API",
+      "parentId": "u28"
+    },
+    {
+      "id": "c313",
+      "type": "개념",
+      "name": "가드레일",
+      "parentId": "u28"
+    },
+    {
+      "id": "c314",
+      "type": "개념",
+      "name": "계획자-작업자 패턴",
+      "parentId": "u28"
+    },
+    {
+      "id": "c315",
+      "type": "개념",
+      "name": "도구 레지스트리",
+      "parentId": "u28"
+    },
+    {
+      "id": "c316",
+      "type": "개념",
+      "name": "리플렉션 에이전트",
+      "parentId": "u28"
+    },
+    {
+      "id": "c317",
+      "type": "개념",
+      "name": "멀티 에이전트",
+      "parentId": "u28"
+    },
+    {
+      "id": "c318",
+      "type": "개념",
+      "name": "에이전트 도구 호출",
+      "parentId": "u28"
+    },
+    {
+      "id": "s9",
+      "type": "과목",
+      "name": "컴퓨터 구조와 운영체제",
+      "parentId": null
+    },
+    {
+      "id": "u29",
+      "type": "대단원",
+      "name": "메모리 관리",
+      "parentId": "s9"
+    },
+    {
+      "id": "c319",
+      "type": "개념",
+      "name": "가상 메모리",
+      "parentId": "u29"
+    },
+    {
+      "id": "c320",
+      "type": "개념",
+      "name": "메모리 관리 장치(MMU)",
+      "parentId": "u29"
+    },
+    {
+      "id": "c321",
+      "type": "개념",
+      "name": "요구 페이징",
+      "parentId": "u29"
+    },
+    {
+      "id": "c322",
+      "type": "개념",
+      "name": "페이지 교체",
+      "parentId": "u29"
+    },
+    {
+      "id": "c323",
+      "type": "개념",
+      "name": "페이지 테이블",
+      "parentId": "u29"
+    },
+    {
+      "id": "u30",
+      "type": "대단원",
+      "name": "연산과 하드웨어",
+      "parentId": "s9"
+    },
+    {
+      "id": "c324",
+      "type": "개념",
+      "name": "2의 보수",
+      "parentId": "u30"
+    },
+    {
+      "id": "c325",
+      "type": "개념",
+      "name": "CPU",
+      "parentId": "u30"
+    },
+    {
+      "id": "c326",
+      "type": "개념",
+      "name": "가산기",
+      "parentId": "u30"
+    },
+    {
+      "id": "c327",
+      "type": "개념",
+      "name": "논리 회로",
+      "parentId": "u30"
+    },
+    {
+      "id": "c328",
+      "type": "개념",
+      "name": "동기 예외",
+      "parentId": "u30"
+    },
+    {
+      "id": "c329",
+      "type": "개념",
+      "name": "스택 포인터",
+      "parentId": "u30"
+    },
+    {
+      "id": "c330",
+      "type": "개념",
+      "name": "시스템 버스",
+      "parentId": "u30"
+    },
+    {
+      "id": "c331",
+      "type": "개념",
+      "name": "인터럽트",
+      "parentId": "u30"
+    },
+    {
+      "id": "c332",
+      "type": "개념",
+      "name": "캐시 메모리",
+      "parentId": "u30"
+    },
+    {
+      "id": "c333",
+      "type": "개념",
+      "name": "컴퓨터 구조",
+      "parentId": "u30"
+    },
+    {
+      "id": "u31",
+      "type": "대단원",
+      "name": "파일 시스템",
+      "parentId": "s9"
+    },
+    {
+      "id": "c334",
+      "type": "개념",
+      "name": "inode",
+      "parentId": "u31"
+    },
+    {
+      "id": "c335",
+      "type": "개념",
+      "name": "디렉터리 엔트리",
+      "parentId": "u31"
+    },
+    {
+      "id": "c336",
+      "type": "개념",
+      "name": "파일 디스크립터",
+      "parentId": "u31"
+    },
+    {
+      "id": "c337",
+      "type": "개념",
+      "name": "파일 시스템 마운트",
+      "parentId": "u31"
+    },
+    {
+      "id": "u32",
+      "type": "대단원",
+      "name": "프로세스와 동시성",
+      "parentId": "s9"
+    },
+    {
+      "id": "c338",
+      "type": "개념",
+      "name": "CFS",
+      "parentId": "u32"
+    },
+    {
+      "id": "c339",
+      "type": "개념",
+      "name": "CPU 버스트",
+      "parentId": "u32"
+    },
+    {
+      "id": "c340",
+      "type": "개념",
+      "name": "CPU 스케줄링",
+      "parentId": "u32"
+    },
+    {
+      "id": "c341",
+      "type": "개념",
+      "name": "EEVDF",
+      "parentId": "u32"
+    },
+    {
+      "id": "c342",
+      "type": "개념",
+      "name": "경쟁 상태",
+      "parentId": "u32"
+    },
+    {
+      "id": "c343",
+      "type": "개념",
+      "name": "교착 상태",
+      "parentId": "u32"
+    },
+    {
+      "id": "c344",
+      "type": "개념",
+      "name": "동시성",
+      "parentId": "u32"
+    },
+    {
+      "id": "c345",
+      "type": "개념",
+      "name": "바쁜 대기",
+      "parentId": "u32"
+    },
+    {
+      "id": "c346",
+      "type": "개념",
+      "name": "병렬성",
+      "parentId": "u32"
+    },
+    {
+      "id": "c347",
+      "type": "개념",
+      "name": "스레드",
+      "parentId": "u32"
+    },
+    {
+      "id": "c348",
+      "type": "개념",
+      "name": "운영체제",
+      "parentId": "u32"
+    },
+    {
+      "id": "c349",
+      "type": "개념",
+      "name": "임계 영역",
+      "parentId": "u32"
+    },
+    {
+      "id": "c350",
+      "type": "개념",
+      "name": "프로세스",
+      "parentId": "u32"
+    },
+    {
+      "id": "c351",
+      "type": "개념",
+      "name": "프로세스 동기화",
+      "parentId": "u32"
+    },
+    {
+      "id": "s10",
+      "type": "과목",
+      "name": "프로그래밍 언어",
+      "parentId": null
+    },
+    {
+      "id": "u33",
+      "type": "대단원",
+      "name": "자바 동시성",
+      "parentId": "s10"
+    },
+    {
+      "id": "c352",
+      "type": "개념",
+      "name": "LockSupport",
+      "parentId": "u33"
+    },
+    {
+      "id": "c353",
+      "type": "개념",
+      "name": "ReentrantLock",
+      "parentId": "u33"
+    },
+    {
+      "id": "c354",
+      "type": "개념",
+      "name": "Runnable",
+      "parentId": "u33"
+    },
+    {
+      "id": "c355",
+      "type": "개념",
+      "name": "Thread.join",
+      "parentId": "u33"
+    },
+    {
+      "id": "c356",
+      "type": "개념",
+      "name": "ThreadLocal",
+      "parentId": "u33"
+    },
+    {
+      "id": "c357",
+      "type": "개념",
+      "name": "synchronized",
+      "parentId": "u33"
+    },
+    {
+      "id": "c358",
+      "type": "개념",
+      "name": "volatile",
+      "parentId": "u33"
+    },
+    {
+      "id": "c359",
+      "type": "개념",
+      "name": "동시성 큐",
+      "parentId": "u33"
+    },
+    {
+      "id": "c360",
+      "type": "개념",
+      "name": "스레드 상태",
+      "parentId": "u33"
+    },
+    {
+      "id": "c361",
+      "type": "개념",
+      "name": "스레드 인터럽트",
+      "parentId": "u33"
+    },
+    {
+      "id": "c362",
+      "type": "개념",
+      "name": "자바 스레드",
+      "parentId": "u33"
+    },
+    {
+      "id": "u34",
+      "type": "대단원",
+      "name": "자바 언어와 런타임",
+      "parentId": "s10"
+    },
+    {
+      "id": "c363",
+      "type": "개념",
+      "name": "JDK",
+      "parentId": "u34"
+    },
+    {
+      "id": "c364",
+      "type": "개념",
+      "name": "JVM",
+      "parentId": "u34"
+    },
+    {
+      "id": "c365",
+      "type": "개념",
+      "name": "JVM 메모리",
+      "parentId": "u34"
+    },
+    {
+      "id": "c366",
+      "type": "개념",
+      "name": "Java Stream",
+      "parentId": "u34"
+    },
+    {
+      "id": "c367",
+      "type": "개념",
+      "name": "Optional",
+      "parentId": "u34"
+    },
+    {
+      "id": "c368",
+      "type": "개념",
+      "name": "printf 서식 지정",
+      "parentId": "u34"
+    },
+    {
+      "id": "c369",
+      "type": "개념",
+      "name": "리플렉션",
+      "parentId": "u34"
+    },
+    {
+      "id": "c370",
+      "type": "개념",
+      "name": "메서드",
+      "parentId": "u34"
+    },
+    {
+      "id": "c371",
+      "type": "개념",
+      "name": "병렬 스트림",
+      "parentId": "u34"
+    },
+    {
+      "id": "c372",
+      "type": "개념",
+      "name": "생성자",
+      "parentId": "u34"
+    },
+    {
+      "id": "c373",
+      "type": "개념",
+      "name": "애너테이션 보존 정책",
+      "parentId": "u34"
+    },
+    {
+      "id": "c374",
+      "type": "개념",
+      "name": "예외 처리",
+      "parentId": "u34"
+    },
+    {
+      "id": "c375",
+      "type": "개념",
+      "name": "인스턴스",
+      "parentId": "u34"
+    },
+    {
+      "id": "c376",
+      "type": "개념",
+      "name": "자바 바이트코드",
+      "parentId": "u34"
+    },
+    {
+      "id": "c377",
+      "type": "개념",
+      "name": "자바 애너테이션",
+      "parentId": "u34"
+    },
+    {
+      "id": "c378",
+      "type": "개념",
+      "name": "제네릭",
+      "parentId": "u34"
+    },
+    {
+      "id": "c379",
+      "type": "개념",
+      "name": "지연 평가",
+      "parentId": "u34"
+    },
+    {
+      "id": "c380",
+      "type": "개념",
+      "name": "직렬화",
+      "parentId": "u34"
+    },
+    {
+      "id": "c381",
+      "type": "개념",
+      "name": "체크 예외",
+      "parentId": "u34"
+    },
+    {
+      "id": "c382",
+      "type": "개념",
+      "name": "컬렉션",
+      "parentId": "u34"
+    },
+    {
+      "id": "c383",
+      "type": "개념",
+      "name": "클래스",
+      "parentId": "u34"
+    },
+    {
+      "id": "c384",
+      "type": "개념",
+      "name": "클래스 변수(static)",
+      "parentId": "u34"
+    },
+    {
+      "id": "s11",
+      "type": "과목",
+      "name": "학습 방법",
+      "parentId": null
+    },
+    {
+      "id": "u35",
+      "type": "대단원",
+      "name": "학습 전략",
+      "parentId": "s11"
+    },
+    {
+      "id": "c385",
+      "type": "개념",
+      "name": "파인만 기법",
+      "parentId": "u35"
+    }
+  ],
+  "relations": [
+    {
+      "fromConceptId": "c1",
+      "toConceptId": "c2",
+      "label": "복구 수단",
+      "evidence": "전통적인 빠른 재전송에서는 중복 ACK 세 개를 대표적인 기준으로 사용하여 타임아웃 전에도 손실을 의심한 구간을 다시 보낸다.",
+      "sourceUrl": "https://app.notion.com/p/CS-TCP-UDP-3dce65dacd3d81978a94d79a40911623?pvs=25#8d91ce7b7adf4fb29fc25ce75ce799a0"
+    },
+    {
+      "fromConceptId": "c18",
+      "toConceptId": "c19",
+      "label": "자원 식별",
+      "evidence": "HTTP URI를 통해 제어할 자원을 명시",
+      "sourceUrl": "https://app.notion.com/p/416e65dacd3d80238479da7023bf16d1"
+    },
+    {
+      "fromConceptId": "c213",
+      "toConceptId": "c215",
+      "label": "의존 객체 주입",
+      "evidence": "자동 의존성 주입: 객체 생성 시 필요한 부품(의존성)이 컨테이너에 의해 자동으로 조립",
+      "sourceUrl": "https://app.notion.com/p/40ce65dacd3d80aab394e6b6ac72dddc"
+    },
+    {
+      "fromConceptId": "c110",
+      "toConceptId": "c103",
+      "label": "결과물로 표현",
+      "evidence": "결과물 = ERD",
+      "sourceUrl": "https://app.notion.com/p/408e65dacd3d8075899df4af130385ac"
+    },
+    {
+      "fromConceptId": "c165",
+      "toConceptId": "c87",
+      "label": "DBMS에 전달",
+      "evidence": "Java에서는 JDBC를 이용하여 SQL을 DBMS와 주고 받는다.",
+      "sourceUrl": "https://app.notion.com/p/407e65dacd3d80978047efcc435aee1e"
+    },
+    {
+      "fromConceptId": "c113",
+      "toConceptId": "c88",
+      "label": "나눈 테이블 다시 결합",
+      "evidence": "나누어 저장(정규화)하고, 필요할때 다시 합쳐서 보는 것 → 그 다시 합치는 작업을 JOIN",
+      "sourceUrl": "https://app.notion.com/p/406e65dacd3d806ba19bfb48940332dc"
+    },
+    {
+      "fromConceptId": "c167",
+      "toConceptId": "c165",
+      "label": "DB 접근에 사용",
+      "evidence": "JPA는 애플리케이션과 JDBC 사이에서 동작",
+      "sourceUrl": "https://app.notion.com/p/405e65dacd3d806692c1c2f3583db521"
+    },
+    {
+      "fromConceptId": "c169",
+      "toConceptId": "c175",
+      "label": "매핑 방식",
+      "evidence": "Jdbc보다 더 많은 기능을 제공하는 SQL Mapper임",
+      "sourceUrl": "https://app.notion.com/p/404e65dacd3d8032b608f67554250aa0"
+    },
+    {
+      "fromConceptId": "c273",
+      "toConceptId": "c270",
+      "label": "검색용 벡터 생성",
+      "evidence": "청킹 → 임베딩 → 벡터 검색 → 근거 기반 생성",
+      "sourceUrl": "https://app.notion.com/p/400e65dacd3d8063a61cff550b8c89cf"
+    },
+    {
+      "fromConceptId": "c184",
+      "toConceptId": "c186",
+      "label": "속성·객체 조회",
+      "evidence": "JSP에서 속성과 객체의 값을 조회,계산하는 표현식 언어",
+      "sourceUrl": "https://app.notion.com/p/3f8e65dacd3d800d8082ec5495012531"
+    },
+    {
+      "fromConceptId": "c20",
+      "toConceptId": "c239",
+      "label": "파일과 폼 동시 전송",
+      "evidence": "multipart/form-data; boundary=——-XXX는 여러 파일과 폼의 내용을 함께 전송 가능",
+      "sourceUrl": "https://app.notion.com/p/3f7e65dacd3d80fd8c79ecaa321c972c"
+    },
+    {
+      "fromConceptId": "c186",
+      "toConceptId": "c231",
+      "label": "서블릿 기반 템플릿",
+      "evidence": "Servlet 기술을 기반으로 동적 웹 콘텐츠를 만드는 서버 측 템플릿 기술",
+      "sourceUrl": "https://app.notion.com/p/3f2e65dacd3d807e8c5fd5a42e7c5b09"
+    },
+    {
+      "fromConceptId": "c45",
+      "toConceptId": "c43",
+      "label": "하위 종류",
+      "evidence": "WAS는 미들웨어의 일종",
+      "sourceUrl": "https://app.notion.com/p/3e3e65dacd3d80bfa32def429ab5be29"
+    },
+    {
+      "fromConceptId": "c6",
+      "toConceptId": "c1",
+      "label": "빠른 재전송 단서",
+      "evidence": "전통적인 빠른 재전송에서는 중복 ACK 세 개를 대표적인 기준으로 사용하여 타임아웃 전에도 손실을 의심한 구간을 다시 보낸다.",
+      "sourceUrl": "https://app.notion.com/p/CS-TCP-UDP-3dce65dacd3d81978a94d79a40911623?pvs=25#8d91ce7b7adf4fb29fc25ce75ce799a0"
+    },
+    {
+      "fromConceptId": "c4",
+      "toConceptId": "c5",
+      "label": "추정값과 변동을 반영",
+      "evidence": "RTO는 RTT 추정과 변동을 고려해 설정하는 제한 시간이라 두 값을 같은 것으로 외우면 안 된다.",
+      "sourceUrl": "https://app.notion.com/p/CS-TCP-UDP-3dce65dacd3d81978a94d79a40911623?pvs=25#8d91ce7b7adf4fb29fc25ce75ce799a0"
+    },
+    {
+      "fromConceptId": "c5",
+      "toConceptId": "c1",
+      "label": "만료 시 미확인 범위 재전송",
+      "evidence": "timeout은 데이터가 반드시 사라졌다는 직접 증거가 아니라 정해진 시간 안에 ACK를 받지 못했다는 관찰이다. 송신자는 안전하게 같은 바이트 범위를 다시 보내고, 수신자는 순서 번호를 이용해 중복을 구분한다.",
+      "sourceUrl": "https://app.notion.com/p/CS-TCP-UDP-3d7e65dacd3d814ab6bbeec778ba9b17?pvs=25#38501c0ebb07457fa9d3081122c57bd6"
+    },
+    {
+      "fromConceptId": "c15",
+      "toConceptId": "c12",
+      "label": "세션 유지에 사용",
+      "evidence": "Session을 유지하는 방법은 쿠키가 대표적이다.",
+      "sourceUrl": "https://app.notion.com/p/3e1e65dacd3d80b98c67f2b08514b3ad"
+    },
+    {
+      "fromConceptId": "c22",
+      "toConceptId": "c222",
+      "label": "읽기·쓰기 선택 조건",
+      "evidence": "본문 변환은 Java 타입과 미디어 타입을 함께 보고 선택한다.",
+      "sourceUrl": "https://app.notion.com/p/3dae65dacd3d814e8870d30adc7b27dd"
+    },
+    {
+      "fromConceptId": "c221",
+      "toConceptId": "c223",
+      "label": "담당 핸들러 실행을 위임",
+      "evidence": "DispatcherServlet은 HandlerMapping으로 요청 담당자를 찾고, HandlerAdapter로 그 담당자를 실행하며, 화면 응답이 필요하면 ViewResolver로 논리 View 이름을 실제 View에 연결한다.",
+      "sourceUrl": "https://app.notion.com/p/3d5e65dacd3d81ab9451d0b579cef57c"
+    },
+    {
+      "fromConceptId": "c238",
+      "toConceptId": "c231",
+      "label": "HTTP 요청을 전달",
+      "evidence": "Spring Boot는 내장 Tomcat을 시작하고, Tomcat의 Servlet Container가 HTTP 요청과 Servlet 호출 사이를 연결한다.",
+      "sourceUrl": "https://app.notion.com/p/3cbe65dacd3d81acbaacc0d86757e723"
+    },
+    {
+      "fromConceptId": "c362",
+      "toConceptId": "c354",
+      "label": "작업을 실행",
+      "evidence": "Runnable은 할 일을 표현하고, Thread는 그 일을 실행하는 주체다.",
+      "sourceUrl": "https://app.notion.com/p/3c9e65dacd3d8117be10e8d3c52afb05"
+    },
+    {
+      "fromConceptId": "c280",
+      "toConceptId": "c281",
+      "label": "저랭크 매개변수 학습 방식",
+      "evidence": "LoRA는 기존 Weight 자체를 거의 건드리지 않고 별도 저랭크 Parameter를 추가하므로 PEFT에 속한다.",
+      "sourceUrl": "https://app.notion.com/p/3c8e65dacd3d8121805cdb74b0f55814"
+    },
+    {
+      "fromConceptId": "c335",
+      "toConceptId": "c334",
+      "label": "이름을 inode에 연결",
+      "evidence": "Unix 계열의 핵심 탐색 흐름은 경로 → 디렉터리 엔트리 → inode → 데이터 블록이다.",
+      "sourceUrl": "https://app.notion.com/p/3c6e65dacd3d816ebd75c24b56577439"
+    },
+    {
+      "fromConceptId": "c219",
+      "toConceptId": "c203",
+      "label": "빈 정의를 등록",
+      "evidence": "컴포넌트 스캔의 결과는 먼저 BeanDefinition 등록이다.",
+      "sourceUrl": "https://app.notion.com/p/3c6e65dacd3d810b985dc00f486e8394"
+    },
+    {
+      "fromConceptId": "c274",
+      "toConceptId": "c269",
+      "label": "생성에 쓸 문맥을 제공",
+      "evidence": "IR은 관련 후보를 찾고, RAG는 그 후보를 외부 문맥으로 사용해 답을 생성한다.",
+      "sourceUrl": "https://app.notion.com/p/3c2e65dacd3d81438343d9f226f9f2f4"
+    },
+    {
+      "fromConceptId": "c278",
+      "toConceptId": "c271",
+      "label": "토큰 간 정보 교환",
+      "evidence": "RNN은 상태를 순차 전달하고 Transformer는 Attention으로 Token 간 정보를 직접 교환한다.",
+      "sourceUrl": "https://app.notion.com/p/3c1e65dacd3d813aa1e7db0ed70dd213"
+    },
+    {
+      "fromConceptId": "c357",
+      "toConceptId": "c349",
+      "label": "동시 진입 제한",
+      "evidence": "synchronized는 같은 모니터의 임계 영역에 한 번에 하나의 스레드만 진입시켜 이 전제를 지킨다.",
+      "sourceUrl": "https://app.notion.com/p/3bee65dacd3d814d9419e19471d70370"
+    },
+    {
+      "fromConceptId": "c369",
+      "toConceptId": "c377",
+      "label": "런타임 메타데이터 조회",
+      "evidence": "RUNTIME은 메서드가 실행되는 시점이 아니라, JVM 실행 중 Annotation을 Reflection으로 읽을 수 있게 보존하는 정책이다.",
+      "sourceUrl": "https://app.notion.com/p/3bbe65dacd3d813c8aa5e5988cb8c25f"
+    },
+    {
+      "fromConceptId": "c9",
+      "toConceptId": "c24",
+      "label": "표현 버전 비교",
+      "evidence": "ETag는 서버가 표현 버전을 식별하기 위해 정한 불투명한 값이고, If-None-Match는 캐시에 저장된 태그와 현재 태그가 다른지 묻는 조건부 요청 헤더다.",
+      "sourceUrl": "https://app.notion.com/p/3b9e65dacd3d81daa8def1aff669f409"
+    },
+    {
+      "fromConceptId": "c24",
+      "toConceptId": "c14",
+      "label": "304 응답 때 본문 재사용",
+      "evidence": "저장된 본문은 조건부 요청의 결과가 304라면 다시 사용할 수 있다.",
+      "sourceUrl": "https://app.notion.com/p/3b9e65dacd3d81daa8def1aff669f409"
+    },
+    {
+      "fromConceptId": "c81",
+      "toConceptId": "c82",
+      "label": "그룹화 후 조건 적용",
+      "evidence": "WHERE는 그룹을 만들기 전에 개별 행을 필터링한다. HAVING은 그룹과 집계값이 만들어진 뒤 그룹 전체를 필터링한다.",
+      "sourceUrl": "https://app.notion.com/p/3b4e65dacd3d812c98fbc2905492bf11"
+    },
+    {
+      "fromConceptId": "c289",
+      "toConceptId": "c291",
+      "label": "손실에서 기울기 계산",
+      "evidence": "역전파는 손실에서 시작해 계산 그래프를 반대로 이동하며 연쇄법칙으로 모든 가중치와 편향의 gradient를 계산한다.",
+      "sourceUrl": "https://app.notion.com/p/3b4e65dacd3d816ead6df990b453d99b"
+    },
+    {
+      "fromConceptId": "c55",
+      "toConceptId": "c53",
+      "label": "시각화 기반",
+      "evidence": "Seaborn은 Matplotlib을 기반으로 DataFrame과 통계 계산을 연결한다.",
+      "sourceUrl": "https://app.notion.com/p/3b3e65dacd3d8170bb4fe657c2a7da51"
+    },
+    {
+      "fromConceptId": "c269",
+      "toConceptId": "c276",
+      "label": "검색 자료 추가",
+      "evidence": "RAG는 질문과 관련된 외부 자료를 검색해 그 자료를 Context에 추가하는 설계 방식이다.",
+      "sourceUrl": "https://app.notion.com/p/3b2e65dacd3d810fb516fcc54a8d4f0c"
+    },
+    {
+      "fromConceptId": "c332",
+      "toConceptId": "c325",
+      "label": "메모리 접근 대기 단축",
+      "evidence": "캐시 메모리는 CPU가 곧 사용할 가능성이 높은 명령어와 데이터를 CPU 가까이에 임시 보관해 이 대기 시간을 줄인다.",
+      "sourceUrl": "https://app.notion.com/p/3b1e65dacd3d81a2baf4f20c6715620a"
+    },
+    {
+      "fromConceptId": "c383",
+      "toConceptId": "c375",
+      "label": "인스턴스 생성",
+      "evidence": "그 클래스를 바탕으로 실제로 만들어진 결과물이 객체(인스턴스) 입니다.",
+      "sourceUrl": "https://app.notion.com/p/38ee65dacd3d8049b5a2c4047ff0049e"
+    }
+  ]
+}

@@ -1,0 +1,6151 @@
+{
+  "scope": {
+    "name": "Coding → Study",
+    "url": "https://app.notion.com/p/39ae65dacd3d807287ebdad6ef5a8fd2",
+    "drawingUrl": "http://localhost:5174/drawing/cffceaeb-0fc1-4cdc-ac1c-19e0a55ef573",
+    "view": "전체 보기",
+    "date": "2026-11-12"
+  },
+  "pages": [
+    {
+      "i": 0,
+      "title": "[SSAFY] REST API",
+      "url": "https://app.notion.com/p/416e65dacd3d80238479da7023bf16d1",
+      "conceptIds": [
+        "c18",
+        "c19",
+        "c10"
+      ]
+    },
+    {
+      "i": 1,
+      "title": "[SSAFY] AJAX",
+      "url": "https://app.notion.com/p/415e65dacd3d80738dd8e70796b2e1ac",
+      "conceptIds": [
+        "c253"
+      ]
+    },
+    {
+      "i": 2,
+      "title": "[SSAFY] Dynamic SQL & Transaction",
+      "url": "https://app.notion.com/p/415e65dacd3d80f68b4ecf9c9083c7ed",
+      "conceptIds": [
+        "c179",
+        "c130"
+      ],
+      "reason": "본문 없음 · 제목에 명시된 개념"
+    },
+    {
+      "i": 3,
+      "title": "[SSAFY] MyBatis",
+      "url": "https://app.notion.com/p/414e65dacd3d80f19cceedf74276f7c9",
+      "conceptIds": [
+        "c169",
+        "c178",
+        "c177"
+      ]
+    },
+    {
+      "i": 4,
+      "title": "[SSAFY] MVC3",
+      "url": "https://app.notion.com/p/413e65dacd3d8009bf54caf60b4a79e3",
+      "conceptIds": [
+        "c235",
+        "c153"
+      ]
+    },
+    {
+      "i": 5,
+      "title": "[DB] PostgreSQL",
+      "url": "https://app.notion.com/p/410e65dacd3d809094e2e01a169881f8",
+      "conceptIds": [
+        "c119",
+        "c127",
+        "c116",
+        "c120"
+      ]
+    },
+    {
+      "i": 6,
+      "title": "[SSAFY] MVC2",
+      "url": "https://app.notion.com/p/410e65dacd3d80439411c5321bc62799",
+      "conceptIds": [
+        "c220",
+        "c239",
+        "c8"
+      ]
+    },
+    {
+      "i": 7,
+      "title": "[CS트리 구성하기] CPU가 작동하는 원리",
+      "url": "https://app.notion.com/p/40fe65dacd3d801284bedb0982ab398c",
+      "conceptIds": [
+        "c327",
+        "c326",
+        "c324",
+        "c319"
+      ]
+    },
+    {
+      "i": 8,
+      "title": "[AI-Launch] 같은 프롬프트인데 왜 매번 다르게 나올까 LORA 란게 있으면 된다던데 어떤 원리고 어떻게 쓰는 걸까?",
+      "url": "https://app.notion.com/p/40fe65dacd3d802aa303f6591da31c30",
+      "conceptIds": [
+        "c297",
+        "c280",
+        "c296"
+      ]
+    },
+    {
+      "i": 9,
+      "title": "[SSAFY] Spring-MVC",
+      "url": "https://app.notion.com/p/40fe65dacd3d800c8e00f9bbb87942c2",
+      "conceptIds": [
+        "c221",
+        "c224",
+        "c223",
+        "c229"
+      ]
+    },
+    {
+      "i": 10,
+      "title": "[AI-Launch] AI가 짠 코드, 내가 설명할 수 있을까?",
+      "url": "https://app.notion.com/p/40ee65dacd3d80a1939cf66ab304ed10",
+      "conceptIds": [
+        "c385"
+      ]
+    },
+    {
+      "i": 11,
+      "title": "[SSAFY] AOP",
+      "url": "https://app.notion.com/p/40ee65dacd3d80aba71efdc4ed1c12cb",
+      "conceptIds": [
+        "c156",
+        "c157",
+        "c163"
+      ]
+    },
+    {
+      "i": 12,
+      "title": "[SSAFY] Boot",
+      "url": "https://app.notion.com/p/40ce65dacd3d80bc9459e63e92fffbc0",
+      "conceptIds": [
+        "c205",
+        "c219",
+        "c216"
+      ]
+    },
+    {
+      "i": 13,
+      "title": "[SSAFY] DI(Dependency Injection)",
+      "url": "https://app.notion.com/p/40ce65dacd3d80aab394e6b6ac72dddc",
+      "conceptIds": [
+        "c215",
+        "c213",
+        "c211"
+      ]
+    },
+    {
+      "i": 14,
+      "title": "[AI-Launch] Connector로 내 데이터와 AI 연결하기",
+      "url": "https://app.notion.com/p/40ce65dacd3d80f2ba90c6f83da99e48",
+      "conceptIds": [
+        "c307"
+      ],
+      "reason": "본문 없음 · 제목에 명시된 개념"
+    },
+    {
+      "i": 15,
+      "title": "[SSAFY] Spring Framework",
+      "url": "https://app.notion.com/p/40ce65dacd3d80f98019cf64b3f21592",
+      "conceptIds": [
+        "c206",
+        "c215",
+        "c156",
+        "c145"
+      ]
+    },
+    {
+      "i": 16,
+      "title": "[Spring DB] Spring Transaction",
+      "url": "https://app.notion.com/p/40ae65dacd3d8085acd5cec511dd65a0",
+      "conceptIds": [
+        "c159",
+        "c157",
+        "c161"
+      ]
+    },
+    {
+      "i": 17,
+      "title": "[SSAFY] DB-모델링",
+      "url": "https://app.notion.com/p/408e65dacd3d8075899df4af130385ac",
+      "conceptIds": [
+        "c110",
+        "c103",
+        "c107"
+      ]
+    },
+    {
+      "i": 18,
+      "title": "[Spring BD] QueryDSL",
+      "url": "https://app.notion.com/p/407e65dacd3d8008aeeec327a61bd57f",
+      "conceptIds": [
+        "c173",
+        "c151"
+      ]
+    },
+    {
+      "i": 19,
+      "title": "SK - AIGEN",
+      "url": "https://app.notion.com/p/407e65dacd3d80aa97c0fdd343e20cb7",
+      "conceptIds": [],
+      "reason": "지원·면접 절차 안내"
+    },
+    {
+      "i": 20,
+      "title": "[SSAFY] JDBC",
+      "url": "https://app.notion.com/p/407e65dacd3d80978047efcc435aee1e",
+      "conceptIds": [
+        "c165",
+        "c166",
+        "c87",
+        "c181"
+      ]
+    },
+    {
+      "i": 21,
+      "title": "[Spring DB] 스프링 데이터 JPA",
+      "url": "https://app.notion.com/p/406e65dacd3d8014a963ce4f23397e4a",
+      "conceptIds": [
+        "c176",
+        "c167",
+        "c180"
+      ]
+    },
+    {
+      "i": 22,
+      "title": "[SAFFY] JOIN 와 SubQuery",
+      "url": "https://app.notion.com/p/406e65dacd3d806ba19bfb48940332dc",
+      "conceptIds": [
+        "c88",
+        "c113",
+        "c95"
+      ]
+    },
+    {
+      "i": 23,
+      "title": "[SQLD] SQLD시험",
+      "url": "https://app.notion.com/p/405e65dacd3d80488915ef61637217c5",
+      "conceptIds": [
+        "c110",
+        "c103",
+        "c113",
+        "c95"
+      ]
+    },
+    {
+      "i": 24,
+      "title": "[Spring DB2] JPA",
+      "url": "https://app.notion.com/p/405e65dacd3d806692c1c2f3583db521",
+      "conceptIds": [
+        "c167",
+        "c171",
+        "c165"
+      ]
+    },
+    {
+      "i": 25,
+      "title": "[SSAFY] battle-ssafy",
+      "url": "https://app.notion.com/p/400e65dacd3d802a8495e2f0e1b23ab1",
+      "conceptIds": [],
+      "reason": "이미지만 있고 본문 설명이 없음"
+    },
+    {
+      "i": 26,
+      "title": "[Spring BD] MyBatis",
+      "url": "https://app.notion.com/p/404e65dacd3d8032b608f67554250aa0",
+      "conceptIds": [
+        "c169",
+        "c175",
+        "c179"
+      ]
+    },
+    {
+      "i": 27,
+      "title": "[Spring DB2] 데이터 접근 기술 -스프링",
+      "url": "https://app.notion.com/p/400e65dacd3d8039b2a3fab106963251",
+      "conceptIds": [
+        "c168",
+        "c170"
+      ]
+    },
+    {
+      "i": 28,
+      "title": "[SSAFY] AI 코어 PJT-RAG 기반 도메인 지식 서비스",
+      "url": "https://app.notion.com/p/400e65dacd3d8063a61cff550b8c89cf",
+      "conceptIds": [
+        "c269",
+        "c275",
+        "c273",
+        "c270"
+      ]
+    },
+    {
+      "i": 29,
+      "title": "[Spring DB] 스프링과 문제 해결 - 트랜잭션",
+      "url": "https://app.notion.com/p/3fce65dacd3d804f9877e588c01a0fb4",
+      "conceptIds": [
+        "c162",
+        "c160",
+        "c356"
+      ]
+    },
+    {
+      "i": 30,
+      "title": "[Spring DB] 트랜잭션(Transaction)",
+      "url": "https://app.notion.com/p/3fbe65dacd3d8035854fe09eed9348b7",
+      "conceptIds": [
+        "c130",
+        "c126",
+        "c131"
+      ]
+    },
+    {
+      "i": 31,
+      "title": "[Spring DB] 커넥션풀과 데이터소스 이해",
+      "url": "https://app.notion.com/p/3fbe65dacd3d8076a485fc32cb161675",
+      "conceptIds": [
+        "c181",
+        "c164"
+      ]
+    },
+    {
+      "i": 32,
+      "title": "AI  역량 평가",
+      "url": "https://app.notion.com/p/3ebe65dacd3d80d8bc56d90441b7512f",
+      "conceptIds": [],
+      "reason": "이미지만 있고 본문 설명이 없음"
+    },
+    {
+      "i": 33,
+      "title": "[빅분기 실기]",
+      "url": "https://app.notion.com/p/3f9e65dacd3d8029bc36ccc3f2adce61",
+      "conceptIds": [
+        "c67",
+        "c68"
+      ]
+    },
+    {
+      "i": 34,
+      "title": "[SSAFY] Filter",
+      "url": "https://app.notion.com/p/3f9e65dacd3d802a87b2df827e54a874",
+      "conceptIds": [
+        "c232",
+        "c233"
+      ]
+    },
+    {
+      "i": 35,
+      "title": "[SSAFY] EL, JSTL",
+      "url": "https://app.notion.com/p/3f8e65dacd3d800d8082ec5495012531",
+      "conceptIds": [
+        "c186",
+        "c184",
+        "c187",
+        "c198"
+      ]
+    },
+    {
+      "i": 36,
+      "title": "[Spring DB] JDBC",
+      "url": "https://app.notion.com/p/3f7e65dacd3d805981afcfd82fff8d99",
+      "conceptIds": [
+        "c165",
+        "c172",
+        "c174"
+      ]
+    },
+    {
+      "i": 37,
+      "title": "[취업] AI 프로젝트",
+      "url": "https://app.notion.com/p/3f7e65dacd3d80bc8d13e3dc125f735d",
+      "conceptIds": [
+        "c132"
+      ]
+    },
+    {
+      "i": 38,
+      "title": "[Spring MVC2] 파일 업로드",
+      "url": "https://app.notion.com/p/3f7e65dacd3d80fd8c79ecaa321c972c",
+      "conceptIds": [
+        "c239",
+        "c20",
+        "c259"
+      ]
+    },
+    {
+      "i": 39,
+      "title": "[SSAFY] Cookie & Session",
+      "url": "https://app.notion.com/p/3f7e65dacd3d8009aee1d1bc6489d8e3",
+      "conceptIds": [
+        "c15",
+        "c12"
+      ],
+      "reason": "본문 없음 · 제목에 명시된 개념"
+    },
+    {
+      "i": 40,
+      "title": "[Spring MVC2] TypeConverter",
+      "url": "https://app.notion.com/p/3f5e65dacd3d8098a911c924c4c10d77",
+      "conceptIds": [
+        "c199",
+        "c196"
+      ]
+    },
+    {
+      "i": 41,
+      "title": "[시험 준비]HTML, CSS 정리",
+      "url": "https://app.notion.com/p/3f5e65dacd3d8011bd84cf47d66790ad",
+      "conceptIds": [
+        "c257",
+        "c264",
+        "c262",
+        "c256"
+      ]
+    },
+    {
+      "i": 42,
+      "title": "[SpringMVC2]Exception",
+      "url": "https://app.notion.com/p/3f2e65dacd3d80499204fda85181eacb",
+      "conceptIds": [
+        "c374",
+        "c233"
+      ]
+    },
+    {
+      "i": 43,
+      "title": "[SSAFY] JSP",
+      "url": "https://app.notion.com/p/3f2e65dacd3d807e8c5fd5a42e7c5b09",
+      "conceptIds": [
+        "c186",
+        "c231",
+        "c184",
+        "c187"
+      ]
+    },
+    {
+      "i": 44,
+      "title": "[SSAFY] Servlet",
+      "url": "https://app.notion.com/p/3f1e65dacd3d80879f3af1cdb36096e4",
+      "conceptIds": [
+        "c231",
+        "c233",
+        "c10"
+      ]
+    },
+    {
+      "i": 45,
+      "title": "[Spring MVC2] 로그인",
+      "url": "https://app.notion.com/p/3efe65dacd3d80949628cfcaa680091f",
+      "conceptIds": [
+        "c15",
+        "c12",
+        "c235",
+        "c236"
+      ]
+    },
+    {
+      "i": 46,
+      "title": "[Spring MVC2] Bean Validation",
+      "url": "https://app.notion.com/p/3eee65dacd3d80d6b0dad01875fa3a67",
+      "conceptIds": [
+        "c182",
+        "c191",
+        "c185"
+      ]
+    },
+    {
+      "i": 47,
+      "title": "AI 평가",
+      "url": "https://app.notion.com/p/3ece65dacd3d8051a8daff88c1ca31d9",
+      "conceptIds": [
+        "c71"
+      ]
+    },
+    {
+      "i": 48,
+      "title": "[Spring MVC2] Validation(검증)",
+      "url": "https://app.notion.com/p/3ebe65dacd3d80e6a52ff341cb30b7b6",
+      "conceptIds": [
+        "c197",
+        "c183",
+        "c185"
+      ]
+    },
+    {
+      "i": 49,
+      "title": "자바스크립트",
+      "url": "https://app.notion.com/p/3ebe65dacd3d8020866cedecfbfcc232",
+      "conceptIds": [
+        "c261",
+        "c258",
+        "c265"
+      ]
+    },
+    {
+      "i": 50,
+      "title": "[Spring MVC2] 메시지, 국제화",
+      "url": "https://app.notion.com/p/3eae65dacd3d800b95eaf43192713f3b",
+      "conceptIds": [
+        "c192",
+        "c188",
+        "c7"
+      ]
+    },
+    {
+      "i": 51,
+      "title": "CSS",
+      "url": "https://app.notion.com/p/3eae65dacd3d8016a725d56471b276cc",
+      "conceptIds": [
+        "c254",
+        "c256",
+        "c255"
+      ]
+    },
+    {
+      "i": 52,
+      "title": "[Spring MVC2] 스프링 통합과 폼",
+      "url": "https://app.notion.com/p/3e9e65dacd3d80938841f95494583f53",
+      "conceptIds": [
+        "c190",
+        "c201"
+      ]
+    },
+    {
+      "i": 53,
+      "title": "[SQL-기본] 저장 프로시저, 함수, 트리거",
+      "url": "https://app.notion.com/p/3e7e65dacd3d8026b922e2a4457e2f68",
+      "conceptIds": [
+        "c99",
+        "c100",
+        "c102"
+      ]
+    },
+    {
+      "i": 54,
+      "title": "[SQL-기본] 트랜잭션",
+      "url": "https://app.notion.com/p/3e7e65dacd3d80e88fccdeeb1640c365",
+      "conceptIds": [
+        "c130",
+        "c129",
+        "c128"
+      ]
+    },
+    {
+      "i": 55,
+      "title": "[SQL-기본] 데이터 무결성",
+      "url": "https://app.notion.com/p/3e7e65dacd3d8021ad5efc98f964d64a",
+      "conceptIds": [
+        "c107",
+        "c112",
+        "c106",
+        "c104"
+      ]
+    },
+    {
+      "i": 56,
+      "title": "[Spring MVC2] Thymeleaf",
+      "url": "https://app.notion.com/p/3dfe65dacd3d80b9b8f3db704972e2de",
+      "conceptIds": [
+        "c190",
+        "c194",
+        "c193"
+      ]
+    },
+    {
+      "i": 57,
+      "title": "[SQL-기본] 인덱스",
+      "url": "https://app.notion.com/p/3e6e65dacd3d80868e1fd1724443f22e",
+      "conceptIds": [
+        "c123",
+        "c125",
+        "c124",
+        "c122"
+      ]
+    },
+    {
+      "i": 58,
+      "title": "[SQL-기본] VIEW",
+      "url": "https://app.notion.com/p/3e6e65dacd3d805a82c7d7c85f966335",
+      "conceptIds": [
+        "c94",
+        "c86"
+      ]
+    },
+    {
+      "i": 59,
+      "title": "[SQL-기본] CASE",
+      "url": "https://app.notion.com/p/3e6e65dacd3d8080ada6db78f2a36b2b",
+      "conceptIds": [
+        "c79"
+      ]
+    },
+    {
+      "i": 60,
+      "title": "[SQL-기본] UNION",
+      "url": "https://app.notion.com/p/3e5e65dacd3d801fa070d25b67ff6767",
+      "conceptIds": [
+        "c89",
+        "c90"
+      ]
+    },
+    {
+      "i": 61,
+      "title": "[SQL-기본] SubQuery",
+      "url": "https://app.notion.com/p/3e5e65dacd3d80d29380dec2b3c95e6d",
+      "conceptIds": [
+        "c95",
+        "c97",
+        "c93"
+      ]
+    },
+    {
+      "i": 62,
+      "title": "[네트워크] 추가학습(NOTE)",
+      "url": "https://app.notion.com/p/3e3e65dacd3d80bfa32def429ab5be29",
+      "conceptIds": [
+        "c44",
+        "c45",
+        "c43",
+        "c35"
+      ]
+    },
+    {
+      "i": 63,
+      "title": "[SQL-기본] JOIN",
+      "url": "https://app.notion.com/p/3e3e65dacd3d801392d4ffefacec3a31",
+      "conceptIds": [
+        "c88",
+        "c92",
+        "c98",
+        "c96"
+      ]
+    },
+    {
+      "i": 64,
+      "title": "[Docker] Docker과 MySQL 연결하기",
+      "url": "https://app.notion.com/p/3e3e65dacd3d807abac8de08f9d16234",
+      "conceptIds": [
+        "c133",
+        "c117",
+        "c143",
+        "c140"
+      ]
+    },
+    {
+      "i": 65,
+      "title": "[Docker] Docker 입문",
+      "url": "https://app.notion.com/p/3e3e65dacd3d80f893cdf4b54f57a2a0",
+      "conceptIds": [
+        "c133",
+        "c141",
+        "c142"
+      ]
+    },
+    {
+      "i": 66,
+      "title": "[SQL] 관계형 데이터베이스 종류 및 MySQL",
+      "url": "https://app.notion.com/p/3e2e65dacd3d80f2a3d8f0fae539b92c",
+      "conceptIds": [
+        "c105",
+        "c117"
+      ]
+    },
+    {
+      "i": 67,
+      "title": "[SQL-입문] 데이터베이스",
+      "url": "https://app.notion.com/p/3e2e65dacd3d80819f40d120d793bf96",
+      "conceptIds": [
+        "c108",
+        "c109"
+      ]
+    },
+    {
+      "i": 68,
+      "title": "[네트워크] 프록시와 안정적인 트래픽",
+      "url": "https://app.notion.com/p/3e2e65dacd3d80f7a441e7989af1e7fd",
+      "conceptIds": [
+        "c46",
+        "c42",
+        "c40",
+        "c41"
+      ]
+    },
+    {
+      "i": 69,
+      "title": "SSAFY 16기 챌린지 2",
+      "url": "https://app.notion.com/p/3e2e65dacd3d80779445c6f1f68b1929",
+      "conceptIds": [
+        "c304",
+        "c280",
+        "c290"
+      ]
+    },
+    {
+      "i": 70,
+      "title": "Notebook의 개념이해",
+      "url": "https://app.notion.com/p/3e2e65dacd3d80aca76fc8bf2bc789ba",
+      "conceptIds": [
+        "c58",
+        "c57",
+        "c56"
+      ]
+    },
+    {
+      "i": 71,
+      "title": "[네트워크] HTTP응용",
+      "url": "https://app.notion.com/p/3e1e65dacd3d80b98c67f2b08514b3ad",
+      "conceptIds": [
+        "c15",
+        "c12",
+        "c263",
+        "c14"
+      ]
+    },
+    {
+      "i": 72,
+      "title": "[Spring MVC1] Servlet",
+      "url": "https://app.notion.com/p/3e0e65dacd3d809e99c1f4c7decf135a",
+      "conceptIds": [
+        "c231",
+        "c13"
+      ]
+    },
+    {
+      "i": 73,
+      "title": "[Spring] Thymeleaf 상품 관리와 폼 바인딩·PRG 흐름 완성하기",
+      "url": "https://app.notion.com/p/3dfe65dacd3d81bc866bca69d4331fe4",
+      "conceptIds": [
+        "c190",
+        "c201",
+        "c17",
+        "c189"
+      ]
+    },
+    {
+      "i": 74,
+      "title": "[Algorithm] 분할 정복·이진 탐색과 8가지 정렬 구현·비교하기",
+      "url": "https://app.notion.com/p/3dfe65dacd3d81d2b2e4f08bc6bcd9a9",
+      "conceptIds": [
+        "c248",
+        "c251",
+        "c247",
+        "c252"
+      ]
+    },
+    {
+      "i": 75,
+      "title": "Skill.md",
+      "url": "https://app.notion.com/p/3dde65dacd3d80ee9681ce675e5e24ff",
+      "conceptIds": [
+        "c139"
+      ],
+      "reason": "본문은 파일 첨부만 있어 제목 ‘Skill.md’를 근거로 분류"
+    },
+    {
+      "i": 76,
+      "title": "DeppWiki MCP 연결",
+      "url": "https://app.notion.com/p/3dde65dacd3d806793adf78b97311a73",
+      "conceptIds": [
+        "c310"
+      ],
+      "reason": "본문은 파일 첨부만 있어 제목 ‘DeppWiki MCP 연결’에서 MCP만 확인"
+    },
+    {
+      "i": 77,
+      "title": "[CS] TCP·UDP의 포트 식별부터 연결·재전송·윈도우 제어까지 연결하기",
+      "url": "https://app.notion.com/p/3dce65dacd3d81978a94d79a40911623",
+      "conceptIds": [
+        "c1",
+        "c6",
+        "c5",
+        "c4"
+      ]
+    },
+    {
+      "i": 78,
+      "title": "[Spring] 타입·미디어 타입으로 HTTP 메시지 컨버터 선택 과정 이해하기",
+      "url": "https://app.notion.com/p/3dae65dacd3d814e8870d30adc7b27dd",
+      "conceptIds": [
+        "c222",
+        "c22",
+        "c25"
+      ]
+    },
+    {
+      "i": 79,
+      "title": "[Spring] 요청 바인딩·JSON 변환부터 뷰·HTTP 응답까지 연결하기",
+      "url": "https://app.notion.com/p/3d9e65dacd3d81a4bd3dc85d8b1b2efa",
+      "conceptIds": [
+        "c195",
+        "c222",
+        "c190"
+      ]
+    },
+    {
+      "i": 80,
+      "title": "[Spring] HTTP 헤더·쿠키·요청 파라미터 조회와 직접 응답 작성하기",
+      "url": "https://app.notion.com/p/3d8e65dacd3d8112abe6ec2c6b92c22d",
+      "conceptIds": [
+        "c16",
+        "c15",
+        "c196",
+        "c231"
+      ]
+    },
+    {
+      "i": 81,
+      "title": "[CS] 포트부터 TCP 연결·신뢰성 제어와 UDP 차이까지 이해하기",
+      "url": "https://app.notion.com/p/3d7e65dacd3d814ab6bbeec778ba9b17",
+      "conceptIds": [
+        "c2",
+        "c1",
+        "c5",
+        "c3"
+      ]
+    },
+    {
+      "i": 82,
+      "title": "[Spring] SLF4J·Logback과 요청 조건별 매핑·회원 API 이해하기",
+      "url": "https://app.notion.com/p/3d6e65dacd3d81c2a29feb32f9e4fe72",
+      "conceptIds": [
+        "c227",
+        "c225",
+        "c237"
+      ]
+    },
+    {
+      "i": 83,
+      "title": "[Spring] HandlerMapping·HandlerAdapter·ViewResolver로 Spring MVC 요청 처리 연결하기",
+      "url": "https://app.notion.com/p/3d5e65dacd3d81ab9451d0b579cef57c",
+      "conceptIds": [
+        "c221",
+        "c224",
+        "c223",
+        "c229"
+      ]
+    },
+    {
+      "i": 84,
+      "title": "[Spring] HandlerAdapter로 V3·V4 컨트롤러 규약 통합하기",
+      "url": "https://app.notion.com/p/3d4e65dacd3d81cdaf6ad683febb3db5",
+      "conceptIds": [
+        "c223",
+        "c240",
+        "c226"
+      ]
+    },
+    {
+      "i": 85,
+      "title": "[CS] 네트워크 계층의 IP 주소·라우팅·단편화·주소 설정 이해하기",
+      "url": "https://app.notion.com/p/3d3e65dacd3d8199816fdb2ec647be54",
+      "conceptIds": [
+        "c28",
+        "c34",
+        "c37",
+        "c27"
+      ]
+    },
+    {
+      "i": 86,
+      "title": "[CS] 물리·데이터 링크 계층에서 이더넷·NIC·스위치 흐름 이해하기",
+      "url": "https://app.notion.com/p/3d3e65dacd3d81509929eaa6954cb270",
+      "conceptIds": [
+        "c37",
+        "c33",
+        "c36",
+        "c32"
+      ]
+    },
+    {
+      "i": 87,
+      "title": "[Java] Annotation의 유지 범위와 컴파일·런타임 처리 흐름 이해하기",
+      "url": "https://app.notion.com/p/3d2e65dacd3d815a96e7c1b67a4d0112",
+      "conceptIds": [
+        "c377",
+        "c373",
+        "c369"
+      ]
+    },
+    {
+      "i": 88,
+      "title": "[Spring] FrontControllerV3에서 ModelView와 MyView 렌더링 흐름 완성하기",
+      "url": "https://app.notion.com/p/3d2e65dacd3d81dd973cceb518d99a3c",
+      "conceptIds": [
+        "c240",
+        "c226",
+        "c186"
+      ]
+    },
+    {
+      "i": 89,
+      "title": "빅데이터분석기사 필기 시험",
+      "url": "https://app.notion.com/p/3bbe65dacd3d8015a387e562e4212f3b",
+      "conceptIds": [],
+      "reason": "본문 없는 시험 일정"
+    },
+    {
+      "i": 90,
+      "title": "[Spring] Front Controller V1·V2·V3에서 View와 Model 책임 분리하기",
+      "url": "https://app.notion.com/p/3d1e65dacd3d81fc9d02db591e3b6d04",
+      "conceptIds": [
+        "c240",
+        "c226",
+        "c144"
+      ]
+    },
+    {
+      "i": 91,
+      "title": "[Algorithm] 비교·비비교 정렬과 선택·삽입·카운팅·기수 정렬 이해하기",
+      "url": "https://app.notion.com/p/3d1e65dacd3d810cb20cdb347ce0edc8",
+      "conceptIds": [
+        "c250",
+        "c249",
+        "c245",
+        "c246"
+      ]
+    },
+    {
+      "i": 92,
+      "title": "[Spring] ControllerV1 다형성으로 회원 요청 라우팅·JSP 연결하기",
+      "url": "https://app.notion.com/p/3d0e65dacd3d81ee9cbbc05a3f6d982a",
+      "conceptIds": [
+        "c150",
+        "c240",
+        "c186"
+      ]
+    },
+    {
+      "i": 93,
+      "title": "[Spring] Servlet Controller와 JSP View로 MVC·Forward 흐름 구현하기",
+      "url": "https://app.notion.com/p/3cfe65dacd3d81db9368e28c7c0e40b1",
+      "conceptIds": [
+        "c231",
+        "c186",
+        "c144",
+        "c234"
+      ]
+    },
+    {
+      "i": 94,
+      "title": "[Algorithm] 선형·원형 큐와 Java Queue·Deque API 이해하기",
+      "url": "https://app.notion.com/p/3cfe65dacd3d81b0a681e3a428927073",
+      "conceptIds": [
+        "c244",
+        "c242",
+        "c241"
+      ]
+    },
+    {
+      "i": 95,
+      "title": "[Spring] JSP 역할 혼합의 한계와 MVC 책임 분리 이해하기",
+      "url": "https://app.notion.com/p/3cee65dacd3d81d7abaec2799d2219cb",
+      "conceptIds": [
+        "c186",
+        "c144"
+      ]
+    },
+    {
+      "i": 96,
+      "title": "[Spring] Servlet 회원 관리에서 동적 HTML과 템플릿 엔진 필요성 이해하기",
+      "url": "https://app.notion.com/p/3cde65dacd3d81f78844f1990fd14463",
+      "conceptIds": [
+        "c231",
+        "c200",
+        "c144"
+      ]
+    },
+    {
+      "i": 97,
+      "title": "[Spring] Servlet로 Query·Form·JSON 요청과 HTTP 응답 구성 이해하기",
+      "url": "https://app.notion.com/p/3cce65dacd3d8198b633efe9ee850860",
+      "conceptIds": [
+        "c231",
+        "c13",
+        "c260"
+      ]
+    },
+    {
+      "i": 98,
+      "title": "[CS] 네트워크 구조부터 OSI·TCP/IP 계층과 PDU·캡슐화까지 연결하기",
+      "url": "https://app.notion.com/p/3cae65dacd3d819cb53fdc9e23e7ab6d",
+      "conceptIds": [
+        "c29",
+        "c31",
+        "c30",
+        "c38"
+      ]
+    },
+    {
+      "i": 99,
+      "title": "[Spring] 내장 Tomcat에서 Servlet 요청·응답 흐름 추적하기",
+      "url": "https://app.notion.com/p/3cbe65dacd3d81acbaacc0d86757e723",
+      "conceptIds": [
+        "c238",
+        "c231",
+        "c13"
+      ]
+    },
+    {
+      "i": 100,
+      "title": "To-Do-List",
+      "url": "https://app.notion.com/p/3cbe65dacd3d801091bee4146f59f55f",
+      "conceptIds": [],
+      "reason": "강의 수강·책 구매 등 할 일 목록"
+    },
+    {
+      "i": 101,
+      "title": "[Spring] Bean 스코프·지연 조회와 scoped proxy 생명주기 이해하기",
+      "url": "https://app.notion.com/p/3cae65dacd3d81eda359d912e284ba6b",
+      "conceptIds": [
+        "c207",
+        "c210",
+        "c204"
+      ]
+    },
+    {
+      "i": 102,
+      "title": "[Spring] 빈 생명주기 콜백과 종료 메서드 추론 이해하기",
+      "url": "https://app.notion.com/p/3c9e65dacd3d811ca583da04be0d8875",
+      "conceptIds": [
+        "c212",
+        "c218",
+        "c209"
+      ]
+    },
+    {
+      "i": 103,
+      "title": "AI 시험 대비(4-1\\~5-2) 개념정리 및 문제",
+      "url": "https://app.notion.com/p/3c9e65dacd3d811488e6eedc9d374164",
+      "conceptIds": [
+        "c269",
+        "c306",
+        "c290",
+        "c281"
+      ]
+    },
+    {
+      "i": 104,
+      "title": "[빅분기] 분석 모형 설계와 회귀·분류·연관·군집 기법 연결하기",
+      "url": "https://app.notion.com/p/3c9e65dacd3d81b4900ec45169f7836d",
+      "conceptIds": [
+        "c65",
+        "c63",
+        "c64",
+        "c62"
+      ]
+    },
+    {
+      "i": 105,
+      "title": "[Java] Thread 생성 방식과 start·run·공유 상태 이해하기",
+      "url": "https://app.notion.com/p/3c9e65dacd3d8117be10e8d3c52afb05",
+      "conceptIds": [
+        "c362",
+        "c354",
+        "c342"
+      ]
+    },
+    {
+      "i": 106,
+      "title": "[AI] llama.cpp·GGUF로 양자화 모델의 추론·평가·변환 연결하기",
+      "url": "https://app.notion.com/p/3c9e65dacd3d81578995d45db779a8ea",
+      "conceptIds": [
+        "c284",
+        "c279",
+        "c290",
+        "c283"
+      ]
+    },
+    {
+      "i": 107,
+      "title": "[Spring] 생성자 주입부터 전략 Bean과 등록 기준까지 이해하기",
+      "url": "https://app.notion.com/p/3c8e65dacd3d81fa9cf2efc7a8204ee6",
+      "conceptIds": [
+        "c208",
+        "c152",
+        "c211"
+      ]
+    },
+    {
+      "i": 108,
+      "title": "[AI] LoRA·QLoRA에서 Gemma 3n 추론과 Qwen3 제주어 LoRA 실습까지",
+      "url": "https://app.notion.com/p/3c8e65dacd3d8121805cdb74b0f55814",
+      "conceptIds": [
+        "c281",
+        "c280",
+        "c283",
+        "c293"
+      ]
+    },
+    {
+      "i": 109,
+      "title": "[AI] 수 체계에서 GPU 저정밀 연산과 모델 경량화·양자화·PEFT까지",
+      "url": "https://app.notion.com/p/3c8e65dacd3d8165b327cc2a9309f074",
+      "conceptIds": [
+        "c292",
+        "c290",
+        "c295",
+        "c281"
+      ]
+    },
+    {
+      "i": 110,
+      "title": "[빅분기] EDA로 척도·상관·분포에서 고급 데이터 탐색까지 연결하기",
+      "url": "https://app.notion.com/p/3c7e65dacd3d811e9e3df4e79760500c",
+      "conceptIds": [
+        "c78",
+        "c76",
+        "c74"
+      ]
+    },
+    {
+      "i": 111,
+      "title": "[Spring] 네 가지 자동 주입과 선택 옵션 동작 검증하기",
+      "url": "https://app.notion.com/p/3c7e65dacd3d81369e9ce2cb4d4a453e",
+      "conceptIds": [
+        "c215",
+        "c208",
+        "c367"
+      ]
+    },
+    {
+      "i": 112,
+      "title": "[AI] LangGraph Planner-Worker·Reflection 전체 코드 구현",
+      "url": "https://app.notion.com/p/3c7e65dacd3d816f9963fb05a41fbeb8",
+      "conceptIds": [
+        "c309",
+        "c314",
+        "c316"
+      ]
+    },
+    {
+      "i": 113,
+      "title": "[CS] 파일 디스크립터부터 inode·블록 할당·마운트까지 연결하기",
+      "url": "https://app.notion.com/p/3c6e65dacd3d816ebd75c24b56577439",
+      "conceptIds": [
+        "c336",
+        "c334",
+        "c335",
+        "c337"
+      ]
+    },
+    {
+      "i": 114,
+      "title": "[Spring] 컴포넌트 스캔·자동 주입과 Bean 충돌 이해하기",
+      "url": "https://app.notion.com/p/3c6e65dacd3d810b985dc00f486e8394",
+      "conceptIds": [
+        "c219",
+        "c203",
+        "c211"
+      ]
+    },
+    {
+      "i": 115,
+      "title": "[AI] Agent 4대 구성요소에서 Direct·ReAct Graph와 가드레일까지 연결하기",
+      "url": "https://app.notion.com/p/3c6e65dacd3d81e4bad4ceee8ffb315e",
+      "conceptIds": [
+        "c306",
+        "c311",
+        "c318",
+        "c313"
+      ]
+    },
+    {
+      "i": 116,
+      "title": "[빅분기] 데이터 정제에서 변수 선택·차원 축소와 불균형 대응까지 연결하기",
+      "url": "https://app.notion.com/p/3c5e65dacd3d8171bc0bd8ac87bee05c",
+      "conceptIds": [
+        "c72",
+        "c73",
+        "c75",
+        "c77"
+      ]
+    },
+    {
+      "i": 117,
+      "title": "[Spring] BeanDefinition·싱글톤과 @Configuration CGLIB 동작 연결하기",
+      "url": "https://app.notion.com/p/3c5e65dacd3d814eb055de6dea481182",
+      "conceptIds": [
+        "c203",
+        "c214",
+        "c158"
+      ]
+    },
+    {
+      "i": 118,
+      "title": "[Spring] Bean 조회·컨테이너 계층과 Java·XML 설정 메타데이터 연결하기",
+      "url": "https://app.notion.com/p/3c4e65dacd3d8142998edc33024cfb34",
+      "conceptIds": [
+        "c202",
+        "c211",
+        "c203"
+      ]
+    },
+    {
+      "i": 119,
+      "title": "[Spring] IoC, DI, 컨테이너",
+      "url": "https://app.notion.com/p/3e0e65dacd3d8074b6a2d12facd9464a",
+      "conceptIds": [
+        "c217",
+        "c215",
+        "c213"
+      ]
+    },
+    {
+      "i": 120,
+      "title": "(제목 없음)",
+      "url": "https://app.notion.com/p/3e0e65dacd3d80009a80f82db4de8ff1",
+      "conceptIds": [],
+      "reason": "제목과 본문 모두 비어 있음"
+    },
+    {
+      "i": 121,
+      "title": "[Spring] AppConfig로 SRP·DIP·OCP와 IoC·DI·Spring 컨테이너 연결하기",
+      "url": "https://app.notion.com/p/3c3e65dacd3d8105b663ebbff92763af",
+      "conceptIds": [
+        "c217",
+        "c215",
+        "c213",
+        "c146"
+      ]
+    },
+    {
+      "i": 122,
+      "title": "[AI] LLM·RAG에서 AI Agent·Multi-Agent Harness까지 확장하기",
+      "url": "https://app.notion.com/p/3c3e65dacd3d817ea283dae1ca7ac910",
+      "conceptIds": [
+        "c269",
+        "c306",
+        "c317",
+        "c267"
+      ]
+    },
+    {
+      "i": 123,
+      "title": "[AI] IR·RAG에서 LLM Agent의 환경·계획·Tool·MCP·LangChain까지 연결하기",
+      "url": "https://app.notion.com/p/3c2e65dacd3d81438343d9f226f9f2f4",
+      "conceptIds": [
+        "c274",
+        "c269",
+        "c310",
+        "c308"
+      ]
+    },
+    {
+      "i": 124,
+      "title": "[CS] 논리 주소 변환부터 요구 페이징·페이지 교체까지 연결하기",
+      "url": "https://app.notion.com/p/3c2e65dacd3d819da0e2c93cd986bbd6",
+      "conceptIds": [
+        "c320",
+        "c323",
+        "c321",
+        "c322"
+      ]
+    },
+    {
+      "i": 125,
+      "title": "용스-간담회",
+      "url": "https://app.notion.com/p/3c0e65dacd3d80b198ded9cbb5d55423",
+      "conceptIds": [],
+      "reason": "간담회 시각과 자기소개 일정만 기재"
+    },
+    {
+      "i": 126,
+      "title": "회식(6시 15분)",
+      "url": "https://app.notion.com/p/3bde65dacd3d809795ddd13a23985165",
+      "conceptIds": [],
+      "reason": "회식 일정이며 학습 본문 없음"
+    },
+    {
+      "i": 127,
+      "title": "[Spring] 회원 가입부터 주문 생성·출력까지 객체 협력과 구현 의존 추적하기",
+      "url": "https://app.notion.com/p/3c1e65dacd3d8196b58fc36f8d388933",
+      "conceptIds": [
+        "c148",
+        "c149"
+      ]
+    },
+    {
+      "i": 128,
+      "title": "[AI] RNN 한계에서 Transformer 기반 멀티모달 실습까지 연결하기",
+      "url": "https://app.notion.com/p/3c1e65dacd3d813aa1e7db0ed70dd213",
+      "conceptIds": [
+        "c268",
+        "c271",
+        "c278",
+        "c301"
+      ]
+    },
+    {
+      "i": 129,
+      "title": "[Spring] EJB에서 다형성·SOLID·POJO·IoC/DI와 Spring Boot까지 연결하기",
+      "url": "https://app.notion.com/p/3c0e65dacd3d81b9bb55fe7ddd2ac087",
+      "conceptIds": [
+        "c150",
+        "c146",
+        "c215"
+      ]
+    },
+    {
+      "i": 130,
+      "title": "AI 시험 대비(개념정리)",
+      "url": "https://app.notion.com/p/3c0e65dacd3d80698909c1221b422c8e",
+      "conceptIds": [
+        "c294",
+        "c288",
+        "c291",
+        "c278"
+      ]
+    },
+    {
+      "i": 131,
+      "title": "[AI] PyTorch·ResNet에서 VLM·온디바이스·생성형 비전까지 연결하기",
+      "url": "https://app.notion.com/p/3c0e65dacd3d81f99818d63e1800a505",
+      "conceptIds": [
+        "c300",
+        "c302",
+        "c305"
+      ]
+    },
+    {
+      "i": 132,
+      "title": "[AI] AI 개념 종합 정리와 100문제",
+      "url": "https://app.notion.com/p/3bde65dacd3d8174b3f0c0decaa07b8b",
+      "conceptIds": [
+        "c294",
+        "c269",
+        "c271"
+      ]
+    },
+    {
+      "i": 133,
+      "title": "[Java] synchronized부터 LockSupport·ReentrantLock까지 락과 대기 제어 이해하기",
+      "url": "https://app.notion.com/p/3bfe65dacd3d819691a4c5da1e44b782",
+      "conceptIds": [
+        "c357",
+        "c352",
+        "c353"
+      ]
+    },
+    {
+      "i": 134,
+      "title": "[CS] CPU 버스트와 스케줄링 알고리즘·Linux 정책 연결하기",
+      "url": "https://app.notion.com/p/3bfe65dacd3d81dbacc6e4c3425a91a2",
+      "conceptIds": [
+        "c340",
+        "c339",
+        "c338",
+        "c341"
+      ]
+    },
+    {
+      "i": 135,
+      "title": "[Java] interrupt·volatile·synchronized로 스레드 제어와 공유 상태 이해하기",
+      "url": "https://app.notion.com/p/3bee65dacd3d814d9419e19471d70370",
+      "conceptIds": [
+        "c361",
+        "c358",
+        "c357",
+        "c349"
+      ]
+    },
+    {
+      "i": 136,
+      "title": "[Java] join·interrupt·동시성 큐로 스레드 제어 흐름 이해하기",
+      "url": "https://app.notion.com/p/3bde65dacd3d8163a1dee312045ea279",
+      "conceptIds": [
+        "c355",
+        "c361",
+        "c359",
+        "c345"
+      ]
+    },
+    {
+      "i": 137,
+      "title": "[Java] Thread 상태 전이와 Runnable 예외 계약·작업 완료 대기 문제 이해하기",
+      "url": "https://app.notion.com/p/3bce65dacd3d8126b4ebfbe8ed19d214",
+      "conceptIds": [
+        "c360",
+        "c354",
+        "c381"
+      ]
+    },
+    {
+      "i": 138,
+      "title": "[AI] CNN 계열에서 RNN·Attention·ViT까지 데이터 구조와 모델 변천 이해하기",
+      "url": "https://app.notion.com/p/3bce65dacd3d8191bfa7ddeee0030477",
+      "conceptIds": [
+        "c299",
+        "c268",
+        "c271",
+        "c303"
+      ]
+    },
+    {
+      "i": 139,
+      "title": "[Java] Thread 생성·실행부터 기본 정보와 생명주기 상태까지 이해하기",
+      "url": "https://app.notion.com/p/3bbe65dacd3d8130b4a6e66144006828",
+      "conceptIds": [
+        "c354",
+        "c360"
+      ]
+    },
+    {
+      "i": 140,
+      "title": "[Java] Reflection·Annotation의 등장 배경부터 런타임 검증·라우팅까지 이해하기",
+      "url": "https://app.notion.com/p/3bbe65dacd3d813c8aa5e5988cb8c25f",
+      "conceptIds": [
+        "c369",
+        "c377"
+      ]
+    },
+    {
+      "i": 141,
+      "title": "[빅분기] 데이터 수집·변환에서 분산 저장과 NoSQL 선택까지 연결하기",
+      "url": "https://app.notion.com/p/3bae65dacd3d811b8367ca525dfb9b29",
+      "conceptIds": [
+        "c70",
+        "c115",
+        "c121",
+        "c118"
+      ]
+    },
+    {
+      "i": 142,
+      "title": "[Java] JVM 메모리와 스레드 생성·실행·종료 흐름 추적하기",
+      "url": "https://app.notion.com/p/3bae65dacd3d81f09e8cc79ac879fd38",
+      "conceptIds": [
+        "c365",
+        "c354",
+        "c360"
+      ]
+    },
+    {
+      "i": 143,
+      "title": "[AI] TorchVision 데이터 증강·합성 데이터와 LLM Judge 품질 필터링",
+      "url": "https://app.notion.com/p/3bae65dacd3d81aba4f8d67c674817b6",
+      "conceptIds": [
+        "c287",
+        "c298",
+        "c266"
+      ]
+    },
+    {
+      "i": 144,
+      "title": "[빅분기] 분석 기획·방법론에서 데이터 확보와 프로젝트 관리까지 연결하기",
+      "url": "https://app.notion.com/p/3b9e65dacd3d811193a8d951947403b6",
+      "conceptIds": [
+        "c49",
+        "c51",
+        "c50"
+      ]
+    },
+    {
+      "i": 145,
+      "title": "[Java] 멀티태스킹에서 프로세스·스레드와 작업 유형까지 연결하기",
+      "url": "https://app.notion.com/p/3b9e65dacd3d81beaeedc02e03f1736a",
+      "conceptIds": [
+        "c350",
+        "c347",
+        "c344",
+        "c346"
+      ]
+    },
+    {
+      "i": 146,
+      "title": "[HTTP] 캐시 재사용·검증과 프록시 캐시 제어 이해하기",
+      "url": "https://app.notion.com/p/3b9e65dacd3d81daa8def1aff669f409",
+      "conceptIds": [
+        "c14",
+        "c24",
+        "c9"
+      ]
+    },
+    {
+      "i": 147,
+      "title": "[AI] 토큰화부터 파운데이션 모델의 생성·평가·합성 데이터·안전까지 연결하기",
+      "url": "https://app.notion.com/p/3b9e65dacd3d816a94b3ee35722f3992",
+      "conceptIds": [
+        "c277",
+        "c266",
+        "c298"
+      ]
+    },
+    {
+      "i": 148,
+      "title": "[HTTP] 헤더·콘텐츠 협상·전송 방식과 쿠키 이해하기",
+      "url": "https://app.notion.com/p/3b8e65dacd3d819e9509d6c6ec2a24eb",
+      "conceptIds": [
+        "c16",
+        "c25",
+        "c15"
+      ]
+    },
+    {
+      "i": 149,
+      "title": "[AI] 워드 임베딩·RNN에서 Transformer와 사전학습 모델까지 연결하기",
+      "url": "https://app.notion.com/p/3b8e65dacd3d81fbaa0ecca449847528",
+      "conceptIds": [
+        "c272",
+        "c268",
+        "c271",
+        "c278"
+      ]
+    },
+    {
+      "i": 150,
+      "title": "[HTTP] 상태 코드와 리다이렉션·PRG 흐름 이해하기",
+      "url": "https://app.notion.com/p/3b7e65dacd3d814b815ad1c71f4a77f4",
+      "conceptIds": [
+        "c11",
+        "c21",
+        "c17"
+      ]
+    },
+    {
+      "i": 151,
+      "title": "[빅분기] 데이터 이해에서 플랫폼·AI·개인정보 보호까지 연결하기",
+      "url": "https://app.notion.com/p/3b7e65dacd3d81fc82b1c1d03e8f16d6",
+      "conceptIds": [
+        "c47",
+        "c121",
+        "c48"
+      ]
+    },
+    {
+      "i": 152,
+      "title": "[CS] 컴퓨터 구조에서 프로세스 동기화·교착상태까지 연결하기",
+      "url": "https://app.notion.com/p/3b7e65dacd3d81b2a5b7cc2fca542e0e",
+      "conceptIds": [
+        "c350",
+        "c351",
+        "c343"
+      ]
+    },
+    {
+      "i": 153,
+      "title": "[Java] Stream 파이프라인과 함수형 데이터 처리 이해하기",
+      "url": "https://app.notion.com/p/3b6e65dacd3d81278039f0bb063d38c4",
+      "conceptIds": [
+        "c366",
+        "c379",
+        "c371"
+      ]
+    },
+    {
+      "i": 154,
+      "title": "[HTTP] 네트워크 기초에서 HTTP 데이터 전송·API 설계까지 연결하기",
+      "url": "https://app.notion.com/p/3b6e65dacd3d81c4966def37b0a28769",
+      "conceptIds": [
+        "c10",
+        "c23",
+        "c26"
+      ]
+    },
+    {
+      "i": 155,
+      "title": "[Spring] 서버·Tomcat·JAR/WAR에서 HTTP 학습 방향 잡기",
+      "url": "https://app.notion.com/p/3b5e65dacd3d8170bba1fcf876e3279e",
+      "conceptIds": [
+        "c238",
+        "c231",
+        "c137"
+      ]
+    },
+    {
+      "i": 156,
+      "title": "[Gradle] JDK·Gradle JVM과 Java Toolchain 역할 구분하기",
+      "url": "https://app.notion.com/p/3b5e65dacd3d81ae8fc0d580307e01f1",
+      "conceptIds": [
+        "c363",
+        "c136",
+        "c138"
+      ]
+    },
+    {
+      "i": 157,
+      "title": "[Spring] 서블릿 스레드부터 MVC·SSR·WebFlux까지 연결하기",
+      "url": "https://app.notion.com/p/3b5e65dacd3d810b8378f209ed6d4c04",
+      "conceptIds": [
+        "c231",
+        "c228",
+        "c194",
+        "c230"
+      ]
+    },
+    {
+      "i": 158,
+      "title": "[AI] sklearn 검증에서 MNIST 신경망 학습·저장·추론까지 연결하기",
+      "url": "https://app.notion.com/p/3b5e65dacd3d81dc8b1be4062eb85c11",
+      "conceptIds": [
+        "c61",
+        "c286",
+        "c282"
+      ]
+    },
+    {
+      "i": 159,
+      "title": "[SQL] GROUP BY와 HAVING으로 주문 통계 그룹화하기",
+      "url": "https://app.notion.com/p/3b4e65dacd3d812c98fbc2905492bf11",
+      "conceptIds": [
+        "c81",
+        "c82",
+        "c91"
+      ]
+    },
+    {
+      "i": 160,
+      "title": "[AI] 회귀·신경망에서 경사하강·역전파까지 연결하기",
+      "url": "https://app.notion.com/p/3b4e65dacd3d816ead6df990b453d99b",
+      "conceptIds": [
+        "c289",
+        "c285",
+        "c291"
+      ]
+    },
+    {
+      "i": 161,
+      "title": "[Python] DataFrame 필터링에서 결측치·IQR 이상치 처리까지 연결하기",
+      "url": "https://app.notion.com/p/3b4e65dacd3d817197f5e362c99289c6",
+      "conceptIds": [
+        "c52",
+        "c68",
+        "c66"
+      ]
+    },
+    {
+      "i": 162,
+      "title": "[SQL] SELECT 표현식·함수와 집계로 주문 통계 계산하기",
+      "url": "https://app.notion.com/p/3b3e65dacd3d81de8489eb112003d874",
+      "conceptIds": [
+        "c86",
+        "c101",
+        "c84"
+      ]
+    },
+    {
+      "i": 163,
+      "title": "[CS] 스택 포인터와 동기·비동기 인터럽트 처리 흐름 바로잡기",
+      "url": "https://app.notion.com/p/3b3e65dacd3d81cc9bb5fbd5fe73a290",
+      "conceptIds": [
+        "c329",
+        "c331",
+        "c328"
+      ]
+    },
+    {
+      "i": 164,
+      "title": "[AI] 지도학습 평가에서 교차검증·비지도 군집화까지 연결하기",
+      "url": "https://app.notion.com/p/3b3e65dacd3d817f951ee6b785bab8ed",
+      "conceptIds": [
+        "c61",
+        "c59",
+        "c60"
+      ]
+    },
+    {
+      "i": 165,
+      "title": "[Python] 데이터 전처리에서 Matplotlib·Seaborn EDA와 통계 시각화까지 연결하기",
+      "url": "https://app.notion.com/p/3b3e65dacd3d8170bb4fe657c2a7da51",
+      "conceptIds": [
+        "c52",
+        "c78",
+        "c53",
+        "c55"
+      ]
+    },
+    {
+      "i": 166,
+      "title": "[AI] Context·RAG·Agent에서 Responses API까지 연결하기",
+      "url": "https://app.notion.com/p/3b2e65dacd3d810fb516fcc54a8d4f0c",
+      "conceptIds": [
+        "c269",
+        "c306",
+        "c312",
+        "c276"
+      ]
+    },
+    {
+      "i": 167,
+      "title": "[TIL]OpenAI Responses API 마이그레이션",
+      "url": "https://app.notion.com/p/3b2e65dacd3d81b6a619e134bfcae3e7",
+      "conceptIds": [
+        "c312",
+        "c318"
+      ],
+      "reason": "본문 없이 페이지 제목·요약에서 확인"
+    },
+    {
+      "i": 168,
+      "title": "[Python] 기초 문법·HTTP API·NumPy에서 pandas 데이터 분석까지 연결하기",
+      "url": "https://app.notion.com/p/3b2e65dacd3d81cfb596cc6c7886caf6",
+      "conceptIds": [
+        "c54",
+        "c52",
+        "c69"
+      ]
+    },
+    {
+      "i": 169,
+      "title": "[CS] 데이터·명령어부터 CPU 핵심 부품과 저장장치 계층까지 이해하기",
+      "url": "https://app.notion.com/p/3b1e65dacd3d81a2baf4f20c6715620a",
+      "conceptIds": [
+        "c325",
+        "c332",
+        "c330"
+      ]
+    },
+    {
+      "i": 170,
+      "title": "AI 실습 수업 자료",
+      "url": "https://app.notion.com/p/3c1e65dacd3d8000b1ecfec73d275c47",
+      "conceptIds": [],
+      "reason": "수업 첨부자료와 이용 정보로, 본문에서 개념 설명을 확인할 수 없음"
+    },
+    {
+      "i": 171,
+      "title": "[CS] 기술면접을 위한 CS 전체 학습 지도 세우기",
+      "url": "https://app.notion.com/p/3b1e65dacd3d81288ca3f596246bf433",
+      "conceptIds": [
+        "c333",
+        "c348",
+        "c243"
+      ]
+    },
+    {
+      "i": 172,
+      "title": "[SQL] 조건 조회·정렬·페이징과 NULL 처리 익히기",
+      "url": "https://app.notion.com/p/3b1e65dacd3d81a49af0d4c09ed509c7",
+      "conceptIds": [
+        "c91",
+        "c85",
+        "c83",
+        "c84"
+      ]
+    },
+    {
+      "i": 173,
+      "title": "평가",
+      "url": "https://app.notion.com/p/3aee65dacd3d808599b7c6d976a4ce36",
+      "conceptIds": [
+        "c147",
+        "c382",
+        "c378"
+      ],
+      "reason": "시험 공지의 평가 범위에 명시"
+    },
+    {
+      "i": 174,
+      "title": "[SQL] 관계 설계와 안전한 데이터 변경 이해하기",
+      "url": "https://app.notion.com/p/3b0e65dacd3d81f8a7abde3012685b46",
+      "conceptIds": [
+        "c106",
+        "c112",
+        "c114"
+      ]
+    },
+    {
+      "i": 175,
+      "title": "[SQL]CRUD·데이터 타입·무결성 제약조건 이해하기",
+      "url": "https://app.notion.com/p/3b0e65dacd3d818e8b5cc930acf746b7",
+      "conceptIds": [
+        "c80",
+        "c111"
+      ]
+    },
+    {
+      "i": 176,
+      "title": "[TIL] 2026-07-31 [General] VS Code Copilot 커스텀 에이전트와 Tool Registry",
+      "url": "https://app.notion.com/p/3aee65dacd3d81c6b872e1b368433e5f",
+      "conceptIds": [
+        "c315",
+        "c306",
+        "c310"
+      ],
+      "reason": "본문 없이 페이지 제목·요약에서 확인"
+    },
+    {
+      "i": 177,
+      "title": "[Java] 시험 오답으로 문법·OOP·컬렉션 핵심 바로잡기",
+      "url": "https://app.notion.com/p/3aee65dacd3d8109b437d215c1ee0276",
+      "conceptIds": [
+        "c147",
+        "c382",
+        "c378"
+      ],
+      "reason": "본문 없이 페이지 제목·요약에서 확인"
+    },
+    {
+      "i": 178,
+      "title": "Java 예상문제(기본\\~파일입출력)",
+      "url": "https://app.notion.com/p/3aee65dacd3d804a8aa1f6ff96187292",
+      "conceptIds": [
+        "c382",
+        "c378",
+        "c374",
+        "c380"
+      ]
+    },
+    {
+      "i": 179,
+      "title": "Java 연습(printf)",
+      "url": "https://app.notion.com/p/3aee65dacd3d80a2a18fc7ad47b4b1cb",
+      "conceptIds": [
+        "c368"
+      ]
+    },
+    {
+      "i": 180,
+      "title": "Java 수업임",
+      "url": "https://app.notion.com/p/3a3e65dacd3d80db9ff6f263b1203727",
+      "conceptIds": [
+        "c363",
+        "c364",
+        "c376"
+      ]
+    },
+    {
+      "i": 181,
+      "title": "Java",
+      "url": "https://app.notion.com/p/39be65dacd3d802689daf7fe8ec6c082",
+      "conceptIds": [
+        "c384",
+        "c372",
+        "c375"
+      ]
+    },
+    {
+      "i": 182,
+      "title": "(에이전틱 워크플로우)수업",
+      "url": "https://app.notion.com/p/39ae65dacd3d8002b58be4be27821645",
+      "conceptIds": [
+        "c135",
+        "c134",
+        "c306"
+      ]
+    },
+    {
+      "i": 183,
+      "title": "Ssafy 스타팅 캠프",
+      "url": "https://app.notion.com/p/399e65dacd3d80e28144eb0d2a224bde",
+      "conceptIds": [
+        "c135",
+        "c154",
+        "c155"
+      ]
+    },
+    {
+      "i": 184,
+      "title": "Front-end Project",
+      "url": "https://app.notion.com/p/358e65dacd3d80c98038de98ad167109",
+      "conceptIds": [],
+      "reason": "프로젝트 표시만 있고 기술 설명 없음"
+    },
+    {
+      "i": 185,
+      "title": "Ssafy 사전 공부",
+      "url": "https://app.notion.com/p/390e65dacd3d80cdb117fbe51196b60d",
+      "conceptIds": [],
+      "reason": "직접 읽을 수 있는 본문에 기술 설명 없음"
+    },
+    {
+      "i": 186,
+      "title": "CS 기초(programmers)",
+      "url": "https://app.notion.com/p/38ce65dacd3d80da90c9c29117c57e45",
+      "conceptIds": [
+        "c333",
+        "c348",
+        "c105",
+        "c39"
+      ]
+    },
+    {
+      "i": 187,
+      "title": "Java 기초",
+      "url": "https://app.notion.com/p/38ee65dacd3d8049b5a2c4047ff0049e",
+      "conceptIds": [
+        "c383",
+        "c375",
+        "c370"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "c1",
+      "name": "TCP 재전송",
+      "subject": "네트워크와 통신",
+      "unit": "신뢰성 있는 전달",
+      "link": "https://app.notion.com/p/CS-TCP-UDP-3dce65dacd3d81978a94d79a40911623?pvs=25#8d91ce7b7adf4fb29fc25ce75ce799a0",
+      "pageIndexes": [
+        77,
+        81
+      ]
+    },
+    {
+      "id": "c3",
+      "name": "TCP 흐름 제어",
+      "subject": "네트워크와 통신",
+      "unit": "신뢰성 있는 전달",
+      "link": "https://app.notion.com/p/3d7e65dacd3d814ab6bbeec778ba9b17",
+      "pageIndexes": [
+        81
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "TCP의 손실 복구",
+      "subject": "네트워크와 통신",
+      "unit": "신뢰성 있는 전달",
+      "link": "https://app.notion.com/p/CS-TCP-UDP-3d7e65dacd3d814ab6bbeec778ba9b17?pvs=25#38501c0ebb07457fa9d3081122c57bd6",
+      "pageIndexes": [
+        81
+      ]
+    },
+    {
+      "id": "c4",
+      "name": "왕복 시간(RTT)",
+      "subject": "네트워크와 통신",
+      "unit": "신뢰성 있는 전달",
+      "link": "https://app.notion.com/p/CS-TCP-UDP-3dce65dacd3d81978a94d79a40911623?pvs=25#8d91ce7b7adf4fb29fc25ce75ce799a0",
+      "pageIndexes": [
+        77
+      ]
+    },
+    {
+      "id": "c5",
+      "name": "재전송 타임아웃(RTO)",
+      "subject": "네트워크와 통신",
+      "unit": "신뢰성 있는 전달",
+      "link": "https://app.notion.com/p/CS-TCP-UDP-3dce65dacd3d81978a94d79a40911623?pvs=25#8d91ce7b7adf4fb29fc25ce75ce799a0",
+      "pageIndexes": [
+        77,
+        81
+      ]
+    },
+    {
+      "id": "c6",
+      "name": "중복 ACK",
+      "subject": "네트워크와 통신",
+      "unit": "신뢰성 있는 전달",
+      "link": "https://app.notion.com/p/CS-TCP-UDP-3dce65dacd3d81978a94d79a40911623?pvs=25#8d91ce7b7adf4fb29fc25ce75ce799a0",
+      "pageIndexes": [
+        77
+      ]
+    },
+    {
+      "id": "c7",
+      "name": "Accept-Language",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3eae65dacd3d800b95eaf43192713f3b",
+      "pageIndexes": [
+        50
+      ]
+    },
+    {
+      "id": "c8",
+      "name": "Content-Disposition",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/410e65dacd3d80439411c5321bc62799",
+      "pageIndexes": [
+        6
+      ]
+    },
+    {
+      "id": "c9",
+      "name": "ETag",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3b9e65dacd3d81daa8def1aff669f409",
+      "pageIndexes": [
+        146
+      ]
+    },
+    {
+      "id": "c10",
+      "name": "HTTP 메서드",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3b6e65dacd3d81c4966def37b0a28769",
+      "pageIndexes": [
+        154,
+        0,
+        44
+      ]
+    },
+    {
+      "id": "c11",
+      "name": "HTTP 상태 코드",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3b7e65dacd3d814b815ad1c71f4a77f4",
+      "pageIndexes": [
+        150
+      ]
+    },
+    {
+      "id": "c12",
+      "name": "HTTP 세션",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3efe65dacd3d80949628cfcaa680091f",
+      "pageIndexes": [
+        45,
+        71,
+        39
+      ]
+    },
+    {
+      "id": "c13",
+      "name": "HTTP 요청·응답",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3cce65dacd3d8198b633efe9ee850860",
+      "pageIndexes": [
+        97,
+        99,
+        72
+      ]
+    },
+    {
+      "id": "c14",
+      "name": "HTTP 캐시",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3b9e65dacd3d81daa8def1aff669f409",
+      "pageIndexes": [
+        146,
+        71
+      ]
+    },
+    {
+      "id": "c15",
+      "name": "HTTP 쿠키",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3d8e65dacd3d8112abe6ec2c6b92c22d",
+      "pageIndexes": [
+        80,
+        148,
+        45,
+        71,
+        39
+      ]
+    },
+    {
+      "id": "c16",
+      "name": "HTTP 헤더",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3d8e65dacd3d8112abe6ec2c6b92c22d",
+      "pageIndexes": [
+        80,
+        148
+      ]
+    },
+    {
+      "id": "c17",
+      "name": "PRG",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3dfe65dacd3d81bc866bca69d4331fe4",
+      "pageIndexes": [
+        73,
+        150
+      ]
+    },
+    {
+      "id": "c18",
+      "name": "REST API",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/416e65dacd3d80238479da7023bf16d1",
+      "pageIndexes": [
+        0
+      ]
+    },
+    {
+      "id": "c19",
+      "name": "URI",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/416e65dacd3d80238479da7023bf16d1",
+      "pageIndexes": [
+        0
+      ]
+    },
+    {
+      "id": "c20",
+      "name": "multipart/form-data",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3f7e65dacd3d80fd8c79ecaa321c972c",
+      "pageIndexes": [
+        38
+      ]
+    },
+    {
+      "id": "c21",
+      "name": "리다이렉션",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3b7e65dacd3d814b815ad1c71f4a77f4",
+      "pageIndexes": [
+        150
+      ]
+    },
+    {
+      "id": "c22",
+      "name": "미디어 타입",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3dae65dacd3d814e8870d30adc7b27dd",
+      "pageIndexes": [
+        78
+      ]
+    },
+    {
+      "id": "c23",
+      "name": "요청 본문",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3b6e65dacd3d81c4966def37b0a28769",
+      "pageIndexes": [
+        154
+      ]
+    },
+    {
+      "id": "c24",
+      "name": "조건부 요청",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3b9e65dacd3d81daa8def1aff669f409",
+      "pageIndexes": [
+        146
+      ]
+    },
+    {
+      "id": "c25",
+      "name": "콘텐츠 협상",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3b8e65dacd3d819e9509d6c6ec2a24eb",
+      "pageIndexes": [
+        148,
+        78
+      ]
+    },
+    {
+      "id": "c26",
+      "name": "쿼리 파라미터",
+      "subject": "네트워크와 통신",
+      "unit": "HTTP와 API",
+      "link": "https://app.notion.com/p/3b6e65dacd3d81c4966def37b0a28769",
+      "pageIndexes": [
+        154
+      ]
+    },
+    {
+      "id": "c27",
+      "name": "DHCP",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3d3e65dacd3d8199816fdb2ec647be54",
+      "pageIndexes": [
+        85
+      ]
+    },
+    {
+      "id": "c28",
+      "name": "IP 주소",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3d3e65dacd3d8199816fdb2ec647be54",
+      "pageIndexes": [
+        85
+      ]
+    },
+    {
+      "id": "c29",
+      "name": "OSI 7계층",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3cae65dacd3d819cb53fdc9e23e7ab6d",
+      "pageIndexes": [
+        98
+      ]
+    },
+    {
+      "id": "c30",
+      "name": "PDU",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3cae65dacd3d819cb53fdc9e23e7ab6d",
+      "pageIndexes": [
+        98
+      ]
+    },
+    {
+      "id": "c31",
+      "name": "TCP/IP 계층 모델",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3cae65dacd3d819cb53fdc9e23e7ab6d",
+      "pageIndexes": [
+        98
+      ]
+    },
+    {
+      "id": "c32",
+      "name": "VLAN",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3d3e65dacd3d81509929eaa6954cb270",
+      "pageIndexes": [
+        86
+      ]
+    },
+    {
+      "id": "c33",
+      "name": "네트워크 인터페이스 카드(NIC)",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3d3e65dacd3d81509929eaa6954cb270",
+      "pageIndexes": [
+        86
+      ]
+    },
+    {
+      "id": "c34",
+      "name": "라우팅",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3d3e65dacd3d8199816fdb2ec647be54",
+      "pageIndexes": [
+        85
+      ]
+    },
+    {
+      "id": "c35",
+      "name": "소켓",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3e3e65dacd3d80bfa32def429ab5be29",
+      "pageIndexes": [
+        62
+      ]
+    },
+    {
+      "id": "c36",
+      "name": "스위치",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3d3e65dacd3d81509929eaa6954cb270",
+      "pageIndexes": [
+        86
+      ]
+    },
+    {
+      "id": "c37",
+      "name": "이더넷",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3d3e65dacd3d81509929eaa6954cb270",
+      "pageIndexes": [
+        86,
+        85
+      ]
+    },
+    {
+      "id": "c38",
+      "name": "캡슐화",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/3cae65dacd3d819cb53fdc9e23e7ab6d",
+      "pageIndexes": [
+        98
+      ]
+    },
+    {
+      "id": "c39",
+      "name": "컴퓨터 네트워크",
+      "subject": "네트워크와 통신",
+      "unit": "계층과 주소",
+      "link": "https://app.notion.com/p/38ce65dacd3d80da90c9c29117c57e45",
+      "pageIndexes": [
+        186
+      ]
+    },
+    {
+      "id": "c40",
+      "name": "고가용성",
+      "subject": "네트워크와 통신",
+      "unit": "서버와 트래픽",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80f7a441e7989af1e7fd",
+      "pageIndexes": [
+        68
+      ]
+    },
+    {
+      "id": "c41",
+      "name": "로드 밸런싱",
+      "subject": "네트워크와 통신",
+      "unit": "서버와 트래픽",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80f7a441e7989af1e7fd",
+      "pageIndexes": [
+        68
+      ]
+    },
+    {
+      "id": "c42",
+      "name": "리버스 프록시",
+      "subject": "네트워크와 통신",
+      "unit": "서버와 트래픽",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80f7a441e7989af1e7fd",
+      "pageIndexes": [
+        68
+      ]
+    },
+    {
+      "id": "c43",
+      "name": "미들웨어",
+      "subject": "네트워크와 통신",
+      "unit": "서버와 트래픽",
+      "link": "https://app.notion.com/p/3e3e65dacd3d80bfa32def429ab5be29",
+      "pageIndexes": [
+        62
+      ]
+    },
+    {
+      "id": "c44",
+      "name": "웹 서버",
+      "subject": "네트워크와 통신",
+      "unit": "서버와 트래픽",
+      "link": "https://app.notion.com/p/3e3e65dacd3d80bfa32def429ab5be29",
+      "pageIndexes": [
+        62
+      ]
+    },
+    {
+      "id": "c45",
+      "name": "웹 애플리케이션 서버",
+      "subject": "네트워크와 통신",
+      "unit": "서버와 트래픽",
+      "link": "https://app.notion.com/p/3e3e65dacd3d80bfa32def429ab5be29",
+      "pageIndexes": [
+        62
+      ]
+    },
+    {
+      "id": "c46",
+      "name": "포워드 프록시",
+      "subject": "네트워크와 통신",
+      "unit": "서버와 트래픽",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80f7a441e7989af1e7fd",
+      "pageIndexes": [
+        68
+      ]
+    },
+    {
+      "id": "c47",
+      "name": "DIKW",
+      "subject": "데이터 분석",
+      "unit": "분석 기획과 관리",
+      "link": "https://app.notion.com/p/3b7e65dacd3d81fc82b1c1d03e8f16d6",
+      "pageIndexes": [
+        151
+      ]
+    },
+    {
+      "id": "c48",
+      "name": "데이터 거버넌스",
+      "subject": "데이터 분석",
+      "unit": "분석 기획과 관리",
+      "link": "https://app.notion.com/p/3b7e65dacd3d81fc82b1c1d03e8f16d6",
+      "pageIndexes": [
+        151
+      ]
+    },
+    {
+      "id": "c49",
+      "name": "분석 기획",
+      "subject": "데이터 분석",
+      "unit": "분석 기획과 관리",
+      "link": "https://app.notion.com/p/3b9e65dacd3d811193a8d951947403b6",
+      "pageIndexes": [
+        144
+      ]
+    },
+    {
+      "id": "c50",
+      "name": "분석 마스터 플랜",
+      "subject": "데이터 분석",
+      "unit": "분석 기획과 관리",
+      "link": "https://app.notion.com/p/3b9e65dacd3d811193a8d951947403b6",
+      "pageIndexes": [
+        144
+      ]
+    },
+    {
+      "id": "c51",
+      "name": "분석 방법론",
+      "subject": "데이터 분석",
+      "unit": "분석 기획과 관리",
+      "link": "https://app.notion.com/p/3b9e65dacd3d811193a8d951947403b6",
+      "pageIndexes": [
+        144
+      ]
+    },
+    {
+      "id": "c52",
+      "name": "DataFrame",
+      "subject": "데이터 분석",
+      "unit": "분석 도구",
+      "link": "https://app.notion.com/p/3b4e65dacd3d817197f5e362c99289c6",
+      "pageIndexes": [
+        161,
+        165,
+        168
+      ]
+    },
+    {
+      "id": "c53",
+      "name": "Matplotlib",
+      "subject": "데이터 분석",
+      "unit": "분석 도구",
+      "link": "https://app.notion.com/p/3b3e65dacd3d8170bb4fe657c2a7da51",
+      "pageIndexes": [
+        165
+      ]
+    },
+    {
+      "id": "c54",
+      "name": "NumPy",
+      "subject": "데이터 분석",
+      "unit": "분석 도구",
+      "link": "https://app.notion.com/p/3b2e65dacd3d81cfb596cc6c7886caf6",
+      "pageIndexes": [
+        168
+      ]
+    },
+    {
+      "id": "c55",
+      "name": "Seaborn",
+      "subject": "데이터 분석",
+      "unit": "분석 도구",
+      "link": "https://app.notion.com/p/3b3e65dacd3d8170bb4fe657c2a7da51",
+      "pageIndexes": [
+        165
+      ]
+    },
+    {
+      "id": "c56",
+      "name": "노트북 셀",
+      "subject": "데이터 분석",
+      "unit": "분석 도구",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80aca76fc8bf2bc789ba",
+      "pageIndexes": [
+        70
+      ]
+    },
+    {
+      "id": "c57",
+      "name": "노트북 커널",
+      "subject": "데이터 분석",
+      "unit": "분석 도구",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80aca76fc8bf2bc789ba",
+      "pageIndexes": [
+        70
+      ]
+    },
+    {
+      "id": "c58",
+      "name": "주피터 노트북",
+      "subject": "데이터 분석",
+      "unit": "분석 도구",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80aca76fc8bf2bc789ba",
+      "pageIndexes": [
+        70
+      ]
+    },
+    {
+      "id": "c59",
+      "name": "K-means",
+      "subject": "데이터 분석",
+      "unit": "분석 모형",
+      "link": "https://app.notion.com/p/3b3e65dacd3d817f951ee6b785bab8ed",
+      "pageIndexes": [
+        164
+      ]
+    },
+    {
+      "id": "c60",
+      "name": "계층적 군집화",
+      "subject": "데이터 분석",
+      "unit": "분석 모형",
+      "link": "https://app.notion.com/p/3b3e65dacd3d817f951ee6b785bab8ed",
+      "pageIndexes": [
+        164
+      ]
+    },
+    {
+      "id": "c61",
+      "name": "교차 검증",
+      "subject": "데이터 분석",
+      "unit": "분석 모형",
+      "link": "https://app.notion.com/p/3b5e65dacd3d81dc8b1be4062eb85c11",
+      "pageIndexes": [
+        158,
+        164
+      ]
+    },
+    {
+      "id": "c62",
+      "name": "군집 분석",
+      "subject": "데이터 분석",
+      "unit": "분석 모형",
+      "link": "https://app.notion.com/p/3c9e65dacd3d81b4900ec45169f7836d",
+      "pageIndexes": [
+        104
+      ]
+    },
+    {
+      "id": "c63",
+      "name": "분류",
+      "subject": "데이터 분석",
+      "unit": "분석 모형",
+      "link": "https://app.notion.com/p/3c9e65dacd3d81b4900ec45169f7836d",
+      "pageIndexes": [
+        104
+      ]
+    },
+    {
+      "id": "c64",
+      "name": "연관 분석",
+      "subject": "데이터 분석",
+      "unit": "분석 모형",
+      "link": "https://app.notion.com/p/3c9e65dacd3d81b4900ec45169f7836d",
+      "pageIndexes": [
+        104
+      ]
+    },
+    {
+      "id": "c65",
+      "name": "회귀 분석",
+      "subject": "데이터 분석",
+      "unit": "분석 모형",
+      "link": "https://app.notion.com/p/3c9e65dacd3d81b4900ec45169f7836d",
+      "pageIndexes": [
+        104
+      ]
+    },
+    {
+      "id": "c66",
+      "name": "IQR",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3b4e65dacd3d817197f5e362c99289c6",
+      "pageIndexes": [
+        161
+      ]
+    },
+    {
+      "id": "c67",
+      "name": "pandas",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3f9e65dacd3d8029bc36ccc3f2adce61",
+      "pageIndexes": [
+        33
+      ]
+    },
+    {
+      "id": "c68",
+      "name": "결측값 처리",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3b4e65dacd3d817197f5e362c99289c6",
+      "pageIndexes": [
+        161,
+        33
+      ]
+    },
+    {
+      "id": "c69",
+      "name": "그룹별 집계",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3b2e65dacd3d81cfb596cc6c7886caf6",
+      "pageIndexes": [
+        168
+      ]
+    },
+    {
+      "id": "c70",
+      "name": "데이터 비식별화",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3bae65dacd3d811b8367ca525dfb9b29",
+      "pageIndexes": [
+        141
+      ]
+    },
+    {
+      "id": "c71",
+      "name": "데이터 전처리",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3ece65dacd3d8051a8daff88c1ca31d9",
+      "pageIndexes": [
+        47
+      ]
+    },
+    {
+      "id": "c72",
+      "name": "데이터 정제",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3c5e65dacd3d8171bc0bd8ac87bee05c",
+      "pageIndexes": [
+        116
+      ]
+    },
+    {
+      "id": "c73",
+      "name": "변수 선택",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3c5e65dacd3d8171bc0bd8ac87bee05c",
+      "pageIndexes": [
+        116
+      ]
+    },
+    {
+      "id": "c74",
+      "name": "상관 분석",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3c7e65dacd3d811e9e3df4e79760500c",
+      "pageIndexes": [
+        110
+      ]
+    },
+    {
+      "id": "c75",
+      "name": "차원 축소",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3c5e65dacd3d8171bc0bd8ac87bee05c",
+      "pageIndexes": [
+        116
+      ]
+    },
+    {
+      "id": "c76",
+      "name": "측정 척도",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3c7e65dacd3d811e9e3df4e79760500c",
+      "pageIndexes": [
+        110
+      ]
+    },
+    {
+      "id": "c77",
+      "name": "클래스 불균형",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3c5e65dacd3d8171bc0bd8ac87bee05c",
+      "pageIndexes": [
+        116
+      ]
+    },
+    {
+      "id": "c78",
+      "name": "탐색적 데이터 분석(EDA)",
+      "subject": "데이터 분석",
+      "unit": "수집·정제와 탐색",
+      "link": "https://app.notion.com/p/3c7e65dacd3d811e9e3df4e79760500c",
+      "pageIndexes": [
+        110,
+        165
+      ]
+    },
+    {
+      "id": "c79",
+      "name": "CASE 표현식",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e6e65dacd3d8080ada6db78f2a36b2b",
+      "pageIndexes": [
+        59
+      ]
+    },
+    {
+      "id": "c80",
+      "name": "CRUD",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3b0e65dacd3d818e8b5cc930acf746b7",
+      "pageIndexes": [
+        175
+      ]
+    },
+    {
+      "id": "c81",
+      "name": "GROUP BY",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3b4e65dacd3d812c98fbc2905492bf11",
+      "pageIndexes": [
+        159
+      ]
+    },
+    {
+      "id": "c82",
+      "name": "HAVING",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3b4e65dacd3d812c98fbc2905492bf11",
+      "pageIndexes": [
+        159
+      ]
+    },
+    {
+      "id": "c83",
+      "name": "LIMIT",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3b1e65dacd3d81a49af0d4c09ed509c7",
+      "pageIndexes": [
+        172
+      ]
+    },
+    {
+      "id": "c84",
+      "name": "NULL 처리",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3b1e65dacd3d81a49af0d4c09ed509c7",
+      "pageIndexes": [
+        172,
+        162
+      ]
+    },
+    {
+      "id": "c85",
+      "name": "ORDER BY",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3b1e65dacd3d81a49af0d4c09ed509c7",
+      "pageIndexes": [
+        172
+      ]
+    },
+    {
+      "id": "c86",
+      "name": "SELECT",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3b3e65dacd3d81de8489eb112003d874",
+      "pageIndexes": [
+        162,
+        58
+      ]
+    },
+    {
+      "id": "c87",
+      "name": "SQL",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/407e65dacd3d80978047efcc435aee1e",
+      "pageIndexes": [
+        20
+      ]
+    },
+    {
+      "id": "c88",
+      "name": "SQL JOIN",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/406e65dacd3d806ba19bfb48940332dc",
+      "pageIndexes": [
+        22,
+        63
+      ]
+    },
+    {
+      "id": "c89",
+      "name": "UNION",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e5e65dacd3d801fa070d25b67ff6767",
+      "pageIndexes": [
+        60
+      ]
+    },
+    {
+      "id": "c90",
+      "name": "UNION ALL",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e5e65dacd3d801fa070d25b67ff6767",
+      "pageIndexes": [
+        60
+      ]
+    },
+    {
+      "id": "c91",
+      "name": "WHERE",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3b4e65dacd3d812c98fbc2905492bf11",
+      "pageIndexes": [
+        159,
+        172
+      ]
+    },
+    {
+      "id": "c92",
+      "name": "내부 조인",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e3e65dacd3d801392d4ffefacec3a31",
+      "pageIndexes": [
+        63
+      ]
+    },
+    {
+      "id": "c93",
+      "name": "다중 행 서브쿼리",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e5e65dacd3d80d29380dec2b3c95e6d",
+      "pageIndexes": [
+        61
+      ]
+    },
+    {
+      "id": "c94",
+      "name": "뷰",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e6e65dacd3d805a82c7d7c85f966335",
+      "pageIndexes": [
+        58
+      ]
+    },
+    {
+      "id": "c95",
+      "name": "서브쿼리",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/406e65dacd3d806ba19bfb48940332dc",
+      "pageIndexes": [
+        22,
+        23,
+        61
+      ]
+    },
+    {
+      "id": "c96",
+      "name": "셀프 조인",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e3e65dacd3d801392d4ffefacec3a31",
+      "pageIndexes": [
+        63
+      ]
+    },
+    {
+      "id": "c97",
+      "name": "스칼라 서브쿼리",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e5e65dacd3d80d29380dec2b3c95e6d",
+      "pageIndexes": [
+        61
+      ]
+    },
+    {
+      "id": "c98",
+      "name": "외부 조인",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e3e65dacd3d801392d4ffefacec3a31",
+      "pageIndexes": [
+        63
+      ]
+    },
+    {
+      "id": "c99",
+      "name": "저장 프로시저",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e7e65dacd3d8026b922e2a4457e2f68",
+      "pageIndexes": [
+        53
+      ]
+    },
+    {
+      "id": "c100",
+      "name": "저장 함수",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e7e65dacd3d8026b922e2a4457e2f68",
+      "pageIndexes": [
+        53
+      ]
+    },
+    {
+      "id": "c101",
+      "name": "집계 함수",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3b3e65dacd3d81de8489eb112003d874",
+      "pageIndexes": [
+        162
+      ]
+    },
+    {
+      "id": "c102",
+      "name": "트리거",
+      "subject": "데이터베이스",
+      "unit": "SQL 질의",
+      "link": "https://app.notion.com/p/3e7e65dacd3d8026b922e2a4457e2f68",
+      "pageIndexes": [
+        53
+      ]
+    },
+    {
+      "id": "c103",
+      "name": "ERD",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/408e65dacd3d8075899df4af130385ac",
+      "pageIndexes": [
+        17,
+        23
+      ]
+    },
+    {
+      "id": "c104",
+      "name": "UNIQUE 제약 조건",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/3e7e65dacd3d8021ad5efc98f964d64a",
+      "pageIndexes": [
+        55
+      ]
+    },
+    {
+      "id": "c105",
+      "name": "관계형 데이터베이스",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80f2a3d8f0fae539b92c",
+      "pageIndexes": [
+        66,
+        186
+      ]
+    },
+    {
+      "id": "c106",
+      "name": "기본 키",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/3b0e65dacd3d81f8a7abde3012685b46",
+      "pageIndexes": [
+        174,
+        55
+      ]
+    },
+    {
+      "id": "c107",
+      "name": "데이터 무결성",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/3e7e65dacd3d8021ad5efc98f964d64a",
+      "pageIndexes": [
+        55,
+        17
+      ]
+    },
+    {
+      "id": "c108",
+      "name": "데이터베이스",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80819f40d120d793bf96",
+      "pageIndexes": [
+        67
+      ]
+    },
+    {
+      "id": "c109",
+      "name": "데이터베이스 관리 시스템(DBMS)",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80819f40d120d793bf96",
+      "pageIndexes": [
+        67
+      ]
+    },
+    {
+      "id": "c110",
+      "name": "데이터베이스 모델링",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/408e65dacd3d8075899df4af130385ac",
+      "pageIndexes": [
+        17,
+        23
+      ]
+    },
+    {
+      "id": "c111",
+      "name": "무결성 제약조건",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/3b0e65dacd3d818e8b5cc930acf746b7",
+      "pageIndexes": [
+        175
+      ]
+    },
+    {
+      "id": "c112",
+      "name": "외래 키",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/3b0e65dacd3d81f8a7abde3012685b46",
+      "pageIndexes": [
+        174,
+        55
+      ]
+    },
+    {
+      "id": "c113",
+      "name": "정규화",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/406e65dacd3d806ba19bfb48940332dc",
+      "pageIndexes": [
+        22,
+        23
+      ]
+    },
+    {
+      "id": "c114",
+      "name": "중간 테이블",
+      "subject": "데이터베이스",
+      "unit": "모델링과 무결성",
+      "link": "https://app.notion.com/p/3b0e65dacd3d81f8a7abde3012685b46",
+      "pageIndexes": [
+        174
+      ]
+    },
+    {
+      "id": "c115",
+      "name": "HDFS",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/3bae65dacd3d811b8367ca525dfb9b29",
+      "pageIndexes": [
+        141
+      ]
+    },
+    {
+      "id": "c116",
+      "name": "JSONB",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/410e65dacd3d809094e2e01a169881f8",
+      "pageIndexes": [
+        5
+      ]
+    },
+    {
+      "id": "c117",
+      "name": "MySQL",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/3e3e65dacd3d807abac8de08f9d16234",
+      "pageIndexes": [
+        64,
+        66
+      ]
+    },
+    {
+      "id": "c118",
+      "name": "NoSQL",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/3bae65dacd3d811b8367ca525dfb9b29",
+      "pageIndexes": [
+        141
+      ]
+    },
+    {
+      "id": "c119",
+      "name": "PostgreSQL",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/410e65dacd3d809094e2e01a169881f8",
+      "pageIndexes": [
+        5
+      ]
+    },
+    {
+      "id": "c120",
+      "name": "pgvector",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/410e65dacd3d809094e2e01a169881f8",
+      "pageIndexes": [
+        5
+      ]
+    },
+    {
+      "id": "c121",
+      "name": "데이터 웨어하우스",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/3bae65dacd3d811b8367ca525dfb9b29",
+      "pageIndexes": [
+        141,
+        151
+      ]
+    },
+    {
+      "id": "c122",
+      "name": "보조 인덱스",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/3e6e65dacd3d80868e1fd1724443f22e",
+      "pageIndexes": [
+        57
+      ]
+    },
+    {
+      "id": "c123",
+      "name": "인덱스",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/3e6e65dacd3d80868e1fd1724443f22e",
+      "pageIndexes": [
+        57
+      ]
+    },
+    {
+      "id": "c124",
+      "name": "클러스터형 인덱스",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/3e6e65dacd3d80868e1fd1724443f22e",
+      "pageIndexes": [
+        57
+      ]
+    },
+    {
+      "id": "c125",
+      "name": "풀 테이블 스캔",
+      "subject": "데이터베이스",
+      "unit": "저장과 성능",
+      "link": "https://app.notion.com/p/3e6e65dacd3d80868e1fd1724443f22e",
+      "pageIndexes": [
+        57
+      ]
+    },
+    {
+      "id": "c126",
+      "name": "ACID",
+      "subject": "데이터베이스",
+      "unit": "트랜잭션과 동시성",
+      "link": "https://app.notion.com/p/3fbe65dacd3d8035854fe09eed9348b7",
+      "pageIndexes": [
+        30
+      ]
+    },
+    {
+      "id": "c127",
+      "name": "MVCC",
+      "subject": "데이터베이스",
+      "unit": "트랜잭션과 동시성",
+      "link": "https://app.notion.com/p/410e65dacd3d809094e2e01a169881f8",
+      "pageIndexes": [
+        5
+      ]
+    },
+    {
+      "id": "c128",
+      "name": "롤백",
+      "subject": "데이터베이스",
+      "unit": "트랜잭션과 동시성",
+      "link": "https://app.notion.com/p/3e7e65dacd3d80e88fccdeeb1640c365",
+      "pageIndexes": [
+        54
+      ]
+    },
+    {
+      "id": "c129",
+      "name": "커밋",
+      "subject": "데이터베이스",
+      "unit": "트랜잭션과 동시성",
+      "link": "https://app.notion.com/p/3e7e65dacd3d80e88fccdeeb1640c365",
+      "pageIndexes": [
+        54
+      ]
+    },
+    {
+      "id": "c130",
+      "name": "트랜잭션",
+      "subject": "데이터베이스",
+      "unit": "트랜잭션과 동시성",
+      "link": "https://app.notion.com/p/3fbe65dacd3d8035854fe09eed9348b7",
+      "pageIndexes": [
+        30,
+        54,
+        2
+      ]
+    },
+    {
+      "id": "c131",
+      "name": "트랜잭션 격리 수준",
+      "subject": "데이터베이스",
+      "unit": "트랜잭션과 동시성",
+      "link": "https://app.notion.com/p/3fbe65dacd3d8035854fe09eed9348b7",
+      "pageIndexes": [
+        30
+      ]
+    },
+    {
+      "id": "c132",
+      "name": "AI 협업 규칙",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/3f7e65dacd3d80bc8d13e3dc125f735d",
+      "pageIndexes": [
+        37
+      ]
+    },
+    {
+      "id": "c133",
+      "name": "Docker",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/3e3e65dacd3d807abac8de08f9d16234",
+      "pageIndexes": [
+        64,
+        65
+      ]
+    },
+    {
+      "id": "c134",
+      "name": "Git 브랜치",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/39ae65dacd3d8002b58be4be27821645",
+      "pageIndexes": [
+        182
+      ]
+    },
+    {
+      "id": "c135",
+      "name": "Git 커밋",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/39ae65dacd3d8002b58be4be27821645",
+      "pageIndexes": [
+        182,
+        183
+      ]
+    },
+    {
+      "id": "c136",
+      "name": "Gradle JVM",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/3b5e65dacd3d81ae8fc0d580307e01f1",
+      "pageIndexes": [
+        156
+      ]
+    },
+    {
+      "id": "c137",
+      "name": "JAR·WAR",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/3b5e65dacd3d8170bba1fcf876e3279e",
+      "pageIndexes": [
+        155
+      ]
+    },
+    {
+      "id": "c138",
+      "name": "Java Toolchain",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/3b5e65dacd3d81ae8fc0d580307e01f1",
+      "pageIndexes": [
+        156
+      ]
+    },
+    {
+      "id": "c139",
+      "name": "SKILL.md",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/3dde65dacd3d80ee9681ce675e5e24ff",
+      "pageIndexes": [
+        75
+      ]
+    },
+    {
+      "id": "c140",
+      "name": "도커 볼륨",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/3e3e65dacd3d807abac8de08f9d16234",
+      "pageIndexes": [
+        64
+      ]
+    },
+    {
+      "id": "c141",
+      "name": "컨테이너",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/3e3e65dacd3d80f893cdf4b54f57a2a0",
+      "pageIndexes": [
+        65
+      ]
+    },
+    {
+      "id": "c142",
+      "name": "컨테이너 이미지",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/3e3e65dacd3d80f893cdf4b54f57a2a0",
+      "pageIndexes": [
+        65
+      ]
+    },
+    {
+      "id": "c143",
+      "name": "포트 매핑",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "개발 도구와 배포",
+      "link": "https://app.notion.com/p/3e3e65dacd3d807abac8de08f9d16234",
+      "pageIndexes": [
+        64
+      ]
+    },
+    {
+      "id": "c144",
+      "name": "MVC 패턴",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "객체지향 설계",
+      "link": "https://app.notion.com/p/3d1e65dacd3d81fc9d02db591e3b6d04",
+      "pageIndexes": [
+        90,
+        93,
+        95,
+        96
+      ]
+    },
+    {
+      "id": "c145",
+      "name": "POJO",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "객체지향 설계",
+      "link": "https://app.notion.com/p/40ce65dacd3d80f98019cf64b3f21592",
+      "pageIndexes": [
+        15
+      ]
+    },
+    {
+      "id": "c146",
+      "name": "SOLID 원칙",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "객체지향 설계",
+      "link": "https://app.notion.com/p/3c0e65dacd3d81b9bb55fe7ddd2ac087",
+      "pageIndexes": [
+        129,
+        121
+      ]
+    },
+    {
+      "id": "c147",
+      "name": "객체 지향 프로그래밍",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "객체지향 설계",
+      "link": "https://app.notion.com/p/3aee65dacd3d8109b437d215c1ee0276",
+      "pageIndexes": [
+        177,
+        173
+      ]
+    },
+    {
+      "id": "c148",
+      "name": "객체 협력",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "객체지향 설계",
+      "link": "https://app.notion.com/p/3c1e65dacd3d8196b58fc36f8d388933",
+      "pageIndexes": [
+        127
+      ]
+    },
+    {
+      "id": "c149",
+      "name": "구현 의존",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "객체지향 설계",
+      "link": "https://app.notion.com/p/3c1e65dacd3d8196b58fc36f8d388933",
+      "pageIndexes": [
+        127
+      ]
+    },
+    {
+      "id": "c150",
+      "name": "다형성",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "객체지향 설계",
+      "link": "https://app.notion.com/p/3d0e65dacd3d81ee9cbbc05a3f6d982a",
+      "pageIndexes": [
+        92,
+        129
+      ]
+    },
+    {
+      "id": "c151",
+      "name": "도메인 특화 언어",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "객체지향 설계",
+      "link": "https://app.notion.com/p/407e65dacd3d8008aeeec327a61bd57f",
+      "pageIndexes": [
+        18
+      ]
+    },
+    {
+      "id": "c152",
+      "name": "전략 패턴",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "객체지향 설계",
+      "link": "https://app.notion.com/p/3c8e65dacd3d81fa9cf2efc7a8204ee6",
+      "pageIndexes": [
+        107
+      ]
+    },
+    {
+      "id": "c153",
+      "name": "인증·인가",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "보안",
+      "link": "https://app.notion.com/p/413e65dacd3d8009bf54caf60b4a79e3",
+      "pageIndexes": [
+        4
+      ]
+    },
+    {
+      "id": "c154",
+      "name": "요구사항 분석",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "요구사항과 기획",
+      "link": "https://app.notion.com/p/399e65dacd3d80e28144eb0d2a224bde",
+      "pageIndexes": [
+        183
+      ]
+    },
+    {
+      "id": "c155",
+      "name": "최소 기능 제품(MVP)",
+      "subject": "소프트웨어 설계와 개발",
+      "unit": "요구사항과 기획",
+      "link": "https://app.notion.com/p/399e65dacd3d80e28144eb0d2a224bde",
+      "pageIndexes": [
+        183
+      ]
+    },
+    {
+      "id": "c156",
+      "name": "AOP",
+      "subject": "스프링과 자바 웹",
+      "unit": "AOP와 트랜잭션",
+      "link": "https://app.notion.com/p/40ee65dacd3d80aba71efdc4ed1c12cb",
+      "pageIndexes": [
+        11,
+        15
+      ]
+    },
+    {
+      "id": "c157",
+      "name": "AOP 프록시",
+      "subject": "스프링과 자바 웹",
+      "unit": "AOP와 트랜잭션",
+      "link": "https://app.notion.com/p/40ee65dacd3d80aba71efdc4ed1c12cb",
+      "pageIndexes": [
+        11,
+        16
+      ]
+    },
+    {
+      "id": "c158",
+      "name": "CGLIB",
+      "subject": "스프링과 자바 웹",
+      "unit": "AOP와 트랜잭션",
+      "link": "https://app.notion.com/p/3c5e65dacd3d814eb055de6dea481182",
+      "pageIndexes": [
+        117
+      ]
+    },
+    {
+      "id": "c159",
+      "name": "트랜잭션 AOP",
+      "subject": "스프링과 자바 웹",
+      "unit": "AOP와 트랜잭션",
+      "link": "https://app.notion.com/p/40ae65dacd3d8085acd5cec511dd65a0",
+      "pageIndexes": [
+        16
+      ]
+    },
+    {
+      "id": "c160",
+      "name": "트랜잭션 동기화",
+      "subject": "스프링과 자바 웹",
+      "unit": "AOP와 트랜잭션",
+      "link": "https://app.notion.com/p/3fce65dacd3d804f9877e588c01a0fb4",
+      "pageIndexes": [
+        29
+      ]
+    },
+    {
+      "id": "c161",
+      "name": "트랜잭션 전파",
+      "subject": "스프링과 자바 웹",
+      "unit": "AOP와 트랜잭션",
+      "link": "https://app.notion.com/p/40ae65dacd3d8085acd5cec511dd65a0",
+      "pageIndexes": [
+        16
+      ]
+    },
+    {
+      "id": "c162",
+      "name": "트랜잭션 추상화",
+      "subject": "스프링과 자바 웹",
+      "unit": "AOP와 트랜잭션",
+      "link": "https://app.notion.com/p/3fce65dacd3d804f9877e588c01a0fb4",
+      "pageIndexes": [
+        29
+      ]
+    },
+    {
+      "id": "c163",
+      "name": "포인트컷",
+      "subject": "스프링과 자바 웹",
+      "unit": "AOP와 트랜잭션",
+      "link": "https://app.notion.com/p/40ee65dacd3d80aba71efdc4ed1c12cb",
+      "pageIndexes": [
+        11
+      ]
+    },
+    {
+      "id": "c164",
+      "name": "DataSource",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/3fbe65dacd3d8076a485fc32cb161675",
+      "pageIndexes": [
+        31
+      ]
+    },
+    {
+      "id": "c165",
+      "name": "JDBC",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/407e65dacd3d80978047efcc435aee1e",
+      "pageIndexes": [
+        20,
+        36,
+        24
+      ]
+    },
+    {
+      "id": "c166",
+      "name": "JDBC 드라이버",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/407e65dacd3d80978047efcc435aee1e",
+      "pageIndexes": [
+        20
+      ]
+    },
+    {
+      "id": "c167",
+      "name": "JPA",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/406e65dacd3d8014a963ce4f23397e4a",
+      "pageIndexes": [
+        21,
+        24
+      ]
+    },
+    {
+      "id": "c168",
+      "name": "JdbcTemplate",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/400e65dacd3d8039b2a3fab106963251",
+      "pageIndexes": [
+        27
+      ]
+    },
+    {
+      "id": "c169",
+      "name": "MyBatis",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/414e65dacd3d80f19cceedf74276f7c9",
+      "pageIndexes": [
+        3,
+        26
+      ]
+    },
+    {
+      "id": "c170",
+      "name": "NamedParameterJdbcTemplate",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/400e65dacd3d8039b2a3fab106963251",
+      "pageIndexes": [
+        27
+      ]
+    },
+    {
+      "id": "c171",
+      "name": "ORM",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/405e65dacd3d806692c1c2f3583db521",
+      "pageIndexes": [
+        24
+      ]
+    },
+    {
+      "id": "c172",
+      "name": "PreparedStatement",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/3f7e65dacd3d805981afcfd82fff8d99",
+      "pageIndexes": [
+        36
+      ]
+    },
+    {
+      "id": "c173",
+      "name": "Querydsl",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/407e65dacd3d8008aeeec327a61bd57f",
+      "pageIndexes": [
+        18
+      ]
+    },
+    {
+      "id": "c174",
+      "name": "ResultSet",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/3f7e65dacd3d805981afcfd82fff8d99",
+      "pageIndexes": [
+        36
+      ]
+    },
+    {
+      "id": "c175",
+      "name": "SQL 매퍼",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/404e65dacd3d8032b608f67554250aa0",
+      "pageIndexes": [
+        26
+      ]
+    },
+    {
+      "id": "c176",
+      "name": "Spring Data JPA",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/406e65dacd3d8014a963ce4f23397e4a",
+      "pageIndexes": [
+        21
+      ]
+    },
+    {
+      "id": "c177",
+      "name": "SqlSession",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/414e65dacd3d80f19cceedf74276f7c9",
+      "pageIndexes": [
+        3
+      ]
+    },
+    {
+      "id": "c178",
+      "name": "SqlSessionFactory",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/414e65dacd3d80f19cceedf74276f7c9",
+      "pageIndexes": [
+        3
+      ]
+    },
+    {
+      "id": "c179",
+      "name": "동적 SQL",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/404e65dacd3d8032b608f67554250aa0",
+      "pageIndexes": [
+        26,
+        2
+      ]
+    },
+    {
+      "id": "c180",
+      "name": "메서드 이름 기반 쿼리",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/406e65dacd3d8014a963ce4f23397e4a",
+      "pageIndexes": [
+        21
+      ]
+    },
+    {
+      "id": "c181",
+      "name": "커넥션 풀",
+      "subject": "스프링과 자바 웹",
+      "unit": "데이터 접근",
+      "link": "https://app.notion.com/p/407e65dacd3d80978047efcc435aee1e",
+      "pageIndexes": [
+        20,
+        31
+      ]
+    },
+    {
+      "id": "c182",
+      "name": "Bean Validation",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3eee65dacd3d80d6b0dad01875fa3a67",
+      "pageIndexes": [
+        46
+      ]
+    },
+    {
+      "id": "c183",
+      "name": "BindingResult",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3ebe65dacd3d80e6a52ff341cb30b7b6",
+      "pageIndexes": [
+        48
+      ]
+    },
+    {
+      "id": "c184",
+      "name": "EL",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3f8e65dacd3d800d8082ec5495012531",
+      "pageIndexes": [
+        35,
+        43
+      ]
+    },
+    {
+      "id": "c185",
+      "name": "FieldError",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3eee65dacd3d80d6b0dad01875fa3a67",
+      "pageIndexes": [
+        46,
+        48
+      ]
+    },
+    {
+      "id": "c186",
+      "name": "JSP",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3d0e65dacd3d81ee9cbbc05a3f6d982a",
+      "pageIndexes": [
+        92,
+        93,
+        95,
+        43,
+        88,
+        35
+      ]
+    },
+    {
+      "id": "c187",
+      "name": "JSTL",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3f8e65dacd3d800d8082ec5495012531",
+      "pageIndexes": [
+        35,
+        43
+      ]
+    },
+    {
+      "id": "c188",
+      "name": "MessageSource",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3eae65dacd3d800b95eaf43192713f3b",
+      "pageIndexes": [
+        50
+      ]
+    },
+    {
+      "id": "c189",
+      "name": "RedirectAttributes",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3dfe65dacd3d81bc866bca69d4331fe4",
+      "pageIndexes": [
+        73
+      ]
+    },
+    {
+      "id": "c190",
+      "name": "Thymeleaf",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3dfe65dacd3d81bc866bca69d4331fe4",
+      "pageIndexes": [
+        73,
+        56,
+        79,
+        52
+      ]
+    },
+    {
+      "id": "c191",
+      "name": "Validator",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3eee65dacd3d80d6b0dad01875fa3a67",
+      "pageIndexes": [
+        46
+      ]
+    },
+    {
+      "id": "c192",
+      "name": "국제화",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3eae65dacd3d800b95eaf43192713f3b",
+      "pageIndexes": [
+        50
+      ]
+    },
+    {
+      "id": "c193",
+      "name": "내추럴 템플릿",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3dfe65dacd3d80b9b8f3db704972e2de",
+      "pageIndexes": [
+        56
+      ]
+    },
+    {
+      "id": "c194",
+      "name": "서버 사이드 렌더링",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3b5e65dacd3d810b8378f209ed6d4c04",
+      "pageIndexes": [
+        157,
+        56
+      ]
+    },
+    {
+      "id": "c195",
+      "name": "요청 데이터 바인딩",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3d9e65dacd3d81a4bd3dc85d8b1b2efa",
+      "pageIndexes": [
+        79
+      ]
+    },
+    {
+      "id": "c196",
+      "name": "요청 파라미터",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3d8e65dacd3d8112abe6ec2c6b92c22d",
+      "pageIndexes": [
+        80,
+        40
+      ]
+    },
+    {
+      "id": "c197",
+      "name": "입력 검증",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3ebe65dacd3d80e6a52ff341cb30b7b6",
+      "pageIndexes": [
+        48
+      ]
+    },
+    {
+      "id": "c198",
+      "name": "자바빈",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3f8e65dacd3d800d8082ec5495012531",
+      "pageIndexes": [
+        35
+      ]
+    },
+    {
+      "id": "c199",
+      "name": "타입 컨버터",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3f5e65dacd3d8098a911c924c4c10d77",
+      "pageIndexes": [
+        40
+      ]
+    },
+    {
+      "id": "c200",
+      "name": "템플릿 엔진",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3cde65dacd3d81f78844f1990fd14463",
+      "pageIndexes": [
+        96
+      ]
+    },
+    {
+      "id": "c201",
+      "name": "폼 데이터 바인딩",
+      "subject": "스프링과 자바 웹",
+      "unit": "뷰와 입력 처리",
+      "link": "https://app.notion.com/p/3dfe65dacd3d81bc866bca69d4331fe4",
+      "pageIndexes": [
+        73,
+        52
+      ]
+    },
+    {
+      "id": "c202",
+      "name": "ApplicationContext",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c4e65dacd3d8142998edc33024cfb34",
+      "pageIndexes": [
+        118
+      ]
+    },
+    {
+      "id": "c203",
+      "name": "BeanDefinition",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c5e65dacd3d814eb055de6dea481182",
+      "pageIndexes": [
+        117,
+        114,
+        118
+      ]
+    },
+    {
+      "id": "c204",
+      "name": "Provider",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3cae65dacd3d81eda359d912e284ba6b",
+      "pageIndexes": [
+        101
+      ]
+    },
+    {
+      "id": "c205",
+      "name": "Spring Boot",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/40ce65dacd3d80bc9459e63e92fffbc0",
+      "pageIndexes": [
+        12
+      ]
+    },
+    {
+      "id": "c206",
+      "name": "Spring Framework",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/40ce65dacd3d80f98019cf64b3f21592",
+      "pageIndexes": [
+        15
+      ]
+    },
+    {
+      "id": "c207",
+      "name": "빈 스코프",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3cae65dacd3d81eda359d912e284ba6b",
+      "pageIndexes": [
+        101
+      ]
+    },
+    {
+      "id": "c208",
+      "name": "생성자 주입",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c8e65dacd3d81fa9cf2efc7a8204ee6",
+      "pageIndexes": [
+        107,
+        111
+      ]
+    },
+    {
+      "id": "c209",
+      "name": "소멸 콜백",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c9e65dacd3d811ca583da04be0d8875",
+      "pageIndexes": [
+        102
+      ]
+    },
+    {
+      "id": "c210",
+      "name": "스코프 프록시",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3cae65dacd3d81eda359d912e284ba6b",
+      "pageIndexes": [
+        101
+      ]
+    },
+    {
+      "id": "c211",
+      "name": "스프링 빈",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c8e65dacd3d81fa9cf2efc7a8204ee6",
+      "pageIndexes": [
+        107,
+        114,
+        118,
+        13
+      ]
+    },
+    {
+      "id": "c212",
+      "name": "스프링 빈 생명주기",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c9e65dacd3d811ca583da04be0d8875",
+      "pageIndexes": [
+        102
+      ]
+    },
+    {
+      "id": "c213",
+      "name": "스프링 컨테이너",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c3e65dacd3d8105b663ebbff92763af",
+      "pageIndexes": [
+        121,
+        13,
+        119
+      ]
+    },
+    {
+      "id": "c214",
+      "name": "싱글톤 스코프",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c5e65dacd3d814eb055de6dea481182",
+      "pageIndexes": [
+        117
+      ]
+    },
+    {
+      "id": "c215",
+      "name": "의존성 주입(DI)",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c7e65dacd3d81369e9ce2cb4d4a453e",
+      "pageIndexes": [
+        111,
+        121,
+        129,
+        13,
+        15,
+        119
+      ]
+    },
+    {
+      "id": "c216",
+      "name": "자동 설정",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/40ce65dacd3d80bc9459e63e92fffbc0",
+      "pageIndexes": [
+        12
+      ]
+    },
+    {
+      "id": "c217",
+      "name": "제어의 역전(IoC)",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c3e65dacd3d8105b663ebbff92763af",
+      "pageIndexes": [
+        121,
+        119
+      ]
+    },
+    {
+      "id": "c218",
+      "name": "초기화 콜백",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c9e65dacd3d811ca583da04be0d8875",
+      "pageIndexes": [
+        102
+      ]
+    },
+    {
+      "id": "c219",
+      "name": "컴포넌트 스캔",
+      "subject": "스프링과 자바 웹",
+      "unit": "빈과 의존관계",
+      "link": "https://app.notion.com/p/3c6e65dacd3d810b985dc00f486e8394",
+      "pageIndexes": [
+        114,
+        12
+      ]
+    },
+    {
+      "id": "c220",
+      "name": "BasicErrorController",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/410e65dacd3d80439411c5321bc62799",
+      "pageIndexes": [
+        6
+      ]
+    },
+    {
+      "id": "c221",
+      "name": "DispatcherServlet",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3d5e65dacd3d81ab9451d0b579cef57c",
+      "pageIndexes": [
+        83,
+        9
+      ]
+    },
+    {
+      "id": "c222",
+      "name": "HTTP 메시지 컨버터",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3dae65dacd3d814e8870d30adc7b27dd",
+      "pageIndexes": [
+        78,
+        79
+      ]
+    },
+    {
+      "id": "c223",
+      "name": "HandlerAdapter",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3d5e65dacd3d81ab9451d0b579cef57c",
+      "pageIndexes": [
+        83,
+        84,
+        9
+      ]
+    },
+    {
+      "id": "c224",
+      "name": "HandlerMapping",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3d5e65dacd3d81ab9451d0b579cef57c",
+      "pageIndexes": [
+        83,
+        9
+      ]
+    },
+    {
+      "id": "c225",
+      "name": "Logback",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3d6e65dacd3d81c2a29feb32f9e4fe72",
+      "pageIndexes": [
+        82
+      ]
+    },
+    {
+      "id": "c226",
+      "name": "ModelView",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3d2e65dacd3d81dd973cceb518d99a3c",
+      "pageIndexes": [
+        88,
+        84,
+        90
+      ]
+    },
+    {
+      "id": "c227",
+      "name": "SLF4J",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3d6e65dacd3d81c2a29feb32f9e4fe72",
+      "pageIndexes": [
+        82
+      ]
+    },
+    {
+      "id": "c228",
+      "name": "Spring MVC",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3b5e65dacd3d810b8378f209ed6d4c04",
+      "pageIndexes": [
+        157
+      ]
+    },
+    {
+      "id": "c229",
+      "name": "ViewResolver",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3d5e65dacd3d81ab9451d0b579cef57c",
+      "pageIndexes": [
+        83,
+        9
+      ]
+    },
+    {
+      "id": "c230",
+      "name": "WebFlux",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3b5e65dacd3d810b8378f209ed6d4c04",
+      "pageIndexes": [
+        157
+      ]
+    },
+    {
+      "id": "c231",
+      "name": "서블릿",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3b5e65dacd3d810b8378f209ed6d4c04",
+      "pageIndexes": [
+        157,
+        80,
+        93,
+        96,
+        97,
+        99,
+        155,
+        43,
+        44,
+        72
+      ]
+    },
+    {
+      "id": "c232",
+      "name": "서블릿 리스너",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3f9e65dacd3d802a87b2df827e54a874",
+      "pageIndexes": [
+        34
+      ]
+    },
+    {
+      "id": "c233",
+      "name": "서블릿 컨테이너",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3f9e65dacd3d802a87b2df827e54a874",
+      "pageIndexes": [
+        34,
+        42,
+        44
+      ]
+    },
+    {
+      "id": "c234",
+      "name": "서블릿 포워드",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3cfe65dacd3d81db9368e28c7c0e40b1",
+      "pageIndexes": [
+        93
+      ]
+    },
+    {
+      "id": "c235",
+      "name": "서블릿 필터",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/413e65dacd3d8009bf54caf60b4a79e3",
+      "pageIndexes": [
+        4,
+        45
+      ]
+    },
+    {
+      "id": "c236",
+      "name": "스프링 인터셉터",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3efe65dacd3d80949628cfcaa680091f",
+      "pageIndexes": [
+        45
+      ]
+    },
+    {
+      "id": "c237",
+      "name": "요청 매핑",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3d6e65dacd3d81c2a29feb32f9e4fe72",
+      "pageIndexes": [
+        82
+      ]
+    },
+    {
+      "id": "c238",
+      "name": "톰캣",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3cbe65dacd3d81acbaacc0d86757e723",
+      "pageIndexes": [
+        99,
+        155
+      ]
+    },
+    {
+      "id": "c239",
+      "name": "파일 업로드",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3f7e65dacd3d80fd8c79ecaa321c972c",
+      "pageIndexes": [
+        38,
+        6
+      ]
+    },
+    {
+      "id": "c240",
+      "name": "프런트 컨트롤러",
+      "subject": "스프링과 자바 웹",
+      "unit": "서블릿과 요청 처리",
+      "link": "https://app.notion.com/p/3d4e65dacd3d81cdaf6ad683febb3db5",
+      "pageIndexes": [
+        84,
+        88,
+        90,
+        92
+      ]
+    },
+    {
+      "id": "c241",
+      "name": "덱",
+      "subject": "알고리즘과 자료구조",
+      "unit": "자료구조",
+      "link": "https://app.notion.com/p/3cfe65dacd3d81b0a681e3a428927073",
+      "pageIndexes": [
+        94
+      ]
+    },
+    {
+      "id": "c242",
+      "name": "원형 큐",
+      "subject": "알고리즘과 자료구조",
+      "unit": "자료구조",
+      "link": "https://app.notion.com/p/3cfe65dacd3d81b0a681e3a428927073",
+      "pageIndexes": [
+        94
+      ]
+    },
+    {
+      "id": "c243",
+      "name": "자료구조",
+      "subject": "알고리즘과 자료구조",
+      "unit": "자료구조",
+      "link": "https://app.notion.com/p/3b1e65dacd3d81288ca3f596246bf433",
+      "pageIndexes": [
+        171
+      ]
+    },
+    {
+      "id": "c244",
+      "name": "큐",
+      "subject": "알고리즘과 자료구조",
+      "unit": "자료구조",
+      "link": "https://app.notion.com/p/3cfe65dacd3d81b0a681e3a428927073",
+      "pageIndexes": [
+        94
+      ]
+    },
+    {
+      "id": "c245",
+      "name": "계수 정렬",
+      "subject": "알고리즘과 자료구조",
+      "unit": "탐색과 정렬",
+      "link": "https://app.notion.com/p/3d1e65dacd3d810cb20cdb347ce0edc8",
+      "pageIndexes": [
+        91
+      ]
+    },
+    {
+      "id": "c246",
+      "name": "기수 정렬",
+      "subject": "알고리즘과 자료구조",
+      "unit": "탐색과 정렬",
+      "link": "https://app.notion.com/p/3d1e65dacd3d810cb20cdb347ce0edc8",
+      "pageIndexes": [
+        91
+      ]
+    },
+    {
+      "id": "c247",
+      "name": "병합 정렬",
+      "subject": "알고리즘과 자료구조",
+      "unit": "탐색과 정렬",
+      "link": "https://app.notion.com/p/3dfe65dacd3d81d2b2e4f08bc6bcd9a9",
+      "pageIndexes": [
+        74
+      ]
+    },
+    {
+      "id": "c248",
+      "name": "분할 정복",
+      "subject": "알고리즘과 자료구조",
+      "unit": "탐색과 정렬",
+      "link": "https://app.notion.com/p/3dfe65dacd3d81d2b2e4f08bc6bcd9a9",
+      "pageIndexes": [
+        74
+      ]
+    },
+    {
+      "id": "c249",
+      "name": "삽입 정렬",
+      "subject": "알고리즘과 자료구조",
+      "unit": "탐색과 정렬",
+      "link": "https://app.notion.com/p/3d1e65dacd3d810cb20cdb347ce0edc8",
+      "pageIndexes": [
+        91
+      ]
+    },
+    {
+      "id": "c250",
+      "name": "선택 정렬",
+      "subject": "알고리즘과 자료구조",
+      "unit": "탐색과 정렬",
+      "link": "https://app.notion.com/p/3d1e65dacd3d810cb20cdb347ce0edc8",
+      "pageIndexes": [
+        91
+      ]
+    },
+    {
+      "id": "c251",
+      "name": "이진 탐색",
+      "subject": "알고리즘과 자료구조",
+      "unit": "탐색과 정렬",
+      "link": "https://app.notion.com/p/3dfe65dacd3d81d2b2e4f08bc6bcd9a9",
+      "pageIndexes": [
+        74
+      ]
+    },
+    {
+      "id": "c252",
+      "name": "퀵 정렬",
+      "subject": "알고리즘과 자료구조",
+      "unit": "탐색과 정렬",
+      "link": "https://app.notion.com/p/3dfe65dacd3d81d2b2e4f08bc6bcd9a9",
+      "pageIndexes": [
+        74
+      ]
+    },
+    {
+      "id": "c253",
+      "name": "AJAX",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/415e65dacd3d80738dd8e70796b2e1ac",
+      "pageIndexes": [
+        1
+      ]
+    },
+    {
+      "id": "c254",
+      "name": "CSS",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3eae65dacd3d8016a725d56471b276cc",
+      "pageIndexes": [
+        51
+      ]
+    },
+    {
+      "id": "c255",
+      "name": "CSS 단위",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3eae65dacd3d8016a725d56471b276cc",
+      "pageIndexes": [
+        51
+      ]
+    },
+    {
+      "id": "c256",
+      "name": "CSS 선택자",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3f5e65dacd3d8011bd84cf47d66790ad",
+      "pageIndexes": [
+        41,
+        51
+      ]
+    },
+    {
+      "id": "c257",
+      "name": "DOM",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3f5e65dacd3d8011bd84cf47d66790ad",
+      "pageIndexes": [
+        41
+      ]
+    },
+    {
+      "id": "c258",
+      "name": "ECMAScript",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3ebe65dacd3d8020866cedecfbfcc232",
+      "pageIndexes": [
+        49
+      ]
+    },
+    {
+      "id": "c259",
+      "name": "HTML 폼",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3f7e65dacd3d80fd8c79ecaa321c972c",
+      "pageIndexes": [
+        38
+      ]
+    },
+    {
+      "id": "c260",
+      "name": "JSON",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3cce65dacd3d8198b633efe9ee850860",
+      "pageIndexes": [
+        97
+      ]
+    },
+    {
+      "id": "c261",
+      "name": "JavaScript",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3ebe65dacd3d8020866cedecfbfcc232",
+      "pageIndexes": [
+        49
+      ]
+    },
+    {
+      "id": "c262",
+      "name": "localStorage",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3f5e65dacd3d8011bd84cf47d66790ad",
+      "pageIndexes": [
+        41
+      ]
+    },
+    {
+      "id": "c263",
+      "name": "웹 스토리지",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3e1e65dacd3d80b98c67f2b08514b3ad",
+      "pageIndexes": [
+        71
+      ]
+    },
+    {
+      "id": "c264",
+      "name": "이벤트",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3f5e65dacd3d8011bd84cf47d66790ad",
+      "pageIndexes": [
+        41
+      ]
+    },
+    {
+      "id": "c265",
+      "name": "호이스팅",
+      "subject": "웹 프런트엔드",
+      "unit": "브라우저와 문서",
+      "link": "https://app.notion.com/p/3ebe65dacd3d8020866cedecfbfcc232",
+      "pageIndexes": [
+        49
+      ]
+    },
+    {
+      "id": "c266",
+      "name": "LLM 평가",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/3bae65dacd3d81aba4f8d67c674817b6",
+      "pageIndexes": [
+        143,
+        147
+      ]
+    },
+    {
+      "id": "c267",
+      "name": "MoE",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/3c3e65dacd3d817ea283dae1ca7ac910",
+      "pageIndexes": [
+        122
+      ]
+    },
+    {
+      "id": "c268",
+      "name": "RNN",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/3c1e65dacd3d813aa1e7db0ed70dd213",
+      "pageIndexes": [
+        128,
+        138,
+        149
+      ]
+    },
+    {
+      "id": "c269",
+      "name": "검색 증강 생성(RAG)",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/3c3e65dacd3d817ea283dae1ca7ac910",
+      "pageIndexes": [
+        122,
+        123,
+        166,
+        28,
+        103,
+        132
+      ]
+    },
+    {
+      "id": "c270",
+      "name": "벡터 검색",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/400e65dacd3d8063a61cff550b8c89cf",
+      "pageIndexes": [
+        28
+      ]
+    },
+    {
+      "id": "c271",
+      "name": "어텐션",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/3c1e65dacd3d813aa1e7db0ed70dd213",
+      "pageIndexes": [
+        128,
+        132,
+        138,
+        149
+      ]
+    },
+    {
+      "id": "c272",
+      "name": "워드 임베딩",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/3b8e65dacd3d81fbaa0ecca449847528",
+      "pageIndexes": [
+        149
+      ]
+    },
+    {
+      "id": "c273",
+      "name": "임베딩",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/400e65dacd3d8063a61cff550b8c89cf",
+      "pageIndexes": [
+        28
+      ]
+    },
+    {
+      "id": "c274",
+      "name": "정보 검색(IR)",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/3c2e65dacd3d81438343d9f226f9f2f4",
+      "pageIndexes": [
+        123
+      ]
+    },
+    {
+      "id": "c275",
+      "name": "청킹",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/400e65dacd3d8063a61cff550b8c89cf",
+      "pageIndexes": [
+        28
+      ]
+    },
+    {
+      "id": "c276",
+      "name": "컨텍스트",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/3b2e65dacd3d810fb516fcc54a8d4f0c",
+      "pageIndexes": [
+        166
+      ]
+    },
+    {
+      "id": "c277",
+      "name": "토큰화",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/3b9e65dacd3d816a94b3ee35722f3992",
+      "pageIndexes": [
+        147
+      ]
+    },
+    {
+      "id": "c278",
+      "name": "트랜스포머",
+      "subject": "인공지능",
+      "unit": "검색과 언어 모델",
+      "link": "https://app.notion.com/p/3c1e65dacd3d813aa1e7db0ed70dd213",
+      "pageIndexes": [
+        128,
+        149,
+        130
+      ]
+    },
+    {
+      "id": "c279",
+      "name": "GGUF",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3c9e65dacd3d81578995d45db779a8ea",
+      "pageIndexes": [
+        106
+      ]
+    },
+    {
+      "id": "c280",
+      "name": "LoRA",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3c8e65dacd3d8121805cdb74b0f55814",
+      "pageIndexes": [
+        108,
+        8,
+        69
+      ]
+    },
+    {
+      "id": "c281",
+      "name": "PEFT",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3c8e65dacd3d8165b327cc2a9309f074",
+      "pageIndexes": [
+        109,
+        103,
+        108
+      ]
+    },
+    {
+      "id": "c282",
+      "name": "PyTorch",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3b5e65dacd3d81dc8b1be4062eb85c11",
+      "pageIndexes": [
+        158
+      ]
+    },
+    {
+      "id": "c283",
+      "name": "QLoRA",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3c8e65dacd3d8121805cdb74b0f55814",
+      "pageIndexes": [
+        108,
+        106
+      ]
+    },
+    {
+      "id": "c284",
+      "name": "llama.cpp",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3c9e65dacd3d81578995d45db779a8ea",
+      "pageIndexes": [
+        106
+      ]
+    },
+    {
+      "id": "c285",
+      "name": "경사 하강법",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3b4e65dacd3d816ead6df990b453d99b",
+      "pageIndexes": [
+        160
+      ]
+    },
+    {
+      "id": "c286",
+      "name": "다층 퍼셉트론(MLP)",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3b5e65dacd3d81dc8b1be4062eb85c11",
+      "pageIndexes": [
+        158
+      ]
+    },
+    {
+      "id": "c287",
+      "name": "데이터 증강",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3bae65dacd3d81aba4f8d67c674817b6",
+      "pageIndexes": [
+        143
+      ]
+    },
+    {
+      "id": "c288",
+      "name": "비지도학습",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3c0e65dacd3d80698909c1221b422c8e",
+      "pageIndexes": [
+        130
+      ]
+    },
+    {
+      "id": "c289",
+      "name": "손실 함수",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3b4e65dacd3d816ead6df990b453d99b",
+      "pageIndexes": [
+        160
+      ]
+    },
+    {
+      "id": "c290",
+      "name": "양자화",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3c9e65dacd3d81578995d45db779a8ea",
+      "pageIndexes": [
+        106,
+        109,
+        103,
+        69
+      ]
+    },
+    {
+      "id": "c291",
+      "name": "역전파",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3b4e65dacd3d816ead6df990b453d99b",
+      "pageIndexes": [
+        160,
+        130
+      ]
+    },
+    {
+      "id": "c292",
+      "name": "저정밀 연산",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3c8e65dacd3d8165b327cc2a9309f074",
+      "pageIndexes": [
+        109
+      ]
+    },
+    {
+      "id": "c293",
+      "name": "지도 미세조정(SFT)",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3c8e65dacd3d8121805cdb74b0f55814",
+      "pageIndexes": [
+        108
+      ]
+    },
+    {
+      "id": "c294",
+      "name": "지도학습",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3bde65dacd3d8174b3f0c0decaa07b8b",
+      "pageIndexes": [
+        132,
+        130
+      ]
+    },
+    {
+      "id": "c295",
+      "name": "지식 증류",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3c8e65dacd3d8165b327cc2a9309f074",
+      "pageIndexes": [
+        109
+      ]
+    },
+    {
+      "id": "c296",
+      "name": "트리거 워드",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/40fe65dacd3d802aa303f6591da31c30",
+      "pageIndexes": [
+        8
+      ]
+    },
+    {
+      "id": "c297",
+      "name": "파인튜닝",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/40fe65dacd3d802aa303f6591da31c30",
+      "pageIndexes": [
+        8
+      ]
+    },
+    {
+      "id": "c298",
+      "name": "합성 데이터",
+      "subject": "인공지능",
+      "unit": "모델 학습과 경량화",
+      "link": "https://app.notion.com/p/3bae65dacd3d81aba4f8d67c674817b6",
+      "pageIndexes": [
+        143,
+        147
+      ]
+    },
+    {
+      "id": "c299",
+      "name": "CNN",
+      "subject": "인공지능",
+      "unit": "비전과 멀티모달",
+      "link": "https://app.notion.com/p/3bce65dacd3d8191bfa7ddeee0030477",
+      "pageIndexes": [
+        138
+      ]
+    },
+    {
+      "id": "c300",
+      "name": "ResNet",
+      "subject": "인공지능",
+      "unit": "비전과 멀티모달",
+      "link": "https://app.notion.com/p/3c0e65dacd3d81f99818d63e1800a505",
+      "pageIndexes": [
+        131
+      ]
+    },
+    {
+      "id": "c301",
+      "name": "멀티모달 모델",
+      "subject": "인공지능",
+      "unit": "비전과 멀티모달",
+      "link": "https://app.notion.com/p/3c1e65dacd3d813aa1e7db0ed70dd213",
+      "pageIndexes": [
+        128
+      ]
+    },
+    {
+      "id": "c302",
+      "name": "비전 언어 모델(VLM)",
+      "subject": "인공지능",
+      "unit": "비전과 멀티모달",
+      "link": "https://app.notion.com/p/3c0e65dacd3d81f99818d63e1800a505",
+      "pageIndexes": [
+        131
+      ]
+    },
+    {
+      "id": "c303",
+      "name": "비전 트랜스포머(ViT)",
+      "subject": "인공지능",
+      "unit": "비전과 멀티모달",
+      "link": "https://app.notion.com/p/3bce65dacd3d8191bfa7ddeee0030477",
+      "pageIndexes": [
+        138
+      ]
+    },
+    {
+      "id": "c304",
+      "name": "시각 질의응답(VQA)",
+      "subject": "인공지능",
+      "unit": "비전과 멀티모달",
+      "link": "https://app.notion.com/p/3e2e65dacd3d80779445c6f1f68b1929",
+      "pageIndexes": [
+        69
+      ]
+    },
+    {
+      "id": "c305",
+      "name": "확산 모델",
+      "subject": "인공지능",
+      "unit": "비전과 멀티모달",
+      "link": "https://app.notion.com/p/3c0e65dacd3d81f99818d63e1800a505",
+      "pageIndexes": [
+        131
+      ]
+    },
+    {
+      "id": "c306",
+      "name": "AI 에이전트",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3c9e65dacd3d811488e6eedc9d374164",
+      "pageIndexes": [
+        103,
+        115,
+        122,
+        166,
+        182,
+        176
+      ]
+    },
+    {
+      "id": "c307",
+      "name": "AI 커넥터",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/40ce65dacd3d80f2ba90c6f83da99e48",
+      "pageIndexes": [
+        14
+      ]
+    },
+    {
+      "id": "c308",
+      "name": "LangChain",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3c2e65dacd3d81438343d9f226f9f2f4",
+      "pageIndexes": [
+        123
+      ]
+    },
+    {
+      "id": "c309",
+      "name": "LangGraph",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3c7e65dacd3d816f9963fb05a41fbeb8",
+      "pageIndexes": [
+        112
+      ]
+    },
+    {
+      "id": "c310",
+      "name": "MCP",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3c2e65dacd3d81438343d9f226f9f2f4",
+      "pageIndexes": [
+        123,
+        76,
+        176
+      ]
+    },
+    {
+      "id": "c311",
+      "name": "ReAct",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3c6e65dacd3d81e4bad4ceee8ffb315e",
+      "pageIndexes": [
+        115
+      ]
+    },
+    {
+      "id": "c312",
+      "name": "Responses API",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3b2e65dacd3d810fb516fcc54a8d4f0c",
+      "pageIndexes": [
+        166,
+        167
+      ]
+    },
+    {
+      "id": "c313",
+      "name": "가드레일",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3c6e65dacd3d81e4bad4ceee8ffb315e",
+      "pageIndexes": [
+        115
+      ]
+    },
+    {
+      "id": "c314",
+      "name": "계획자-작업자 패턴",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3c7e65dacd3d816f9963fb05a41fbeb8",
+      "pageIndexes": [
+        112
+      ]
+    },
+    {
+      "id": "c315",
+      "name": "도구 레지스트리",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3aee65dacd3d81c6b872e1b368433e5f",
+      "pageIndexes": [
+        176
+      ]
+    },
+    {
+      "id": "c316",
+      "name": "리플렉션 에이전트",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3c7e65dacd3d816f9963fb05a41fbeb8",
+      "pageIndexes": [
+        112
+      ]
+    },
+    {
+      "id": "c317",
+      "name": "멀티 에이전트",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3c3e65dacd3d817ea283dae1ca7ac910",
+      "pageIndexes": [
+        122
+      ]
+    },
+    {
+      "id": "c318",
+      "name": "에이전트 도구 호출",
+      "subject": "인공지능",
+      "unit": "에이전트와 도구",
+      "link": "https://app.notion.com/p/3c6e65dacd3d81e4bad4ceee8ffb315e",
+      "pageIndexes": [
+        115,
+        167
+      ]
+    },
+    {
+      "id": "c319",
+      "name": "가상 메모리",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "메모리 관리",
+      "link": "https://app.notion.com/p/40fe65dacd3d801284bedb0982ab398c",
+      "pageIndexes": [
+        7
+      ]
+    },
+    {
+      "id": "c320",
+      "name": "메모리 관리 장치(MMU)",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "메모리 관리",
+      "link": "https://app.notion.com/p/3c2e65dacd3d819da0e2c93cd986bbd6",
+      "pageIndexes": [
+        124
+      ]
+    },
+    {
+      "id": "c321",
+      "name": "요구 페이징",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "메모리 관리",
+      "link": "https://app.notion.com/p/3c2e65dacd3d819da0e2c93cd986bbd6",
+      "pageIndexes": [
+        124
+      ]
+    },
+    {
+      "id": "c322",
+      "name": "페이지 교체",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "메모리 관리",
+      "link": "https://app.notion.com/p/3c2e65dacd3d819da0e2c93cd986bbd6",
+      "pageIndexes": [
+        124
+      ]
+    },
+    {
+      "id": "c323",
+      "name": "페이지 테이블",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "메모리 관리",
+      "link": "https://app.notion.com/p/3c2e65dacd3d819da0e2c93cd986bbd6",
+      "pageIndexes": [
+        124
+      ]
+    },
+    {
+      "id": "c324",
+      "name": "2의 보수",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "연산과 하드웨어",
+      "link": "https://app.notion.com/p/40fe65dacd3d801284bedb0982ab398c",
+      "pageIndexes": [
+        7
+      ]
+    },
+    {
+      "id": "c325",
+      "name": "CPU",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "연산과 하드웨어",
+      "link": "https://app.notion.com/p/3b1e65dacd3d81a2baf4f20c6715620a",
+      "pageIndexes": [
+        169
+      ]
+    },
+    {
+      "id": "c326",
+      "name": "가산기",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "연산과 하드웨어",
+      "link": "https://app.notion.com/p/40fe65dacd3d801284bedb0982ab398c",
+      "pageIndexes": [
+        7
+      ]
+    },
+    {
+      "id": "c327",
+      "name": "논리 회로",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "연산과 하드웨어",
+      "link": "https://app.notion.com/p/40fe65dacd3d801284bedb0982ab398c",
+      "pageIndexes": [
+        7
+      ]
+    },
+    {
+      "id": "c328",
+      "name": "동기 예외",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "연산과 하드웨어",
+      "link": "https://app.notion.com/p/3b3e65dacd3d81cc9bb5fbd5fe73a290",
+      "pageIndexes": [
+        163
+      ]
+    },
+    {
+      "id": "c329",
+      "name": "스택 포인터",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "연산과 하드웨어",
+      "link": "https://app.notion.com/p/3b3e65dacd3d81cc9bb5fbd5fe73a290",
+      "pageIndexes": [
+        163
+      ]
+    },
+    {
+      "id": "c330",
+      "name": "시스템 버스",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "연산과 하드웨어",
+      "link": "https://app.notion.com/p/3b1e65dacd3d81a2baf4f20c6715620a",
+      "pageIndexes": [
+        169
+      ]
+    },
+    {
+      "id": "c331",
+      "name": "인터럽트",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "연산과 하드웨어",
+      "link": "https://app.notion.com/p/3b3e65dacd3d81cc9bb5fbd5fe73a290",
+      "pageIndexes": [
+        163
+      ]
+    },
+    {
+      "id": "c332",
+      "name": "캐시 메모리",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "연산과 하드웨어",
+      "link": "https://app.notion.com/p/3b1e65dacd3d81a2baf4f20c6715620a",
+      "pageIndexes": [
+        169
+      ]
+    },
+    {
+      "id": "c333",
+      "name": "컴퓨터 구조",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "연산과 하드웨어",
+      "link": "https://app.notion.com/p/3b1e65dacd3d81288ca3f596246bf433",
+      "pageIndexes": [
+        171,
+        186
+      ]
+    },
+    {
+      "id": "c334",
+      "name": "inode",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "파일 시스템",
+      "link": "https://app.notion.com/p/3c6e65dacd3d816ebd75c24b56577439",
+      "pageIndexes": [
+        113
+      ]
+    },
+    {
+      "id": "c335",
+      "name": "디렉터리 엔트리",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "파일 시스템",
+      "link": "https://app.notion.com/p/3c6e65dacd3d816ebd75c24b56577439",
+      "pageIndexes": [
+        113
+      ]
+    },
+    {
+      "id": "c336",
+      "name": "파일 디스크립터",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "파일 시스템",
+      "link": "https://app.notion.com/p/3c6e65dacd3d816ebd75c24b56577439",
+      "pageIndexes": [
+        113
+      ]
+    },
+    {
+      "id": "c337",
+      "name": "파일 시스템 마운트",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "파일 시스템",
+      "link": "https://app.notion.com/p/3c6e65dacd3d816ebd75c24b56577439",
+      "pageIndexes": [
+        113
+      ]
+    },
+    {
+      "id": "c338",
+      "name": "CFS",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3bfe65dacd3d81dbacc6e4c3425a91a2",
+      "pageIndexes": [
+        134
+      ]
+    },
+    {
+      "id": "c339",
+      "name": "CPU 버스트",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3bfe65dacd3d81dbacc6e4c3425a91a2",
+      "pageIndexes": [
+        134
+      ]
+    },
+    {
+      "id": "c340",
+      "name": "CPU 스케줄링",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3bfe65dacd3d81dbacc6e4c3425a91a2",
+      "pageIndexes": [
+        134
+      ]
+    },
+    {
+      "id": "c341",
+      "name": "EEVDF",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3bfe65dacd3d81dbacc6e4c3425a91a2",
+      "pageIndexes": [
+        134
+      ]
+    },
+    {
+      "id": "c342",
+      "name": "경쟁 상태",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3c9e65dacd3d8117be10e8d3c52afb05",
+      "pageIndexes": [
+        105
+      ]
+    },
+    {
+      "id": "c343",
+      "name": "교착 상태",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3b7e65dacd3d81b2a5b7cc2fca542e0e",
+      "pageIndexes": [
+        152
+      ]
+    },
+    {
+      "id": "c344",
+      "name": "동시성",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3b9e65dacd3d81beaeedc02e03f1736a",
+      "pageIndexes": [
+        145
+      ]
+    },
+    {
+      "id": "c345",
+      "name": "바쁜 대기",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3bde65dacd3d8163a1dee312045ea279",
+      "pageIndexes": [
+        136
+      ]
+    },
+    {
+      "id": "c346",
+      "name": "병렬성",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3b9e65dacd3d81beaeedc02e03f1736a",
+      "pageIndexes": [
+        145
+      ]
+    },
+    {
+      "id": "c347",
+      "name": "스레드",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3b9e65dacd3d81beaeedc02e03f1736a",
+      "pageIndexes": [
+        145
+      ]
+    },
+    {
+      "id": "c348",
+      "name": "운영체제",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3b1e65dacd3d81288ca3f596246bf433",
+      "pageIndexes": [
+        171,
+        186
+      ]
+    },
+    {
+      "id": "c349",
+      "name": "임계 영역",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3bee65dacd3d814d9419e19471d70370",
+      "pageIndexes": [
+        135
+      ]
+    },
+    {
+      "id": "c350",
+      "name": "프로세스",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3b9e65dacd3d81beaeedc02e03f1736a",
+      "pageIndexes": [
+        145,
+        152
+      ]
+    },
+    {
+      "id": "c351",
+      "name": "프로세스 동기화",
+      "subject": "컴퓨터 구조와 운영체제",
+      "unit": "프로세스와 동시성",
+      "link": "https://app.notion.com/p/3b7e65dacd3d81b2a5b7cc2fca542e0e",
+      "pageIndexes": [
+        152
+      ]
+    },
+    {
+      "id": "c352",
+      "name": "LockSupport",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3bfe65dacd3d819691a4c5da1e44b782",
+      "pageIndexes": [
+        133
+      ]
+    },
+    {
+      "id": "c353",
+      "name": "ReentrantLock",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3bfe65dacd3d819691a4c5da1e44b782",
+      "pageIndexes": [
+        133
+      ]
+    },
+    {
+      "id": "c354",
+      "name": "Runnable",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3bce65dacd3d8126b4ebfbe8ed19d214",
+      "pageIndexes": [
+        137,
+        105,
+        139,
+        142
+      ]
+    },
+    {
+      "id": "c355",
+      "name": "Thread.join",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3bde65dacd3d8163a1dee312045ea279",
+      "pageIndexes": [
+        136
+      ]
+    },
+    {
+      "id": "c356",
+      "name": "ThreadLocal",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3fce65dacd3d804f9877e588c01a0fb4",
+      "pageIndexes": [
+        29
+      ]
+    },
+    {
+      "id": "c357",
+      "name": "synchronized",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3bfe65dacd3d819691a4c5da1e44b782",
+      "pageIndexes": [
+        133,
+        135
+      ]
+    },
+    {
+      "id": "c358",
+      "name": "volatile",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3bee65dacd3d814d9419e19471d70370",
+      "pageIndexes": [
+        135
+      ]
+    },
+    {
+      "id": "c359",
+      "name": "동시성 큐",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3bde65dacd3d8163a1dee312045ea279",
+      "pageIndexes": [
+        136
+      ]
+    },
+    {
+      "id": "c360",
+      "name": "스레드 상태",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3bce65dacd3d8126b4ebfbe8ed19d214",
+      "pageIndexes": [
+        137,
+        139,
+        142
+      ]
+    },
+    {
+      "id": "c361",
+      "name": "스레드 인터럽트",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3bee65dacd3d814d9419e19471d70370",
+      "pageIndexes": [
+        135,
+        136
+      ]
+    },
+    {
+      "id": "c362",
+      "name": "자바 스레드",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 동시성",
+      "link": "https://app.notion.com/p/3c9e65dacd3d8117be10e8d3c52afb05",
+      "pageIndexes": [
+        105
+      ]
+    },
+    {
+      "id": "c363",
+      "name": "JDK",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3b5e65dacd3d81ae8fc0d580307e01f1",
+      "pageIndexes": [
+        156,
+        180
+      ]
+    },
+    {
+      "id": "c364",
+      "name": "JVM",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3a3e65dacd3d80db9ff6f263b1203727",
+      "pageIndexes": [
+        180
+      ]
+    },
+    {
+      "id": "c365",
+      "name": "JVM 메모리",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3bae65dacd3d81f09e8cc79ac879fd38",
+      "pageIndexes": [
+        142
+      ]
+    },
+    {
+      "id": "c366",
+      "name": "Java Stream",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3b6e65dacd3d81278039f0bb063d38c4",
+      "pageIndexes": [
+        153
+      ]
+    },
+    {
+      "id": "c367",
+      "name": "Optional",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3c7e65dacd3d81369e9ce2cb4d4a453e",
+      "pageIndexes": [
+        111
+      ]
+    },
+    {
+      "id": "c368",
+      "name": "printf 서식 지정",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3aee65dacd3d80a2a18fc7ad47b4b1cb",
+      "pageIndexes": [
+        179
+      ]
+    },
+    {
+      "id": "c369",
+      "name": "리플렉션",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3d2e65dacd3d815a96e7c1b67a4d0112",
+      "pageIndexes": [
+        87,
+        140
+      ]
+    },
+    {
+      "id": "c370",
+      "name": "메서드",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/38ee65dacd3d8049b5a2c4047ff0049e",
+      "pageIndexes": [
+        187
+      ]
+    },
+    {
+      "id": "c371",
+      "name": "병렬 스트림",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3b6e65dacd3d81278039f0bb063d38c4",
+      "pageIndexes": [
+        153
+      ]
+    },
+    {
+      "id": "c372",
+      "name": "생성자",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/39be65dacd3d802689daf7fe8ec6c082",
+      "pageIndexes": [
+        181
+      ]
+    },
+    {
+      "id": "c373",
+      "name": "애너테이션 보존 정책",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3d2e65dacd3d815a96e7c1b67a4d0112",
+      "pageIndexes": [
+        87
+      ]
+    },
+    {
+      "id": "c374",
+      "name": "예외 처리",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3f2e65dacd3d80499204fda85181eacb",
+      "pageIndexes": [
+        42,
+        178
+      ]
+    },
+    {
+      "id": "c375",
+      "name": "인스턴스",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/39be65dacd3d802689daf7fe8ec6c082",
+      "pageIndexes": [
+        181,
+        187
+      ]
+    },
+    {
+      "id": "c376",
+      "name": "자바 바이트코드",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3a3e65dacd3d80db9ff6f263b1203727",
+      "pageIndexes": [
+        180
+      ]
+    },
+    {
+      "id": "c377",
+      "name": "자바 애너테이션",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3d2e65dacd3d815a96e7c1b67a4d0112",
+      "pageIndexes": [
+        87,
+        140
+      ]
+    },
+    {
+      "id": "c378",
+      "name": "제네릭",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3aee65dacd3d804a8aa1f6ff96187292",
+      "pageIndexes": [
+        178,
+        177,
+        173
+      ]
+    },
+    {
+      "id": "c379",
+      "name": "지연 평가",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3b6e65dacd3d81278039f0bb063d38c4",
+      "pageIndexes": [
+        153
+      ]
+    },
+    {
+      "id": "c380",
+      "name": "직렬화",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3aee65dacd3d804a8aa1f6ff96187292",
+      "pageIndexes": [
+        178
+      ]
+    },
+    {
+      "id": "c381",
+      "name": "체크 예외",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3bce65dacd3d8126b4ebfbe8ed19d214",
+      "pageIndexes": [
+        137
+      ]
+    },
+    {
+      "id": "c382",
+      "name": "컬렉션",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/3aee65dacd3d804a8aa1f6ff96187292",
+      "pageIndexes": [
+        178,
+        177,
+        173
+      ]
+    },
+    {
+      "id": "c383",
+      "name": "클래스",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/38ee65dacd3d8049b5a2c4047ff0049e",
+      "pageIndexes": [
+        187
+      ]
+    },
+    {
+      "id": "c384",
+      "name": "클래스 변수(static)",
+      "subject": "프로그래밍 언어",
+      "unit": "자바 언어와 런타임",
+      "link": "https://app.notion.com/p/39be65dacd3d802689daf7fe8ec6c082",
+      "pageIndexes": [
+        181
+      ]
+    },
+    {
+      "id": "c385",
+      "name": "파인만 기법",
+      "subject": "학습 방법",
+      "unit": "학습 전략",
+      "link": "https://app.notion.com/p/40ee65dacd3d80a1939cf66ab304ed10",
+      "pageIndexes": [
+        10
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "fromConceptId": "c1",
+      "toConceptId": "c2",
+      "label": "복구 수단",
+      "evidence": "전통적인 빠른 재전송에서는 중복 ACK 세 개를 대표적인 기준으로 사용하여 타임아웃 전에도 손실을 의심한 구간을 다시 보낸다.",
+      "sourceUrl": "https://app.notion.com/p/CS-TCP-UDP-3dce65dacd3d81978a94d79a40911623?pvs=25#8d91ce7b7adf4fb29fc25ce75ce799a0"
+    },
+    {
+      "fromConceptId": "c18",
+      "toConceptId": "c19",
+      "label": "자원 식별",
+      "evidence": "HTTP URI를 통해 제어할 자원을 명시",
+      "sourceUrl": "https://app.notion.com/p/416e65dacd3d80238479da7023bf16d1"
+    },
+    {
+      "fromConceptId": "c213",
+      "toConceptId": "c215",
+      "label": "의존 객체 주입",
+      "evidence": "자동 의존성 주입: 객체 생성 시 필요한 부품(의존성)이 컨테이너에 의해 자동으로 조립",
+      "sourceUrl": "https://app.notion.com/p/40ce65dacd3d80aab394e6b6ac72dddc"
+    },
+    {
+      "fromConceptId": "c110",
+      "toConceptId": "c103",
+      "label": "결과물로 표현",
+      "evidence": "결과물 = ERD",
+      "sourceUrl": "https://app.notion.com/p/408e65dacd3d8075899df4af130385ac"
+    },
+    {
+      "fromConceptId": "c165",
+      "toConceptId": "c87",
+      "label": "DBMS에 전달",
+      "evidence": "Java에서는 JDBC를 이용하여 SQL을 DBMS와 주고 받는다.",
+      "sourceUrl": "https://app.notion.com/p/407e65dacd3d80978047efcc435aee1e"
+    },
+    {
+      "fromConceptId": "c113",
+      "toConceptId": "c88",
+      "label": "나눈 테이블 다시 결합",
+      "evidence": "나누어 저장(정규화)하고, 필요할때 다시 합쳐서 보는 것 → 그 다시 합치는 작업을 JOIN",
+      "sourceUrl": "https://app.notion.com/p/406e65dacd3d806ba19bfb48940332dc"
+    },
+    {
+      "fromConceptId": "c167",
+      "toConceptId": "c165",
+      "label": "DB 접근에 사용",
+      "evidence": "JPA는 애플리케이션과 JDBC 사이에서 동작",
+      "sourceUrl": "https://app.notion.com/p/405e65dacd3d806692c1c2f3583db521"
+    },
+    {
+      "fromConceptId": "c169",
+      "toConceptId": "c175",
+      "label": "매핑 방식",
+      "evidence": "Jdbc보다 더 많은 기능을 제공하는 SQL Mapper임",
+      "sourceUrl": "https://app.notion.com/p/404e65dacd3d8032b608f67554250aa0"
+    },
+    {
+      "fromConceptId": "c273",
+      "toConceptId": "c270",
+      "label": "검색용 벡터 생성",
+      "evidence": "청킹 → 임베딩 → 벡터 검색 → 근거 기반 생성",
+      "sourceUrl": "https://app.notion.com/p/400e65dacd3d8063a61cff550b8c89cf"
+    },
+    {
+      "fromConceptId": "c184",
+      "toConceptId": "c186",
+      "label": "속성·객체 조회",
+      "evidence": "JSP에서 속성과 객체의 값을 조회,계산하는 표현식 언어",
+      "sourceUrl": "https://app.notion.com/p/3f8e65dacd3d800d8082ec5495012531"
+    },
+    {
+      "fromConceptId": "c20",
+      "toConceptId": "c239",
+      "label": "파일과 폼 동시 전송",
+      "evidence": "multipart/form-data; boundary=——-XXX는 여러 파일과 폼의 내용을 함께 전송 가능",
+      "sourceUrl": "https://app.notion.com/p/3f7e65dacd3d80fd8c79ecaa321c972c"
+    },
+    {
+      "fromConceptId": "c186",
+      "toConceptId": "c231",
+      "label": "서블릿 기반 템플릿",
+      "evidence": "Servlet 기술을 기반으로 동적 웹 콘텐츠를 만드는 서버 측 템플릿 기술",
+      "sourceUrl": "https://app.notion.com/p/3f2e65dacd3d807e8c5fd5a42e7c5b09"
+    },
+    {
+      "fromConceptId": "c45",
+      "toConceptId": "c43",
+      "label": "하위 종류",
+      "evidence": "WAS는 미들웨어의 일종",
+      "sourceUrl": "https://app.notion.com/p/3e3e65dacd3d80bfa32def429ab5be29"
+    },
+    {
+      "fromConceptId": "c6",
+      "toConceptId": "c1",
+      "label": "빠른 재전송 단서",
+      "evidence": "전통적인 빠른 재전송에서는 중복 ACK 세 개를 대표적인 기준으로 사용하여 타임아웃 전에도 손실을 의심한 구간을 다시 보낸다.",
+      "sourceUrl": "https://app.notion.com/p/CS-TCP-UDP-3dce65dacd3d81978a94d79a40911623?pvs=25#8d91ce7b7adf4fb29fc25ce75ce799a0"
+    },
+    {
+      "fromConceptId": "c4",
+      "toConceptId": "c5",
+      "label": "추정값과 변동을 반영",
+      "evidence": "RTO는 RTT 추정과 변동을 고려해 설정하는 제한 시간이라 두 값을 같은 것으로 외우면 안 된다.",
+      "sourceUrl": "https://app.notion.com/p/CS-TCP-UDP-3dce65dacd3d81978a94d79a40911623?pvs=25#8d91ce7b7adf4fb29fc25ce75ce799a0"
+    },
+    {
+      "fromConceptId": "c5",
+      "toConceptId": "c1",
+      "label": "만료 시 미확인 범위 재전송",
+      "evidence": "timeout은 데이터가 반드시 사라졌다는 직접 증거가 아니라 정해진 시간 안에 ACK를 받지 못했다는 관찰이다. 송신자는 안전하게 같은 바이트 범위를 다시 보내고, 수신자는 순서 번호를 이용해 중복을 구분한다.",
+      "sourceUrl": "https://app.notion.com/p/CS-TCP-UDP-3d7e65dacd3d814ab6bbeec778ba9b17?pvs=25#38501c0ebb07457fa9d3081122c57bd6"
+    },
+    {
+      "fromConceptId": "c15",
+      "toConceptId": "c12",
+      "label": "세션 유지에 사용",
+      "evidence": "Session을 유지하는 방법은 쿠키가 대표적이다.",
+      "sourceUrl": "https://app.notion.com/p/3e1e65dacd3d80b98c67f2b08514b3ad"
+    },
+    {
+      "fromConceptId": "c22",
+      "toConceptId": "c222",
+      "label": "읽기·쓰기 선택 조건",
+      "evidence": "본문 변환은 Java 타입과 미디어 타입을 함께 보고 선택한다.",
+      "sourceUrl": "https://app.notion.com/p/3dae65dacd3d814e8870d30adc7b27dd"
+    },
+    {
+      "fromConceptId": "c221",
+      "toConceptId": "c223",
+      "label": "담당 핸들러 실행을 위임",
+      "evidence": "DispatcherServlet은 HandlerMapping으로 요청 담당자를 찾고, HandlerAdapter로 그 담당자를 실행하며, 화면 응답이 필요하면 ViewResolver로 논리 View 이름을 실제 View에 연결한다.",
+      "sourceUrl": "https://app.notion.com/p/3d5e65dacd3d81ab9451d0b579cef57c"
+    },
+    {
+      "fromConceptId": "c238",
+      "toConceptId": "c231",
+      "label": "HTTP 요청을 전달",
+      "evidence": "Spring Boot는 내장 Tomcat을 시작하고, Tomcat의 Servlet Container가 HTTP 요청과 Servlet 호출 사이를 연결한다.",
+      "sourceUrl": "https://app.notion.com/p/3cbe65dacd3d81acbaacc0d86757e723"
+    },
+    {
+      "fromConceptId": "c362",
+      "toConceptId": "c354",
+      "label": "작업을 실행",
+      "evidence": "Runnable은 할 일을 표현하고, Thread는 그 일을 실행하는 주체다.",
+      "sourceUrl": "https://app.notion.com/p/3c9e65dacd3d8117be10e8d3c52afb05"
+    },
+    {
+      "fromConceptId": "c280",
+      "toConceptId": "c281",
+      "label": "저랭크 매개변수 학습 방식",
+      "evidence": "LoRA는 기존 Weight 자체를 거의 건드리지 않고 별도 저랭크 Parameter를 추가하므로 PEFT에 속한다.",
+      "sourceUrl": "https://app.notion.com/p/3c8e65dacd3d8121805cdb74b0f55814"
+    },
+    {
+      "fromConceptId": "c335",
+      "toConceptId": "c334",
+      "label": "이름을 inode에 연결",
+      "evidence": "Unix 계열의 핵심 탐색 흐름은 경로 → 디렉터리 엔트리 → inode → 데이터 블록이다.",
+      "sourceUrl": "https://app.notion.com/p/3c6e65dacd3d816ebd75c24b56577439"
+    },
+    {
+      "fromConceptId": "c219",
+      "toConceptId": "c203",
+      "label": "빈 정의를 등록",
+      "evidence": "컴포넌트 스캔의 결과는 먼저 BeanDefinition 등록이다.",
+      "sourceUrl": "https://app.notion.com/p/3c6e65dacd3d810b985dc00f486e8394"
+    },
+    {
+      "fromConceptId": "c274",
+      "toConceptId": "c269",
+      "label": "생성에 쓸 문맥을 제공",
+      "evidence": "IR은 관련 후보를 찾고, RAG는 그 후보를 외부 문맥으로 사용해 답을 생성한다.",
+      "sourceUrl": "https://app.notion.com/p/3c2e65dacd3d81438343d9f226f9f2f4"
+    },
+    {
+      "fromConceptId": "c278",
+      "toConceptId": "c271",
+      "label": "토큰 간 정보 교환",
+      "evidence": "RNN은 상태를 순차 전달하고 Transformer는 Attention으로 Token 간 정보를 직접 교환한다.",
+      "sourceUrl": "https://app.notion.com/p/3c1e65dacd3d813aa1e7db0ed70dd213"
+    },
+    {
+      "fromConceptId": "c357",
+      "toConceptId": "c349",
+      "label": "동시 진입 제한",
+      "evidence": "synchronized는 같은 모니터의 임계 영역에 한 번에 하나의 스레드만 진입시켜 이 전제를 지킨다.",
+      "sourceUrl": "https://app.notion.com/p/3bee65dacd3d814d9419e19471d70370"
+    },
+    {
+      "fromConceptId": "c369",
+      "toConceptId": "c377",
+      "label": "런타임 메타데이터 조회",
+      "evidence": "RUNTIME은 메서드가 실행되는 시점이 아니라, JVM 실행 중 Annotation을 Reflection으로 읽을 수 있게 보존하는 정책이다.",
+      "sourceUrl": "https://app.notion.com/p/3bbe65dacd3d813c8aa5e5988cb8c25f"
+    },
+    {
+      "fromConceptId": "c9",
+      "toConceptId": "c24",
+      "label": "표현 버전 비교",
+      "evidence": "ETag는 서버가 표현 버전을 식별하기 위해 정한 불투명한 값이고, If-None-Match는 캐시에 저장된 태그와 현재 태그가 다른지 묻는 조건부 요청 헤더다.",
+      "sourceUrl": "https://app.notion.com/p/3b9e65dacd3d81daa8def1aff669f409"
+    },
+    {
+      "fromConceptId": "c24",
+      "toConceptId": "c14",
+      "label": "304 응답 때 본문 재사용",
+      "evidence": "저장된 본문은 조건부 요청의 결과가 304라면 다시 사용할 수 있다.",
+      "sourceUrl": "https://app.notion.com/p/3b9e65dacd3d81daa8def1aff669f409"
+    },
+    {
+      "fromConceptId": "c81",
+      "toConceptId": "c82",
+      "label": "그룹화 후 조건 적용",
+      "evidence": "WHERE는 그룹을 만들기 전에 개별 행을 필터링한다. HAVING은 그룹과 집계값이 만들어진 뒤 그룹 전체를 필터링한다.",
+      "sourceUrl": "https://app.notion.com/p/3b4e65dacd3d812c98fbc2905492bf11"
+    },
+    {
+      "fromConceptId": "c289",
+      "toConceptId": "c291",
+      "label": "손실에서 기울기 계산",
+      "evidence": "역전파는 손실에서 시작해 계산 그래프를 반대로 이동하며 연쇄법칙으로 모든 가중치와 편향의 gradient를 계산한다.",
+      "sourceUrl": "https://app.notion.com/p/3b4e65dacd3d816ead6df990b453d99b"
+    },
+    {
+      "fromConceptId": "c55",
+      "toConceptId": "c53",
+      "label": "시각화 기반",
+      "evidence": "Seaborn은 Matplotlib을 기반으로 DataFrame과 통계 계산을 연결한다.",
+      "sourceUrl": "https://app.notion.com/p/3b3e65dacd3d8170bb4fe657c2a7da51"
+    },
+    {
+      "fromConceptId": "c269",
+      "toConceptId": "c276",
+      "label": "검색 자료 추가",
+      "evidence": "RAG는 질문과 관련된 외부 자료를 검색해 그 자료를 Context에 추가하는 설계 방식이다.",
+      "sourceUrl": "https://app.notion.com/p/3b2e65dacd3d810fb516fcc54a8d4f0c"
+    },
+    {
+      "fromConceptId": "c332",
+      "toConceptId": "c325",
+      "label": "메모리 접근 대기 단축",
+      "evidence": "캐시 메모리는 CPU가 곧 사용할 가능성이 높은 명령어와 데이터를 CPU 가까이에 임시 보관해 이 대기 시간을 줄인다.",
+      "sourceUrl": "https://app.notion.com/p/3b1e65dacd3d81a2baf4f20c6715620a"
+    },
+    {
+      "fromConceptId": "c383",
+      "toConceptId": "c375",
+      "label": "인스턴스 생성",
+      "evidence": "그 클래스를 바탕으로 실제로 만들어진 결과물이 객체(인스턴스) 입니다.",
+      "sourceUrl": "https://app.notion.com/p/38ee65dacd3d8049b5a2c4047ff0049e"
+    }
+  ]
+}
