@@ -131,6 +131,29 @@ final class GenieDrawHierarchy {
         return changed && commit(elements, staged);
     }
 
+    // 경로 적용을 마친 개념에 링크를 설정한다. 요청에서 빠진 링크는 기존 값을 유지한다.
+    static int applyConceptLinks(List<Object> elements, Map<String, String> notionUrls) {
+        if (notionUrls.isEmpty()) return 0;
+        var staged = new ArrayList<>(elements);
+        var remaining = new HashSet<>(notionUrls.keySet());
+        int changed = 0;
+        for (int i = 0; i < elements.size(); i++) {
+            if (!(elements.get(i) instanceof Map<?, ?> element) || Boolean.TRUE.equals(element.get("isDeleted"))
+                    || !(element.get("customData") instanceof Map<?, ?> data)
+                    || !(data.get(CONCEPT) instanceof String id) || !notionUrls.containsKey(id)) continue;
+            if (!remaining.remove(id)) throw new IllegalArgumentException("그림에 같은 개념 ID가 두 번 있습니다: " + id);
+            String url = notionUrls.get(id);
+            if (url.equals(element.get("link"))) continue;
+            var updated = map(element);
+            updated.put("link", url);
+            staged.set(i, updated);
+            changed++;
+        }
+        if (!remaining.isEmpty()) throw new IllegalArgumentException("링크를 연결할 개념을 그림에서 찾을 수 없습니다.");
+        if (changed > 0) commit(elements, staged);
+        return changed;
+    }
+
     private static boolean bindArrow(List<Object> staged, int index, Object arrowId) {
         var e = map(staged.get(index));
         List<?> bound = e.get("boundElements") instanceof List<?> list ? list : List.of();

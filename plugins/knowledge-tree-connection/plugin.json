@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "knowledge-tree-connection",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "컴퓨터 공부 메모에 담긴 개념을 지식 분야별로 분류하고 개념 사이의 관계를 설명한다.",
   "extensions": {
     "com.openai": {

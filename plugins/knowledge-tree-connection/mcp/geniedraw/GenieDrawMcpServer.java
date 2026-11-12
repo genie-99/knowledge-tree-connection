@@ -142,7 +142,7 @@ public class GenieDrawMcpServer {
 
         // 시작 4. 위 통신 방식으로 동기식 MCP 서버를 구성하고, 클라이언트에 알릴 서버 이름과 버전을 정한다.
         McpServer.sync(transport)
-                .serverInfo("geniedraw", "0.1.0")
+                .serverInfo("geniedraw", "0.2.0")
                 // toolCall은 도구 설명과 실행할 코드를 연결한다. 화살표 오른쪽은 나중에 호출이 들어올 때 실행된다.
                 .toolCall(checkConnectionTool, (exchange, request) -> {
                     // 호출 1. SDK가 check_connection 요청을 받으면 이 블록을 실행한다. result에는 이번 호출의 답을 담는다.
@@ -346,6 +346,8 @@ public class GenieDrawMcpServer {
                 })
                 .toolCall(syncConceptPathTool, (exchange, request) -> syncConceptPath(baseUrl, request.arguments()))
                 .toolCall(addConceptRelationTool, (exchange, request) -> addConceptRelation(baseUrl, request.arguments()))
+                .toolCall(GenieDrawBatchRequest.tool(syncConceptPathTool, addConceptRelationTool),
+                        (exchange, request) -> applyKnowledgeTree(baseUrl, request.arguments()))
                 // 시작 4의 마지막 줄. 도구가 등록된 MCP 서버를 만든다.
                 .build();
     }
@@ -387,14 +389,14 @@ public class GenieDrawMcpServer {
         return result.build();
     }
 
-    private static String requiredText(Map<String, Object> arguments, String field) {
+    static String requiredText(Map<?, ?> arguments, String field) {
         if (!(arguments.get(field) instanceof String value) || value.isBlank()) {
             throw new IllegalArgumentException(field + "에 비어 있지 않은 문자열을 입력해 주세요.");
         }
         return value.strip();
     }
 
-    private static String optionalHttpsUrl(Map<String, Object> arguments, String field) {
+    static String optionalHttpsUrl(Map<?, ?> arguments, String field) {
         if (!arguments.containsKey(field)) return null;
         if (!(arguments.get(field) instanceof String value) || value.isBlank()) {
             throw new IllegalArgumentException(field + "에 HTTPS 주소를 입력해 주세요.");
@@ -440,7 +442,7 @@ public class GenieDrawMcpServer {
         return result.build();
     }
 
-    private static List<Map<String, String>> validatePath(Object rawPath) {
+    static List<Map<String, String>> validatePath(Object rawPath) {
         var types = List.of("과목", "대단원", "개념");
         if (!(rawPath instanceof List<?> nodes) || nodes.size() != types.size()) {
             throw new IllegalArgumentException("path에는 과목, 대단원, 개념 세 노드가 순서대로 필요합니다.");
@@ -474,6 +476,40 @@ public class GenieDrawMcpServer {
         return path;
     }
 
+    private static McpSchema.CallToolResult applyKnowledgeTree(String baseUrl, Map<String, Object> arguments) {
+        var result = McpSchema.CallToolResult.builder();
+        boolean saved = false;
+        try {
+            var request = GenieDrawBatchRequest.parse(arguments);
+            var drawing = openForEdit(baseUrl, request.drawingId());
+            var elements = new ArrayList<Object>(drawing.elements());
+            var changes = GenieDrawBatch.apply(elements, request.paths(), request.relations(), request.notionUrls());
+            long verifiedRevision = drawing.revision();
+            if (Boolean.TRUE.equals(changes.get("changed"))) {
+                drawing.save(baseUrl, elements);
+                saved = true;
+                var reopened = readDrawing(drawing.client(), baseUrl, drawing.userId(), drawing.id());
+                var remaining = GenieDrawBatch.apply(new ArrayList<>(reopened.elements()),
+                        request.paths(), request.relations(), request.notionUrls());
+                if (Boolean.TRUE.equals(remaining.get("changed")) || reopened.revision() <= drawing.revision()) {
+                    throw new IllegalStateException("다시 읽은 그림에서 요청한 변경이나 새 버전을 확인할 수 없습니다.");
+                }
+                verifiedRevision = reopened.revision();
+            }
+            var summary = new LinkedHashMap<>(changes);
+            summary.put("drawingId", drawing.id());
+            summary.put("verifiedRevision", verifiedRevision);
+            result.addTextContent(McpJsonDefaults.getMapper().writeValueAsString(summary));
+        } catch (IllegalArgumentException | IllegalStateException | IOException e) {
+            String message = e instanceof IOException ? "genieDraw의 연결과 응답을 확인해 주세요." : e.getMessage();
+            result.isError(true).addTextContent((saved ? "저장은 성공했지만 검증하지 못했습니다. " : "") + message);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            result.isError(true).addTextContent(saved ? "저장 후 재조회가 중단됐습니다." : "일괄 반영이 중단됐습니다.");
+        }
+        return result.build();
+    }
+
     // 읽을 때 받은 revision을 저장할 때 다시 보내서, 다른 편집이 먼저 저장되면 충돌을 알린다.
     private record EditableDrawing(HttpClient client, String userId, String id, long revision,
                                    Map<String, Object> scene, List<?> elements) {
@@ -502,6 +538,12 @@ public class GenieDrawMcpServer {
         if (user == null || !(user.get("userId") instanceof String userId) || userId.isBlank()) {
             throw new IllegalStateException("사용자 응답에 userId가 없습니다.");
         }
+        return readDrawing(client, baseUrl, userId, drawingId);
+    }
+
+    private static EditableDrawing readDrawing(HttpClient client, String baseUrl, String userId, String drawingId)
+            throws IOException, InterruptedException {
+        var mapper = McpJsonDefaults.getMapper();
         var opened = GenieDrawTools.openDrawing(client, baseUrl, userId, drawingId);
         if (opened.statusCode() != 200) {
             throw new IllegalStateException("그림 열기 실패: HTTP " + opened.statusCode());
