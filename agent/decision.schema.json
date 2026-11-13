@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "properties": {
+    "decision": {
+      "type": "string",
+      "enum": ["재사용", "새 개념 제안", "판단 보류"]
+    },
+    "id": { "type": ["string", "null"] },
+    "evidence": { "type": "string" },
+    "reason": { "type": "string" }
+  },
+  "required": ["decision", "id", "evidence", "reason"],
+  "additionalProperties": false
+}

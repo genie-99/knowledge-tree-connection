@@ -1,0 +1,5 @@
+{
+  "title": "[CS] 포트부터 TCP 연결·신뢰성 제어와 UDP 차이까지 이해하기",
+  "url": "https://app.notion.com/p/3d7e65dacd3d814ab6bbeec778ba9b17",
+  "text": "송신자는 안전하게 같은 바이트 범위를 다시 보내고, 수신자는 순서 번호를 이용해 중복을 구분한다."
+}
