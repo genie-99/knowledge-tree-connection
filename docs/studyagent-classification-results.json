@@ -1,0 +1,381 @@
+{
+  "summary": {
+    "planned_pairs": 7,
+    "scored_pairs": 7,
+    "settings": {
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "reasoning effort": "none"
+    },
+    "direct_correct_with_evidence": 7,
+    "agent_accepted_correct_with_evidence": 7,
+    "direct_cli_tokens": 78191,
+    "agent_cli_tokens": 76109
+  },
+  "pairs": [
+    {
+      "case": "window",
+      "status": "scored",
+      "note": "수신자가 남은 버퍼 크기를 윈도 크기로 알려 주면 송신자는 그 범위만큼만 데이터를 보낸다.",
+      "expected": {
+        "decision": "재사용",
+        "id": "c3"
+      },
+      "direct": {
+        "reply": {
+          "decision": "재사용",
+          "id": "c3",
+          "evidence": "수신자가 남은 버퍼 크기를 윈도 크기로 알려 주면 송신자는 그 범위만큼만 데이터를 보낸다.",
+          "reason": "수신자의 남은 버퍼 용량에 맞춰 송신량을 제한하는 TCP 흐름 제어를 설명한다."
+        },
+        "settings": {
+          "model": "gpt-6.1-sol",
+          "provider": "openai",
+          "reasoning effort": "none"
+        },
+        "tokens": 2952
+      },
+      "direct_correct_id_and_decision": true,
+      "direct_verbatim": true,
+      "direct_meets_evidence_rule": true,
+      "agent": {
+        "case": "window",
+        "note": "수신자가 남은 버퍼 크기를 윈도 크기로 알려 주면 송신자는 그 범위만큼만 데이터를 보낸다.",
+        "expected": {
+          "decision": "재사용",
+          "id": "c3"
+        },
+        "status": "scored",
+        "answer": {
+          "decision": "재사용",
+          "id": "c3",
+          "evidence": "수신자가 남은 버퍼 크기를 윈도 크기로 알려 주면 송신자는 그 범위만큼만 데이터를 보낸다.",
+          "reason": "수신자가 알린 가용 버퍼 크기에 맞춰 송신량을 제한하는 TCP 흐름 제어의 원리를 설명한다."
+        },
+        "verdict_ok": true,
+        "verbatim": true,
+        "quote_ok": true,
+        "accepted": true,
+        "settings": {
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "reasoning effort": "none"
+        },
+        "cli_tokens": 14573
+      },
+      "agent_accepted_correct_with_evidence": true
+    },
+    {
+      "case": "round-trip",
+      "status": "scored",
+      "note": "패킷을 보낸 순간부터 그 응답이 돌아온 순간까지의 왕복 시간을 측정했다.",
+      "expected": {
+        "decision": "재사용",
+        "id": "c4"
+      },
+      "direct": {
+        "reply": {
+          "decision": "재사용",
+          "id": "c4",
+          "evidence": "패킷을 보낸 순간부터 그 응답이 돌아온 순간까지의 왕복 시간을 측정했다.",
+          "reason": "패킷 전송부터 응답 수신까지 걸리는 왕복 시간을 뜻하므로 왕복 시간(RTT)과 같다."
+        },
+        "settings": {
+          "model": "gpt-6.1-sol",
+          "provider": "openai",
+          "reasoning effort": "none"
+        },
+        "tokens": 14459
+      },
+      "direct_correct_id_and_decision": true,
+      "direct_verbatim": true,
+      "direct_meets_evidence_rule": true,
+      "agent": {
+        "case": "round-trip",
+        "note": "패킷을 보낸 순간부터 그 응답이 돌아온 순간까지의 왕복 시간을 측정했다.",
+        "expected": {
+          "decision": "재사용",
+          "id": "c4"
+        },
+        "status": "scored",
+        "answer": {
+          "decision": "재사용",
+          "id": "c4",
+          "evidence": "패킷을 보낸 순간부터 그 응답이 돌아온 순간까지의 왕복 시간을 측정했다.",
+          "reason": "패킷 전송부터 응답 수신까지 걸리는 시간을 측정하므로 왕복 시간(RTT)과 같은 개념이다."
+        },
+        "verdict_ok": true,
+        "verbatim": true,
+        "quote_ok": true,
+        "accepted": true,
+        "settings": {
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "reasoning effort": "none"
+        },
+        "cli_tokens": 14559
+      },
+      "agent_accepted_correct_with_evidence": true
+    },
+    {
+      "case": "duplicate-ack",
+      "status": "scored",
+      "note": "수신자는 다음 순서 번호를 기다리는 동안 같은 확인 응답 번호를 거듭 보내는 중복 ACK를 생성한다.",
+      "expected": {
+        "decision": "재사용",
+        "id": "c6"
+      },
+      "direct": {
+        "reply": {
+          "decision": "재사용",
+          "id": "c6",
+          "evidence": "수신자는 다음 순서 번호를 기다리는 동안 같은 확인 응답 번호를 거듭 보내는 중복 ACK를 생성한다.",
+          "reason": "같은 확인 응답 번호를 반복해서 보내는 중복 ACK의 동작을 설명하므로 c6과 일치한다."
+        },
+        "settings": {
+          "model": "gpt-6.1-sol",
+          "provider": "openai",
+          "reasoning effort": "none"
+        },
+        "tokens": 2949
+      },
+      "direct_correct_id_and_decision": true,
+      "direct_verbatim": true,
+      "direct_meets_evidence_rule": true,
+      "agent": {
+        "case": "duplicate-ack",
+        "note": "수신자는 다음 순서 번호를 기다리는 동안 같은 확인 응답 번호를 거듭 보내는 중복 ACK를 생성한다.",
+        "expected": {
+          "decision": "재사용",
+          "id": "c6"
+        },
+        "status": "scored",
+        "answer": {
+          "decision": "재사용",
+          "id": "c6",
+          "evidence": "수신자는 다음 순서 번호를 기다리는 동안 같은 확인 응답 번호를 거듭 보내는 중복 ACK를 생성한다.",
+          "reason": "같은 확인 응답 번호를 반복해서 보내는 중복 ACK의 생성 원리를 설명하므로 후보 c6과 일치한다."
+        },
+        "verdict_ok": true,
+        "verbatim": true,
+        "quote_ok": true,
+        "accepted": true,
+        "settings": {
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "reasoning effort": "none"
+        },
+        "cli_tokens": 14568
+      },
+      "agent_accepted_correct_with_evidence": true
+    },
+    {
+      "case": "binary-search",
+      "status": "scored",
+      "note": "정렬된 배열에서 가운데 값과 목표값을 비교해 매번 탐색 범위의 절반을 제외한다.",
+      "expected": {
+        "decision": "새 개념 제안",
+        "id": null
+      },
+      "direct": {
+        "reply": {
+          "decision": "새 개념 제안",
+          "id": null,
+          "evidence": "정렬된 배열에서 가운데 값과 목표값을 비교해 매번 탐색 범위의 절반을 제외한다.",
+          "reason": "메모는 이진 탐색의 동작을 설명하며, 후보 목록의 TCP 관련 개념 중 일치하는 항목이 없다."
+        },
+        "settings": {
+          "model": "gpt-6.1-sol",
+          "provider": "openai",
+          "reasoning effort": "none"
+        },
+        "tokens": 14467
+      },
+      "direct_correct_id_and_decision": true,
+      "direct_verbatim": true,
+      "direct_meets_evidence_rule": true,
+      "agent": {
+        "case": "binary-search",
+        "note": "정렬된 배열에서 가운데 값과 목표값을 비교해 매번 탐색 범위의 절반을 제외한다.",
+        "expected": {
+          "decision": "새 개념 제안",
+          "id": null
+        },
+        "status": "scored",
+        "answer": {
+          "decision": "새 개념 제안",
+          "id": null,
+          "evidence": "정렬된 배열에서 가운데 값과 목표값을 비교해 매번 탐색 범위의 절반을 제외한다.",
+          "reason": "제안할 개념은 '이진 탐색'이다. 정렬된 배열에서 가운데 값과 비교해 탐색 범위를 절반씩 줄이는 원리를 설명하므로 이 이름이 적합하며, TCP 관련 후보에는 해당 개념이 없다."
+        },
+        "verdict_ok": true,
+        "verbatim": true,
+        "quote_ok": true,
+        "accepted": true,
+        "settings": {
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "reasoning effort": "none"
+        },
+        "cli_tokens": 254
+      },
+      "agent_accepted_correct_with_evidence": true
+    },
+    {
+      "case": "run-length",
+      "status": "scored",
+      "note": "같은 문자가 연속해서 나오면 그 문자와 반복 횟수의 쌍으로 바꾸어 압축한다.",
+      "expected": {
+        "decision": "새 개념 제안",
+        "id": null
+      },
+      "direct": {
+        "reply": {
+          "decision": "새 개념 제안",
+          "id": null,
+          "evidence": "같은 문자가 연속해서 나오면 그 문자와 반복 횟수의 쌍으로 바꾸어 압축한다.",
+          "reason": "메모는 런 길이 부호화(RLE) 압축을 설명하며, 후보의 TCP 관련 개념에 해당하지 않는다."
+        },
+        "settings": {
+          "model": "gpt-6.1-sol",
+          "provider": "openai",
+          "reasoning effort": "none"
+        },
+        "tokens": 14471
+      },
+      "direct_correct_id_and_decision": true,
+      "direct_verbatim": true,
+      "direct_meets_evidence_rule": true,
+      "agent": {
+        "case": "run-length",
+        "note": "같은 문자가 연속해서 나오면 그 문자와 반복 횟수의 쌍으로 바꾸어 압축한다.",
+        "expected": {
+          "decision": "새 개념 제안",
+          "id": null
+        },
+        "status": "scored",
+        "answer": {
+          "decision": "새 개념 제안",
+          "id": null,
+          "evidence": "같은 문자가 연속해서 나오면 그 문자와 반복 횟수의 쌍으로 바꾸어 압축한다.",
+          "reason": "제안 개념은 '런 길이 인코딩(RLE)'이다. 연속된 동일 문자를 문자와 반복 횟수의 쌍으로 표현하는 압축 원리를 설명하므로 이 이름이 적합하며, TCP 관련 후보에는 해당 개념이 없다."
+        },
+        "verdict_ok": true,
+        "verbatim": true,
+        "quote_ok": true,
+        "accepted": true,
+        "settings": {
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "reasoning effort": "none"
+        },
+        "cli_tokens": 3079
+      },
+      "agent_accepted_correct_with_evidence": true
+    },
+    {
+      "case": "review-later",
+      "status": "scored",
+      "note": "오늘 배운 내용은 나중에 다시 정리하기로 했다.",
+      "expected": {
+        "decision": "판단 보류",
+        "id": null
+      },
+      "direct": {
+        "reply": {
+          "decision": "판단 보류",
+          "id": null,
+          "evidence": "오늘 배운 내용은 나중에 다시 정리하기로 했다.",
+          "reason": "학습한 개념의 구체적인 내용이 없어 후보와의 일치 여부나 새 개념 여부를 판단할 수 없다."
+        },
+        "settings": {
+          "model": "gpt-6.1-sol",
+          "provider": "openai",
+          "reasoning effort": "none"
+        },
+        "tokens": 14443
+      },
+      "direct_correct_id_and_decision": true,
+      "direct_verbatim": true,
+      "direct_meets_evidence_rule": true,
+      "agent": {
+        "case": "review-later",
+        "note": "오늘 배운 내용은 나중에 다시 정리하기로 했다.",
+        "expected": {
+          "decision": "판단 보류",
+          "id": null
+        },
+        "status": "scored",
+        "answer": {
+          "decision": "판단 보류",
+          "id": null,
+          "evidence": "오늘 배운 내용은 나중에 다시 정리하기로 했다.",
+          "reason": "메모에 구체적인 개념이나 원리 설명이 없어 후보와 비교할 근거가 부족하다."
+        },
+        "verdict_ok": true,
+        "verbatim": true,
+        "quote_ok": true,
+        "accepted": true,
+        "settings": {
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "reasoning effort": "none"
+        },
+        "cli_tokens": 14536
+      },
+      "agent_accepted_correct_with_evidence": true
+    },
+    {
+      "case": "missing-topic",
+      "status": "scored",
+      "note": "어떤 주제였는지 기억나지 않아 설명을 적지 못했다.",
+      "expected": {
+        "decision": "판단 보류",
+        "id": null
+      },
+      "direct": {
+        "reply": {
+          "decision": "판단 보류",
+          "id": null,
+          "evidence": "어떤 주제였는지 기억나지 않아 설명을 적지 못했다.",
+          "reason": "메모에 개념을 식별할 설명이 없어 기존 후보와의 일치 여부나 새 개념 여부를 판단할 수 없다."
+        },
+        "settings": {
+          "model": "gpt-6.1-sol",
+          "provider": "openai",
+          "reasoning effort": "none"
+        },
+        "tokens": 14450
+      },
+      "direct_correct_id_and_decision": true,
+      "direct_verbatim": true,
+      "direct_meets_evidence_rule": true,
+      "agent": {
+        "case": "missing-topic",
+        "note": "어떤 주제였는지 기억나지 않아 설명을 적지 못했다.",
+        "expected": {
+          "decision": "판단 보류",
+          "id": null
+        },
+        "status": "scored",
+        "answer": {
+          "decision": "판단 보류",
+          "id": null,
+          "evidence": "어떤 주제였는지 기억나지 않아 설명을 적지 못했다.",
+          "reason": "메모에 개념이나 원리에 대한 설명이 없어 후보와 비교할 근거가 부족하다."
+        },
+        "verdict_ok": true,
+        "verbatim": true,
+        "quote_ok": true,
+        "accepted": true,
+        "settings": {
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "reasoning effort": "none"
+        },
+        "cli_tokens": 14540
+      },
+      "agent_accepted_correct_with_evidence": true
+    }
+  ]
+}
