@@ -16,6 +16,16 @@ Notion에 흩어진 컴퓨터 공부 메모를 **과목 → 대단원 → 개념
 
 두 스킬의 판단 순서와 예시는 다음 문서에서 확인할 수 있다. [분류 스킬](plugins/knowledge-tree-connection/skills/classify-study-note/SKILL.md) · [그리기 스킬](plugins/knowledge-tree-connection/skills/draw-knowledge-tree/SKILL.md) · [메모 한 건의 실습 예시](examples/01-study-note.md)
 
+## StudyAgent 프로젝트
+
+Notion에 공부 노트 188편을 쌓으면서, 같은 개념을 다른 말로 적었을 때 예전에 쓴 설명을 다시 찾기 어려웠다. 내 TCP 노트에는 ‘TCP 재전송’이라는 용어 대신 ‘같은 바이트 범위를 다시 보내고’라는 표현이 있었다. 이 문장을 기존 개념에 연결하고, 그림에서 원문으로 돌아갈 수 있도록 Java로 StudyAgent를 만들었다.
+
+모델이 제안한 연결을 어디까지 믿을 수 있을까? Codex가 개념 ID와 근거 구절을 반환하면 Java가 ID를 실제 후보 목록과 대조하고 인용문이 원문에 있는지 확인한다. 개념이 문맥에 맞는지는 내가 경로와 출처를 보고 판단한다. ‘반영’을 입력하면 선택한 그림에 경로와 Notion 링크를 적용하고, 변경이 있으면 저장한 그림을 다시 열어 확인한다.
+
+아래 UML의 위쪽은 프로그램 간 연결 구조다. 아래쪽 A는 Codex가 MCP 서버를 시작해 웹앱의 응답을 확인하는 과정이고, B는 StudyAgent가 TCP 메모를 받아 StudyTree에 반영하는 과정이다. [그림 원본 보기](docs/studyagent-two-flows.png) · [프로젝트 소개 PDF](docs/studyagent-portfolio.pdf)
+
+![StudyAgent의 연결 구조와 두 실행 흐름. Codex의 최초 연결 확인과 TCP 메모의 분류·검증·승인·저장을 보여 준다.](docs/studyagent-two-flows.png)
+
 ## Codex에서 그림까지 어떻게 연결되는가
 
 ```mermaid
